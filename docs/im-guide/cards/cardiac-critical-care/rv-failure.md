@@ -9,11 +9,13 @@ tags:
 ---
 
 ## Physiology
+
 - Perfused in systole *and* diastole
 - RV dilation causes IV septum shifting/Functional TR
 - RV Systolic Perfusion Pressure = Systolic BP - Pulmonary Artery Systolic Pressure
 
 ## Etiology[3]
+
 1. Pulmonary Hypertension
     - Acute
         - PE, Any lung Disease, Alpha-agonists
@@ -23,12 +25,12 @@ tags:
     - Negative Inotropes:
         - Beta-Blockers
         - Diltiazem, Verapamil
-    - Arrythmia
+    - Arrhythmia
         - Atrial Fibrillation
         - Bradycardia
     - Septic Cardiomyopathy
     - Post-Cardiac Arrest MI
-    - RVMI
+    - Right Ventricular MI
     - S/p Cardiac Surgery
     - Rare
         - Myocarditis
@@ -41,18 +43,20 @@ tags:
 4. Increased Cardiac Demand (Systemic Vasodilation)
     - Shock
     - Medications
-    - Liver Dailure
+    - Liver Failure
     - Thiamine Deficiency
     - Adrenal Crisis/Thyroid Storm
 
 ## Failure
+
 - Forward Failure
-    - RV fails to generate CO, causing Cardiogeic Shock
+    - RV fails to generate CO, causing Cardiogenic Shock
     - Rare in isolation
 - Backwards Failure
-    - RV dails to decongest the systemic venous system, leading to high CVP with systemic congestion
+    - RV fails to decongest the systemic venous system, leading to high CVP with systemic congestion
 
 ## Stages
+
 1. Systemic Congestion
 2. Hypoperfusion w/o Frank Hypotension
     - Congestive Encephalopathy
@@ -60,6 +64,7 @@ tags:
 3. Frank Hypotension with shock
 
 ## Diagnostics
+
 - EKG
     - Acute
         - RBBB
@@ -77,7 +82,7 @@ tags:
         - Severe RVD: RV > LV
     - RV Septal flattening ("D" sign)
     - Tricuspid Annular Plane Systolic Excursion (TAPSE)
-        - Measure of displacement of the lateral tircuspid annulus toward the apex during systole
+        - Measure of displacement of the lateral tricuspid annulus toward the apex during systole
         - Apical 4-Chamber view with an M-mode
         - Low values mean RV systolic dysfunction
         - Single best indicator of RV systolic function at bedside
@@ -88,18 +93,18 @@ tags:
     - CVP
         - IVC >2cm with lack of respirophasic variation suggests CVP is elevated
         - IVC <2cm with respirophasic variation suggests CVP is ~0-5mm (normal)
-    - Pulmonary Artery Systolic Pressure (PASP) 
+    - Pulmonary Artery Systolic Pressure [(PASP)][6]
         - PASP = CVP + 4(Max TR jet in m/s)^2 [2]
         - >35mm suggests PHTN
-        - https://pubmed.ncbi.nlm.nih.gov/33853435/ 
 
 ## Management
+
 - Correct Precipitating Factors
     - Stop BBs/Vasodilators
     - Manage Electrolytes
     - Manage Primary Problem
     - Manage Afib/Aflutter
-- Aggresive Oxygenation
+- Aggressive Oxygenation
 - Volume Management
 - Perfuse (Map >65)
 - "Squeeze and Diurese"
@@ -128,8 +133,9 @@ tags:
         - Dobutamine
     - VA ECMO
 
-[1]: https://pubmed.ncbi.nlm.nih.gov/33853435/ 
-[2]: https://pubmed.ncbi.nlm.nih.gov/26342901/ 
+[1]: https://pubmed.ncbi.nlm.nih.gov/33853435/{:target="_blank"}
+[2]: https://pubmed.ncbi.nlm.nih.gov/26342901/{:target="_blank"}
 [3]: https://emcrit.org/ibcc/rv/
-[4]: https://pubmed.ncbi.nlm.nih.gov/33541609/
-[5]: https://pubmed.ncbi.nlm.nih.gov/32740380/
+[4]: https://pubmed.ncbi.nlm.nih.gov/33541609/{:target="_blank"}
+[5]: https://pubmed.ncbi.nlm.nih.gov/32740380/{:target="_blank"}
+[6]: https://pubmed.ncbi.nlm.nih.gov/33853435/{:target="_blank"}

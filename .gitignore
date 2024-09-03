@@ -46,3 +46,6 @@ tmp
 # IDEs & Editors
 .idea
 *~
+.htaccess
+_drafts
+drafts

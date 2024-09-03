@@ -7,6 +7,7 @@ permalink: /derm
 categories:
     - Dermatology
 ---
+
 - Actinic Keratosis
     - Mc benign lesion with malignant potential
         - Caused by chronic sun exposure
