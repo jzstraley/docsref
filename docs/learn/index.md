@@ -6,6 +6,12 @@ date: 2024-03-16
 
 Educational material organized by level of training.
 
+## General
+
+A practical reference for clinical medicine organized for learners at every stage of training.
+
+[General →](general/index.md)
+
 ## Student & Intern
 
 Foundational clinical medicine, cardiology basics, and recommended readings.
