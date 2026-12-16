@@ -277,6 +277,10 @@ Covers STEMI and NSTE-ACS (NSTEMI and unstable angina) from first medical contac
     - Double-blind RCT (n = 2,571; stopped early for COVID-19); inactivated vaccine vs placebo shortly after MI.
     - 12-month death, MI, or stent thrombosis 5.3% vs 7.2% (HR 0.72; 95% CI 0.52-0.99); all-cause death 2.9% vs 4.9% (HR 0.59; 0.39-0.89).
 
+## Other Resources
+
+- [PowerPoint: ACS Survival Guide - Seaberg CAMC/WVU 2022](https://www.dropbox.com/scl/fi/cd76rcwo7wxofonpiyth4/Cards-ACS-Survival-Guide-Seaberg-2022.pptx?rlkey=1n9dbr552d9rh0nxy3flvgcfv&dl=0)
+
 ## References
 
 1. Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. J Am Coll Cardiol. 2025;85:2135-2237. [40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/) (Circulation version [40014670](https://pubmed.ncbi.nlm.nih.gov/40014670/))
