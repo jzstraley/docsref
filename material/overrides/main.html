@@ -3,7 +3,6 @@
 -#}
 {% extends "base.html" %}
 {% block extrahead %}
-  <link rel="stylesheet" href="{{ 'assets/stylesheets/custom.css' | url }}">
   <link rel="shortcut icon" href="/favicon.ico?v=2" type="image/x-icon">
   <link rel="icon" href="/favicon.ico?v=2" type="image/x-icon">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -19,8 +18,4 @@
   <meta name="application-name" content="DocsRef">
   <meta name="msapplication-TileColor" content="#f2f2f2">
   <meta name="theme-color" content="#000000">
-{% endblock %}
-{% block scripts %}
-  {{ super() }}
-  <script src="{{ 'assets/javascripts/custom.js' | url }}"></script>
 {% endblock %}
