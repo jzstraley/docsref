@@ -15,7 +15,7 @@ copyright: Copyright &copy; 2022 - 2026 Austin
 # Configuration
 theme:
   name: material
-  custom_dir: material/overrides
+  custom_dir: overrides
   features:
     - announce.dismiss
     - content.action.edit
@@ -104,10 +104,10 @@ plugins:
 
 # Hooks
 hooks:
-  - material/overrides/hooks/shortcodes.py
-  - material/overrides/hooks/translations.py
-  - material/overrides/hooks/link_targets.py
-  - material/overrides/hooks/lazy_images.py
+  - overrides/hooks/shortcodes.py
+  - overrides/hooks/translations.py
+  - overrides/hooks/link_targets.py
+  - overrides/hooks/lazy_images.py
 
 # Additional configuration
 extra:
@@ -740,7 +740,7 @@ validation:
     absolute_links: ignore
 
 watch:
-  - material
+  - overrides
 
 exclude_docs:
   draft/
