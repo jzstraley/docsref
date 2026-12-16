@@ -2,7 +2,7 @@
     "git.ignoreLimitWarning": true,
     "search.followSymlinks": false,
     "yaml.schemas": {
-      "docs/schema.json": "mkdocs.yml"
+      ".vscode/schema.json": "mkdocs.yml"
     },
     "yaml.customTags": [
       "!ENV scalar",
