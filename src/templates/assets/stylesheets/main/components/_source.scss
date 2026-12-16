@@ -1,5 +1,3 @@
-
-
 // ----------------------------------------------------------------------------
 // Keyframes
 // ----------------------------------------------------------------------------
@@ -129,9 +127,6 @@
       vertical-align: text-top;
       content: "";
       background-color: currentcolor;
-      -webkit-mask-repeat: no-repeat;
-      -webkit-mask-position: center;
-      -webkit-mask-size: contain;
       mask-repeat: no-repeat;
       mask-position: center;
       mask-size: contain;
@@ -144,26 +139,22 @@
 
     // Repository fact: version
     &--version::before {
-        -webkit-mask-image: var(--md-source-version-icon);
-        mask-image: var(--md-source-version-icon);
+      mask-image: var(--md-source-version-icon);
     }
 
     // Repository fact: stars
     &--stars::before {
-        -webkit-mask-image: var(--md-source-stars-icon);
-        mask-image: var(--md-source-stars-icon);
+      mask-image: var(--md-source-stars-icon);
     }
 
     // Repository fact: forks
     &--forks::before {
-        -webkit-mask-image: var(--md-source-forks-icon);
-        mask-image: var(--md-source-forks-icon);
+      mask-image: var(--md-source-forks-icon);
     }
 
     // Repository fact: repositories
     &--repositories::before {
-        -webkit-mask-image: var(--md-source-repositories-icon);
-        mask-image: var(--md-source-repositories-icon);
+      mask-image: var(--md-source-repositories-icon);
     }
   }
 }
@@ -188,7 +179,7 @@
     }
 
     // Author
-    .md-author { 
+    .md-author {
       float: inline-start;
       margin-right: px2rem(4px);
     }

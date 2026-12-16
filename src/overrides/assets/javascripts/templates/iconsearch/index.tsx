@@ -1,5 +1,3 @@
-
-
 import { wrap } from "fuzzaldrin-plus"
 
 import { translation } from "~/_"
@@ -57,7 +55,7 @@ export function renderIconSearchResult(
   return (
     <li class="mdx-iconsearch-result__item">
       <span class="twemoji">
-        <img src={icon.url} alt={icon.shortcode} />
+        <img src={icon.url} />
       </span>
       <button
         class="md-clipboard--inline"

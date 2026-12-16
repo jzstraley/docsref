@@ -1,5 +1,3 @@
-
-
 import {
   SearchDocument,
   SearchIndex,

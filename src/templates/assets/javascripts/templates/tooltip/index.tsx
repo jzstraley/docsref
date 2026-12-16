@@ -1,5 +1,3 @@
-
-
 import { ComponentChild } from "preact"
 
 import { h } from "~/utilities"

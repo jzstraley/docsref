@@ -1,5 +1,3 @@
-
-
 export * from "./ellipsis"
 export * from "./indeterminate"
 export * from "./scrollfix"

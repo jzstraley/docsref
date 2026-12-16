@@ -1,4 +1,6 @@
 ---
+search:
+  exclude: true
 title: Site Development
 author: J. Austin Straley, DO
 date: 2024-03-28
@@ -33,8 +35,7 @@ date: 2024-03-28
 * [Mask for safari](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/mask)
     * [Safari Mask](https://yoast.com/developer-blog/safari-pinned-tab-icon-mask-icon/)
 * [Free SVGs](https://blog.hubspot.com/website/what-is-an-svg-file)
-* [Editor](https://svgedit.netlify.app/editor/index.html)
-* [Maker Instructions](https://blog.hubspot.com/website/what-is-an-svg-file)
+* [Editor](https://svgedit.netlify.app/)
 * [Scour](https://www.codedread.com/scour/)
     * [SVG for Scale](https://alistapart.com/article/using-svg-for-flexible-scalable-and-fun-backgrounds-part-ii/)
 * [Scaler](https://css-tricks.com/scale-svg/)

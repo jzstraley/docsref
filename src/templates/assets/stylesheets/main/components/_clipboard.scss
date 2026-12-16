@@ -1,5 +1,3 @@
-
-
 // ----------------------------------------------------------------------------
 // Rules
 // ----------------------------------------------------------------------------
@@ -56,10 +54,6 @@
     margin: 0 auto;
     content: "";
     background-color: currentcolor;
-    -webkit-mask-image: var(--md-clipboard-icon);
-    -webkit-mask-repeat: no-repeat;
-    -webkit-mask-position: center;
-    -webkit-mask-size: contain;
     mask-image: var(--md-clipboard-icon);
     mask-repeat: no-repeat;
     mask-position: center;

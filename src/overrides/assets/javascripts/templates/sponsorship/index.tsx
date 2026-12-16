@@ -1,5 +1,3 @@
-
-
 import { h } from "~/utilities"
 
 import { SponsorUser } from "_/components"
@@ -21,7 +19,7 @@ export function renderPublicSponsor(
   const title = `@${user.name}`
   return (
     <a href={user.url} title={title} class="mdx-sponsorship__item">
-      <img src={user.image} alt={user.name}/>
+      <img src={user.image} />
     </a>
   )
 }
