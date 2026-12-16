@@ -1,5 +1,3 @@
-@use "material-color" as material-color;
-
 // ----------------------------------------------------------------------------
 // Rules
 // ----------------------------------------------------------------------------
@@ -52,7 +50,7 @@
 
   // Tasklist indicator in checked state
   [type="checkbox"]:checked + .task-list-indicator::before {
-    background-color: material-color.$clr-green-a400;
+    background-color: $clr-green-a400;
     mask-image: var(--md-tasklist-icon--checked);
   }
 }

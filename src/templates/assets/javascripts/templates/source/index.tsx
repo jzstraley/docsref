@@ -1,5 +1,3 @@
-
-
 import { SourceFacts } from "~/components"
 import { h, round } from "~/utilities"
 

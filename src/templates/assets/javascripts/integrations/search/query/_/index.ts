@@ -1,5 +1,3 @@
-
-
 import { split } from "../../internal"
 import { transform } from "../transform"
 

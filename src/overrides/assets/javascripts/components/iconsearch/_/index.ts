@@ -1,5 +1,3 @@
-
-
 import { BehaviorSubject, Observable, fromEvent, map, merge } from "rxjs"
 
 import { configuration } from "~/_"

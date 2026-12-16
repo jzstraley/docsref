@@ -1,5 +1,3 @@
-
-
 import escapeHTML from "escape-html"
 import { ComponentChild } from "preact"
 

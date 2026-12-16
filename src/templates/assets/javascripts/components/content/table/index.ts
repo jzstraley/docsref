@@ -1,5 +1,3 @@
-
-
 import { Observable, of } from "rxjs"
 
 import { renderTable } from "~/templates"
