@@ -62,7 +62,7 @@ catagories:
     <br><br>
 - Frozen Screen
     - If you're experiencing a frozen screen, try the below<br>
-![Picture 2](/assets/images/internguidepages/1.8/1.8.12-picture2.png)
+![Picture 2](/assets/images/internguidepages/1.8/1.8.12-picture2.webp)
     <br><br>
 ![Picture 3](/assets/images/internguidepages/1.8/1.8.12-picture3.png)
     <br><br>

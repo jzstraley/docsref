@@ -99,6 +99,8 @@ plugins:
         remove_comments: true
       css_files:
         - assets/stylesheets/custom.css
+      js_files:
+        - assets/javascripts/fuzzy-search.js
 
 # Hooks
 hooks:
@@ -126,6 +128,9 @@ extra:
 # Extra CSS
 extra_css:
   - assets/stylesheets/custom.css
+
+extra_javascript:
+  - assets/javascripts/fuzzy-search.js
 
 # Extensions
 markdown_extensions:

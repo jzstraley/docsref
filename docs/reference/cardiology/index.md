@@ -6,7 +6,7 @@ categories:
     - Cardiology
 ---
 
-![Courtesy of Texas Heart Institute](/assets/images/fellowship-guide/thi-anatomy-heart-neg.png)
+![Courtesy of Texas Heart Institute](/assets/images/fellowship-guide/thi-anatomy-heart-neg.webp)
 
 Practical cardiology reference organized by clinical presentation, disease process, and cardiovascular subspecialty.
 

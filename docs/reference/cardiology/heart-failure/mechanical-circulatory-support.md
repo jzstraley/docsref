@@ -48,9 +48,9 @@ tags:
 
 ## Examples
 
-![Courtesy of Ouweneel, D. M., Claessen, B. E., Sjauw, K. D., & Henriques, J. P. (2015). The Role of Percutaneous Haemodynamic Support in High-risk Percutaneous Coronary Intervention and Cardiogenic Shock. Interventional cardiology (London, England), 10(1), 39–44. https://doi.org/10.15420/icr.2015.10.1.39](/assets/images/fellowship-guide/cards/cicu/mcs_images.png)
+![Courtesy of Ouweneel, D. M., Claessen, B. E., Sjauw, K. D., & Henriques, J. P. (2015). The Role of Percutaneous Haemodynamic Support in High-risk Percutaneous Coronary Intervention and Cardiogenic Shock. Interventional cardiology (London, England), 10(1), 39–44. https://doi.org/10.15420/icr.2015.10.1.39](/assets/images/fellowship-guide/cards/cicu/mcs_images.webp)
 
-![Illustration of Ventricular Assist Devices. Courtesy of Abdul-Rahman T, Lizano-Jubert I, Garg N, Tejerina-Marion E, Awais Bukhari SM, Luisa Ek A, Wireko AA, Mares AC, Sikora V, Gupta R. The Use of Cardioprotective Devices and Strategies in Patients Undergoing Percutaneous Procedures and Cardiac Surgery. Healthcare (Basel). 2023 Apr 11;11(8):1094. doi: 10.3390/healthcare11081094. PMID: 37107928; PMCID: PMC10137626.](/assets/images/fellowship-guide/cards/cicu/mcs_examples.jpeg)
+![Illustration of Ventricular Assist Devices. Courtesy of Abdul-Rahman T, Lizano-Jubert I, Garg N, Tejerina-Marion E, Awais Bukhari SM, Luisa Ek A, Wireko AA, Mares AC, Sikora V, Gupta R. The Use of Cardioprotective Devices and Strategies in Patients Undergoing Percutaneous Procedures and Cardiac Surgery. Healthcare (Basel). 2023 Apr 11;11(8):1094. doi: 10.3390/healthcare11081094. PMID: 37107928; PMCID: PMC10137626.](/assets/images/fellowship-guide/cards/cicu/mcs_examples.webp)
 
 [1]: https://pubmed.ncbi.nlm.nih.gov/22049313/{:target="_blank"}
 [2]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5860905/

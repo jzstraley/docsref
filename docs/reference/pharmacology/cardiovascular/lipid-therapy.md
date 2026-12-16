@@ -184,7 +184,7 @@ tags:
         - [tdlrpharmacy][7]
         - [The Evolving Future of PCSK9 Inhibitors][6]
 
-![Courtesy of Stephanie Kujawski. 03/09/2020. tdlrpharmacy.com](/assets/images/fellowship-guide/cards/cardiac-pharm/PCSK9s_dosing.png)
+![Courtesy of Stephanie Kujawski. 03/09/2020. tdlrpharmacy.com](/assets/images/fellowship-guide/cards/cardiac-pharm/PCSK9s_dosing.webp)
 
 [1]: https://jamanetwork.com/journals/jamacardiology/fullarticle/2798958
 [2]: https://pubmed.ncbi.nlm.nih.gov/30586774/{:target="_blank"}

@@ -11,15 +11,15 @@ date: 2024-04-29
 * Find your participating specialty list on the [AAMC ERAS Directory][2]
   * For this example, I will be using Cardiology
 
-![AAMC Website - Cardiology](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/aamc_website.png)
+![AAMC Website - Cardiology](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/aamc_website.webp)
 
 * Copy the list using <kbd><kbd>ctrl</kbd>+<kbd>c</kbd></kbd>
 
-![AAMC Website - Copy](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/aamc_website_copy.png)
+![AAMC Website - Copy](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/aamc_website_copy.webp)
 
 * Paste this into Excel using <kbd><kbd>ctrl</kbd>+<kbd>v</kbd></kbd>
 
-![Excel Paste](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/excel_paste.png)
+![Excel Paste](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/excel_paste.webp)
 
 ## Formatting
 
@@ -31,7 +31,7 @@ date: 2024-04-29
 
 * Insert 2 rows above column 1
   * One will become our headings, one will become our reference (destination)
-![Insert Rows Above](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/insert_rows_above.png)
+![Insert Rows Above](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/insert_rows_above.webp)
 
 ## Adding a Reference City
 
@@ -43,27 +43,27 @@ date: 2024-04-29
   * Label I2 as "Apply?"
 * Enter your preferred destination in cell B1
 
-![Adding Reference location](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/add_reference.png)
+![Adding Reference location](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/add_reference.webp)
 
 ## Using Bing's Geography plugin
 
 * Select your column of cities (without the Reference or headings we created above) in column 2 and navigate to "Data" where you will need to select "Geography" as seen below
 
-![Data Tab](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/select_geography.png)
+![Data Tab](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/select_geography.webp)
 
 * Notice the maps beside each location
-![Geography/Maps](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/maps.png)
+![Geography/Maps](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/maps.webp)
 
 ## Adding Latitude, Longitude and Population
 
 * Right-click on one of your cities in column 2 and select "latitude"
   * This will populate the E2 cell with a data value automatically
 
-![Lat/Long/Pop](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/lat_long.png)
+![Lat/Long/Pop](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/lat_long.webp)
 
 * Repeat this step for "longitude" and "population" for your cities as well as your Reference city and you should have something like below
 
-![Example](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/lat_long.png)
+![Example](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/lat_long.webp)
 
 ## Calculating Distance
 
@@ -80,14 +80,14 @@ date: 2024-04-29
 * To sort your programs, select all of the Headings and select "Filter"
   * This allows you to filter by distance (See [Problem Solving (Errors)][#problem-solving-errors] below if you get #FIELD! type errors)
 
-![Filtering](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/sorting.png)
+![Filtering](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/sorting.webp)
 
 ## Excel Basic Manipulation
 
 * Center align everything to make it pretty and color all of the text to be whatever you wish
   * I chose light blue for links and black for the rest of the cells
 
-![Example 2](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/example_2.png)
+![Example 2](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/example_2.webp)
 
 ## Conditional Formatting (Optional)
 
@@ -96,7 +96,7 @@ date: 2024-04-29
 
 1. Find "Conditional Formatting" on the "Home" panel and select "New Rule"
 
-![Conditional Formatting](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/new_rule.png)
+![Conditional Formatting](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/new_rule.webp)
 
 2. Next, select your entire range of data including the cities as well as your "Apply?" column
    * Under our rule, choose rule type "Formula" and enter the equation
@@ -108,12 +108,12 @@ date: 2024-04-29
 
 3. Next, we'll be doing the same thing for <p style="background-color:yellow">"Maybe"</p> and <p style="color:red">"No"</p> but with the appropriate colors as below
 
-![Colorful Example](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/colors.png)
+![Colorful Example](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/colors.webp)
 
 * Now, whenever you fill the "Apply?" column, the entire row should change colors!
   * The "Apply?" field is also sortable by color, seen below, making this very useful when deciding where you want to apply
 
-![Colorful Example](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/colors.png)
+![Colorful Example](/assets/images/resident-guide/how-to-series/fellowship-excel-guide/colors.webp)
 
 ## Problem Solving (Errors)
 
