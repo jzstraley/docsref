@@ -270,11 +270,16 @@ nav:
               - Vasospastic Angina: reference/cardiology/coronary-disease/vasospastic-angina.md
               - Acute Coronary Syndromes:
                   - Overview: reference/cardiology/coronary-disease/acs/index.md
+                  - STEMI: reference/cardiology/coronary-disease/acs/stemi.md
+                  - NSTE-ACS: reference/cardiology/coronary-disease/acs/nste-acs.md
+                  - Post-MI Complications: reference/cardiology/coronary-disease/acs/post-mi-complications.md
 
           - Heart Failure & Cardiomyopathy:
               - Heart Failure:
                   - Heart Failure Basics: reference/cardiology/heart-failure/basics-hf.md
                   - HFrEF: reference/cardiology/heart-failure/hfref.md
+                  - HFpEF and HFmrEF: reference/cardiology/heart-failure/hfpef.md
+                  - HF Pharmacotherapy: reference/cardiology/heart-failure/hf-pharmacotherapy.md
                   - Chronic Heart Failure: reference/cardiology/heart-failure/chronic-hf.md
                   - Acute Heart Failure: reference/cardiology/heart-failure/acute-hf.md
               - Cardiomyopathies:
