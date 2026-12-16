@@ -53,11 +53,11 @@
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://www.docsref.com/imaging-procedures/diagnostic-catheterization/</loc>
+         <loc>https://www.docsref.com/imaging-procedures/ecg/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://www.docsref.com/imaging-procedures/diagnostic-catheterization/resources/</loc>
+         <loc>https://www.docsref.com/imaging-procedures/ecg/qtc/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
@@ -162,14 +162,6 @@
     </url>
     <url>
          <loc>https://www.docsref.com/imaging-procedures/echocardiography/tricuspid-valve/</loc>
-         <lastmod>2026-12-16</lastmod>
-    </url>
-    <url>
-         <loc>https://www.docsref.com/imaging-procedures/interventional-cardiology/</loc>
-         <lastmod>2026-12-16</lastmod>
-    </url>
-    <url>
-         <loc>https://www.docsref.com/imaging-procedures/interventional-cardiology/bifurcation-stenting/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
@@ -385,15 +377,23 @@
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://www.docsref.com/reference/cardiology/coronary-disease/acs/</loc>
-         <lastmod>2026-12-16</lastmod>
-    </url>
-    <url>
          <loc>https://www.docsref.com/reference/cardiology/coronary-disease/stable-ischemic-disease/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.docsref.com/reference/cardiology/coronary-disease/vasospastic-angina/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.docsref.com/reference/cardiology/coronary-disease/acs/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.docsref.com/reference/cardiology/critical-care/cardiogenic-shock/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.docsref.com/reference/cardiology/critical-care/mechanical-circulatory-support/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
@@ -417,19 +417,11 @@
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://www.docsref.com/reference/cardiology/electrophysiology/ekg/</loc>
-         <lastmod>2026-12-16</lastmod>
-    </url>
-    <url>
          <loc>https://www.docsref.com/reference/cardiology/electrophysiology/emergencies/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.docsref.com/reference/cardiology/electrophysiology/mat/</loc>
-         <lastmod>2026-12-16</lastmod>
-    </url>
-    <url>
-         <loc>https://www.docsref.com/reference/cardiology/electrophysiology/qtc/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
@@ -453,19 +445,11 @@
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://www.docsref.com/reference/cardiology/heart-failure/cardiogenic-shock/</loc>
-         <lastmod>2026-12-16</lastmod>
-    </url>
-    <url>
          <loc>https://www.docsref.com/reference/cardiology/heart-failure/chronic-hf/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.docsref.com/reference/cardiology/heart-failure/hfref/</loc>
-         <lastmod>2026-12-16</lastmod>
-    </url>
-    <url>
-         <loc>https://www.docsref.com/reference/cardiology/heart-failure/mechanical-circulatory-support/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
@@ -477,7 +461,7 @@
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://www.docsref.com/reference/cardiology/pericardial-disease/pericardial-disease/</loc>
+         <loc>https://www.docsref.com/reference/cardiology/pericardial-disease/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
@@ -578,6 +562,22 @@
     </url>
     <url>
          <loc>https://www.docsref.com/reference/internal-medicine/rheumatology/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.docsref.com/reference/interventional/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.docsref.com/reference/interventional/diagnostic-catheterization/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.docsref.com/reference/interventional/diagnostic-catheterization/resources/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.docsref.com/reference/interventional/pci/bifurcation-stenting/</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
