@@ -18,6 +18,12 @@ Clinical cardiology organized by presentation, disease, and subspecialty.
 
 [Cardiology →](cardiology/index.md)
 
+## Interventional Cardiology
+
+Diagnostic catheterization, coronary intervention, and structural procedures.
+
+[Interventional Cardiology →](interventional/index.md)
+
 ## Pharmacology
 
 Medication reference organized by drug class and clinical use.

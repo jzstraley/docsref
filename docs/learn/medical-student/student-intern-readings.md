@@ -79,7 +79,7 @@ Largely modeled after SIU's Reading list, but with topics I've commonly encounte
         - Cardiac Tamponade
         - [Congenital Heart Disease](/reference/cardiology/adult-congenital-heart-disease/)
         - Junctional rhythms
-        - [Pericarditis](/reference/cardiology/pericardial-disease/pericardial-disease/)
+        - [Pericarditis](/reference/cardiology/pericardial-disease/)
         - Wolf-Parkinson White
 
 ??? note "Endocrinology"

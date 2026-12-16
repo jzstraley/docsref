@@ -16,7 +16,7 @@ This section focuses on procedural planning, technical execution, complication m
 
 ## Coronary Intervention
 
-- [Bifurcation Stenting](bifurcation-stenting.md)
+- [Bifurcation Stenting](pci/bifurcation-stenting.md)
 
 Planned topics include:
 
@@ -92,5 +92,5 @@ Structural and peripheral procedures will be organized into dedicated subsection
 
 ## Related Sections
 
-- [Diagnostic Catheterization](../diagnostic-catheterization/index.md)
+- [Diagnostic Catheterization](diagnostic-catheterization/index.md)
 - [Cardiology Fellowship Guide](/learn/cardiology-fellow/)

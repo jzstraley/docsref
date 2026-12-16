@@ -322,7 +322,7 @@ Add-on therapies for persistent symptoms or high risk despite the four pillars.
   - Bridge to MCS or transplant: reasonable (COR 2a, LOE B-NR).
   - Palliation in stage D patients ineligible for MCS or transplant: may be considered (COR 2b, LOE B-NR).
   - Long-term inotropes for other indications: potentially harmful (COR 3: Harm, LOE B-R).
-- **Durable [LVAD](/reference/cardiology/heart-failure/mechanical-circulatory-support/)**:
+- **Durable [LVAD](/reference/cardiology/critical-care/mechanical-circulatory-support/)**:
   - NYHA IV dependent on IV inotropes or temporary MCS: effective (COR 1, LOE A); NYHA IV despite GDMT: reasonable to improve symptoms and survival (COR 2a, LOE B-R) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
   - [MOMENTUM 3 (2019)](https://pubmed.ncbi.nlm.nih.gov/30883052/): RCT (n = 1028); fully magnetically levitated centrifugal-flow pump (HeartMate 3) vs axial-flow pump (HeartMate II), irrespective of BTT or DT intent.
     - 2-year survival free of disabling stroke or reoperation for pump malfunction: 76.9% vs 64.8% (RR 0.84; 95% CI 0.78-0.91).
