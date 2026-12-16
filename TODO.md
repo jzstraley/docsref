@@ -4,11 +4,11 @@ Planned pages, grouped by where they will sit in the nav. This file is the only 
 
 ## Up Next
 
-- [ ] **Post-MI Complications** (CAD › ACS). Mechanical complications, RV infarction, post-MI pericarditis, LV thrombus, peri-infarct arrhythmias. The pre-2026 `acs.md` section is in git history but was uncited; do not port it as is.
-- [ ] **STEMI** (CAD › ACS)
-- [ ] **NSTE-ACS (NSTEMI and Unstable Angina)** (CAD › ACS)
-- [ ] **Heart Failure Pharmacotherapy** (HF & Cardiomyopathy › Heart Failure)
-- [ ] **HFpEF and HFmrEF** (HF & Cardiomyopathy › Heart Failure)
+- [x] **Post-MI Complications** (CAD › ACS). Mechanical complications, RV infarction, post-MI pericarditis, LV thrombus, peri-infarct arrhythmias. The pre-2026 `acs.md` section is in git history but was uncited; do not port it as is.
+- [x] **STEMI** (CAD › ACS)
+- [x] **NSTE-ACS (NSTEMI and Unstable Angina)** (CAD › ACS)
+- [x] **Heart Failure Pharmacotherapy** (HF & Cardiomyopathy › Heart Failure)
+- [x] **HFpEF and HFmrEF** (HF & Cardiomyopathy › Heart Failure)
 
 ## Reference › Internal Medicine › General Medicine
 
@@ -31,7 +31,7 @@ Planned pages, grouped by where they will sit in the nav. This file is the only 
 - [ ] Antithrombotic Therapy in Coronary Disease (DAPT, de-escalation, HBR, AF plus PCI)
 - [ ] MINOCA *(merge from cardiomyopathies/other)*
 - [ ] Spontaneous Coronary Artery Dissection
-- [ ] ACS overview: becomes a summary hub once STEMI, NSTE-ACS, and Post-MI Complications exist
+- [x] ACS overview: becomes a summary hub once STEMI, NSTE-ACS, and Post-MI Complications exist (done December 2026; links to the Elevated Troponin page once it exists)
 
 ## Reference › Cardiology › Heart Failure & Cardiomyopathy
 

@@ -66,93 +66,18 @@ The counter-regulatory natriuretic peptide (NP) system (natriuresis, vasodilatio
 All four classes carry **COR 1, LOE A** in symptomatic HFrEF ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). Cross-trial modeling estimates that combined ARNI + β-blocker + MRA + SGLT2i, versus ACEi/ARB + β-blocker, reduces CV death or first HF hospitalization by 62% (HR 0.38; 95% CI 0.30-0.47) and all-cause mortality by 47% (HR 0.53; 95% CI 0.40-0.70) ([Vaduganathan (2020)](https://pubmed.ncbi.nlm.nih.gov/32446323/)).
 - Indirect comparison of EMPHASIS-HF, PARADIGM-HF, and DAPA-HF assuming constant, additive effects; projected 1.4 additional life-years for an 80-year-old and 6.3 for a 55-year-old. Hypothesis-generating; no trial has randomized the full combination.
 
-### Renin-Angiotensin Inhibition: ARNI Preferred
+Mechanisms, dosing, adverse effects, and the trials for each class are on [HF Pharmacotherapy](/reference/cardiology/heart-failure/hf-pharmacotherapy/).
 
 - **ARNI is first-line RAS inhibition** for NYHA II-III HFrEF (COR 1, LOE A); ACEi when ARNI is not feasible (COR 1, LOE A); ARB for ACEi cough or angioedema when ARNI is not feasible (COR 1, LOE A) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
-  - Patients tolerating ACEi/ARB should be **switched to ARNI** (COR 1, LOE B-R).
-  - **36-hour ACEi washout** before ARNI (COR 3: Harm): combined neprilysin and ACE inhibition impairs bradykinin degradation and increases angioedema.
-- [PARADIGM-HF (2014)](https://pubmed.ncbi.nlm.nih.gov/25176015/)
-  - Double-blind RCT (n = 8442); NYHA II-IV, LVEF ≤40%.
-  - Sacubitril-valsartan 97/103 mg BID vs enalapril 10 mg BID; median follow-up 27 months; stopped early for benefit.
-    - CV death or HF hospitalization: 21.8% vs 26.5% (HR 0.80; 95% CI 0.73-0.87).
-    - CV death: 13.3% vs 16.5% (HR 0.80; 95% CI 0.71-0.89).
-    - All-cause death: 17.0% vs 19.8% (HR 0.84; 95% CI 0.76-0.93).
-    - More hypotension and nonserious angioedema; less renal impairment, hyperkalemia, and cough.
-- [PIONEER-HF (2019)](https://pubmed.ncbi.nlm.nih.gov/30415601/): in-hospital initiation after hemodynamic stabilization is safe.
-  - RCT (n = 881) of hospitalized ADHF with HFrEF; sacubitril-valsartan vs enalapril.
-  - Time-averaged NT-proBNP reduction 46.7% vs 25.3% (ratio of change 0.71; 95% CI 0.63-0.81), evident by week 1.
-  - No significant difference in worsening renal function, hyperkalemia, symptomatic hypotension, or angioedema.
-- Foundational ACEi trials established RAS inhibition as the mortality baseline:
-  - [CONSENSUS (1987)](https://pubmed.ncbi.nlm.nih.gov/2883575/): NYHA IV (n = 253); 6-month mortality 26% vs 44% with enalapril (40% relative reduction; p = 0.002); benefit entirely from fewer progressive HF deaths.
-  - [SOLVD-Treatment (1991)](https://pubmed.ncbi.nlm.nih.gov/2057034/): LVEF ≤35%, mostly NYHA II-III (n = 2569); mortality 35.2% vs 39.7% over 41.4 months (16% risk reduction; 95% CI 5-26%).
-
-### Evidence-Based β-Blockers
-
-- **Only three β-blockers have mortality benefit**: bisoprolol, carvedilol, metoprolol succinate (COR 1, LOE A) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). Metoprolol tartrate and atenolol are not substitutes.
-  - Benefit is driven by both fewer sudden deaths and fewer pump failure deaths.
-- [CIBIS-II (1999)](https://pubmed.ncbi.nlm.nih.gov/10023943/)
-  - RCT (n = 2647); NYHA III-IV, LVEF ≤35%; bisoprolol up to 10 mg daily; mean follow-up 1.3 years.
-  - All-cause mortality 11.8% vs 17.3% (HR 0.66; 95% CI 0.54-0.81); sudden death 3.6% vs 6.3% (HR 0.56).
-- [MERIT-HF (1999)](https://pubmed.ncbi.nlm.nih.gov/10376614/)
-  - RCT (n = 3991); NYHA II-IV, LVEF ≤40%; metoprolol CR/XL target 200 mg daily; mean follow-up 1 year.
-  - All-cause mortality 7.2% vs 11.0% per patient-year (RR 0.66; 95% CI 0.53-0.81); sudden death RR 0.59; death from worsening HF RR 0.51.
-- [COPERNICUS (2001)](https://pubmed.ncbi.nlm.nih.gov/11386263/)
-  - RCT (n = 2289); symptoms at rest or minimal exertion, LVEF <25%, clinically euvolemic; carvedilol vs placebo; mean 10.4 months.
-  - 35% reduction in death (95% CI 19-48%); 24% reduction in death or hospitalization.
-  - Established safety in severe but euvolemic HFrEF. Patients requiring ICU care, IV vasodilators, or inotropes were excluded; do not start a β-blocker in a low-output or congested patient.
-
-### Mineralocorticoid Receptor Antagonists
-
+  - Patients tolerating ACEi/ARB should be **switched to ARNI** (COR 1, LOE B-R); **36-hour ACEi washout** before ARNI (COR 3: Harm).
+  - Sacubitril-valsartan vs enalapril reduced CV death or HF hospitalization (HR 0.80) and all-cause death (HR 0.84) ([PARADIGM-HF (2014)](https://pubmed.ncbi.nlm.nih.gov/25176015/)); in-hospital initiation after stabilization is safe ([PIONEER-HF (2019)](https://pubmed.ncbi.nlm.nih.gov/30415601/)). Details: [ARNI](/reference/cardiology/heart-failure/hf-pharmacotherapy/#arni-sacubitril-valsartan).
+- **Evidence-based β-blocker**: bisoprolol, carvedilol, or metoprolol succinate only (COR 1, LOE A). Each reduced all-cause mortality by about a third, through fewer sudden and pump-failure deaths ([CIBIS-II (1999)](https://pubmed.ncbi.nlm.nih.gov/10023943/); [MERIT-HF (1999)](https://pubmed.ncbi.nlm.nih.gov/10376614/); [COPERNICUS (2001)](https://pubmed.ncbi.nlm.nih.gov/11386263/)). Start only when euvolemic. Details: [β-blockers](/reference/cardiology/heart-failure/hf-pharmacotherapy/#beta-blockers).
 - **MRA for NYHA II-IV HFrEF** if eGFR >30 mL/min/1.73 m² and K+ <5.0 mEq/L (COR 1, LOE A); stop if K+ cannot be kept <5.5 mEq/L (COR 3: Harm) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
-- [RALES (1999)](https://pubmed.ncbi.nlm.nih.gov/10471456/)
-  - RCT (n = 1663); severe HF, LVEF ≤35%, on ACEi and loop diuretic; spironolactone 25 mg daily; mean follow-up 24 months.
-  - All-cause mortality 35% vs 46% (RR 0.70; 95% CI 0.60-0.82); HF hospitalization RR 0.65.
-  - Gynecomastia or breast pain in 10% of men (vs 1%); eplerenone (selective MR antagonist) avoids this antiandrogenic effect.
-  - Serious hyperkalemia was minimal in the trial, which used 25 mg daily with ACEi background; the guideline potassium and eGFR criteria and close monitoring are what make that safety reproducible.
-- [EMPHASIS-HF (2011)](https://pubmed.ncbi.nlm.nih.gov/21073363/): extended benefit to mild symptoms.
-  - RCT (n = 2737); NYHA II, LVEF ≤35%; eplerenone up to 50 mg daily; median 21 months.
-  - CV death or HF hospitalization 18.3% vs 25.9% (HR 0.63; 95% CI 0.54-0.74); all-cause death 12.5% vs 15.5% (HR 0.76).
-  - K+ >5.5 mmol/L in 11.8% vs 7.2%.
+  - Mortality RR 0.70 in severe HF ([RALES (1999)](https://pubmed.ncbi.nlm.nih.gov/10471456/)); CV death or HF hospitalization HR 0.63 in NYHA II ([EMPHASIS-HF (2011)](https://pubmed.ncbi.nlm.nih.gov/21073363/)). Details: [MRAs](/reference/cardiology/heart-failure/hf-pharmacotherapy/#mineralocorticoid-receptor-antagonists).
+- **SGLT2i regardless of diabetes** (COR 1, LOE A); fixed dose, no titration ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
+  - Worsening HF or CV death HR 0.74 ([DAPA-HF (2019)](https://pubmed.ncbi.nlm.nih.gov/31535829/)); CV death or HF hospitalization HR 0.75 ([EMPEROR-Reduced (2020)](https://pubmed.ncbi.nlm.nih.gov/32865377/)). The early eGFR dip is hemodynamic. Details: [SGLT2 inhibitors](/reference/cardiology/heart-failure/hf-pharmacotherapy/#sglt2-inhibitors).
+- **Titrate to trial target doses** (COR 1, LOE A); initial and target doses are in the [dosing table](/reference/cardiology/heart-failure/hf-pharmacotherapy/#dosing).
 
-### SGLT2 Inhibitors
-
-- **SGLT2i for symptomatic chronic HFrEF regardless of diabetes** (COR 1, LOE A) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). Fixed dose, no titration.
-- [DAPA-HF (2019)](https://pubmed.ncbi.nlm.nih.gov/31535829/)
-  - RCT (n = 4744); NYHA II-IV, LVEF ≤40%; dapagliflozin 10 mg daily; median 18.2 months.
-  - Worsening HF or CV death 16.3% vs 21.2% (HR 0.74; 95% CI 0.65-0.85); CV death HR 0.82; all-cause death 11.6% vs 13.9% (HR 0.83; 95% CI 0.71-0.97).
-  - Similar effect with and without diabetes; no excess volume depletion, renal adverse events, or hypoglycemia.
-- [EMPEROR-Reduced (2020)](https://pubmed.ncbi.nlm.nih.gov/32865377/)
-  - RCT (n = 3730); NYHA II-IV, LVEF ≤40% (enriched for markedly reduced LVEF); empagliflozin 10 mg daily; median 16 months.
-  - CV death or HF hospitalization 19.4% vs 24.7% (HR 0.75; 95% CI 0.65-0.86).
-  - Slower eGFR decline: -0.55 vs -2.28 mL/min/1.73 m² per year. The early eGFR dip on starting SGLT2i is hemodynamic (restored tubuloglomerular feedback) and should not trigger discontinuation.
-  - More uncomplicated genital infections.
-
-### Dosing
-
-Initial and target doses from the [2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063). Titration to trial target doses is COR 1, LOE A.
-
-| Class | Drug | Initial dose | Target dose |
-|---|---|---|---|
-| **ARNI** | Sacubitril-valsartan | 49/51 mg BID (24/26 mg BID alternative) | 97/103 mg BID |
-| **ACEi** | Enalapril | 2.5 mg BID | 10-20 mg BID |
-| | Lisinopril | 2.5-5 mg daily | 20-40 mg daily |
-| | Ramipril | 1.25-2.5 mg daily | 10 mg daily |
-| | Captopril | 6.25 mg TID | 50 mg TID |
-| **ARB** | Candesartan | 4-8 mg daily | 32 mg daily |
-| | Losartan | 25-50 mg daily | 50-150 mg daily |
-| | Valsartan | 20-40 mg daily | 160 mg BID |
-| **β-blocker** | Bisoprolol | 1.25 mg daily | 10 mg daily |
-| | Carvedilol | 3.125 mg BID | 25-50 mg BID |
-| | Carvedilol CR | 10 mg daily | 80 mg daily |
-| | Metoprolol succinate | 12.5-25 mg daily | 200 mg daily |
-| **MRA** | Spironolactone | 12.5-25 mg daily | 25-50 mg daily |
-| | Eplerenone | 25 mg daily | 50 mg daily |
-| **SGLT2i** | Dapagliflozin | 10 mg daily | 10 mg daily |
-| | Empagliflozin | 10 mg daily | 10 mg daily |
-| **Add-on** | Hydralazine-isosorbide dinitrate | 37.5/20 mg TID | 75/40 mg TID |
-| | Ivabradine | 5 mg BID | 7.5 mg BID |
-| | Vericiguat | 2.5 mg daily | 10 mg daily |
-| | Digoxin | 0.125-0.25 mg daily | Serum level 0.5 to <0.9 ng/mL |
 
 ## Initiation and Sequencing
 
@@ -178,43 +103,17 @@ Initial and target doses from the [2022 AHA/ACC/HFSA HF Guideline](https://doi.o
 
 ## Additional Pharmacotherapy
 
-Add-on therapies for persistent symptoms or high risk despite the four pillars.
+Add-on therapies for persistent symptoms or high risk despite the four pillars ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). Mechanisms, trials, and dosing are on [HF Pharmacotherapy](/reference/cardiology/heart-failure/hf-pharmacotherapy/).
 
-- **Hydralazine-isosorbide dinitrate (H-ISDN)**: for self-identified African American patients with NYHA III-IV HFrEF on optimal therapy (COR 1, LOE A); alternative for patients who cannot take ARNI/ACEi/ARB ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
-  - Mechanism: hydralazine (arterial vasodilation; antioxidant effect that may limit nitrate tolerance) plus nitrate (NO donor).
-  - [A-HeFT (2004)](https://pubmed.ncbi.nlm.nih.gov/15533851/): RCT (n = 1050) of Black patients with NYHA III-IV HF on standard therapy; stopped early for mortality 6.2% vs 10.2% (HR 0.57); first HF hospitalization 16.4% vs 22.4%.
-  - TID dosing and headache limit adherence.
-- **Ivabradine**: LVEF ≤35%, NYHA II-III, sinus rhythm, resting HR ≥70 bpm on maximally tolerated β-blocker (COR 2a, LOE B-R) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
-  - Mechanism: If (funny current) inhibition in the sinus node; pure rate reduction without negative inotropy or BP effect. Useless in AF.
-  - [SHIFT (2010)](https://pubmed.ncbi.nlm.nih.gov/20801500/): RCT (n = 6558); LVEF ≤35%, sinus HR ≥70, HF hospitalization in prior year.
-    - CV death or HF hospitalization 24% vs 29% (HR 0.82; 95% CI 0.75-0.90), driven by HF hospitalization (HR 0.74); no significant reduction in CV death.
-    - Symptomatic bradycardia 5% vs 1%; phosphenes 3% vs 1%.
-    - Uptitrate the β-blocker first; ivabradine is an adjunct once β-blocker dose is maximally tolerated, not a substitute.
-- **Vericiguat**: selected high-risk patients with recent worsening HF on GDMT (COR 2b, LOE B-R) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
-  - Mechanism: soluble guanylate cyclase stimulator; restores cGMP signaling that is NO-deficient in HF.
-  - [VICTORIA (2020)](https://pubmed.ncbi.nlm.nih.gov/32222134/): RCT (n = 5050); LVEF <45%, recent HF hospitalization or IV diuretic.
-    - CV death or first HF hospitalization 35.5% vs 38.5% (HR 0.90; 95% CI 0.82-0.98) over median 10.8 months; CV death HR 0.93 (0.81-1.06), not significant.
-    - Symptomatic hypotension 9.1% vs 7.9%. Do not combine with long-acting nitrates or PDE5 inhibitors.
-    - Very high event rates (about 38% in the placebo arm in under a year) illustrate the post-worsening-event vulnerable phase.
-- **Cardiac glycosides**: digoxin may be considered to reduce HF hospitalization (COR 2b, LOE B-R) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
-  - [DIG (1997)](https://pubmed.ncbi.nlm.nih.gov/9036306/): RCT (n = 6800); LVEF ≤45%, sinus rhythm, pre-β-blocker era.
-    - Mortality neutral (34.8% vs 35.1%; RR 0.99); HF hospitalization 26.8% vs 34.7% (RR 0.72).
-  - [DIGIT-HF (2025)](https://pubmed.ncbi.nlm.nih.gov/40879434/): first contemporary glycoside outcome trial.
-    - Double-blind RCT (n = 1212 mITT); LVEF ≤40% with NYHA III-IV, or LVEF ≤30% with NYHA II, on GDMT; digitoxin starting 0.07 mg daily; median 36 months.
-    - Death or first HF hospitalization 39.5% vs 44.1% (HR 0.82; 95% CI 0.69-0.98); neither component significant alone.
-    - Background therapy: 40% ARNI and 19% SGLT2i at baseline ([DIGIT-HF baseline (2025)](https://pubmed.ncbi.nlm.nih.gov/40389288/)), so applicability to fully treated four-pillar patients is uncertain. Digitoxin is hepatically cleared, which may lower toxicity risk in CKD, but it is not available in the US.
-  - Target serum digoxin 0.5 to <0.9 ng/mL ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)); reduce dose in CKD, older age, and with amiodarone.
-- **Omecamtiv mecarbil** (cardiac myosin activator; increases systolic ejection time without raising myocyte calcium):
-  - [GALACTIC-HF (2021)](https://pubmed.ncbi.nlm.nih.gov/33185990/): RCT (n = 8256); LVEF ≤35%; HF event or CV death 37.0% vs 39.1% (HR 0.92; 95% CI 0.86-0.99); no effect on CV death (HR 1.01) or KCCQ symptom score. Not included in the 2022 US guideline recommendations.
-- **IV iron**: reasonable in HFrEF with iron deficiency, with or without anemia, to improve functional status and QOL (COR 2a, LOE B-R) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
-  - Iron deficiency in HF trials: ferritin <100 μg/L, or 100-299 μg/L with TSAT <20% ([AFFIRM-AHF (2020)](https://pubmed.ncbi.nlm.nih.gov/33197395/)). Oral iron is poorly absorbed in HF (hepcidin-mediated); use IV.
-  - Hospitalization benefit is consistent; mortality benefit is not:
-    - [AFFIRM-AHF (2020)](https://pubmed.ncbi.nlm.nih.gov/33197395/): RCT (n = 1108 analyzed); LVEF <50% stabilized after acute HF; ferric carboxymaltose. Total HF hospitalization and CV death RR 0.79 (95% CI 0.62-1.01; p = 0.059); total HF hospitalizations RR 0.74 (0.58-0.94); CV death unchanged (HR 0.96).
-    - [IRONMAN (2022)](https://pubmed.ncbi.nlm.nih.gov/36347265/): open-label RCT (n = 1137); LVEF ≤45%; ferric derisomaltose; median 2.7 years. HF hospitalization and CV death RR 0.82 (0.66-1.02; p = 0.070); RR 0.76 (0.58-1.00; p = 0.047) in the prespecified COVID-19 sensitivity analysis.
-    - [HEART-FID (2023)](https://pubmed.ncbi.nlm.nih.gov/37632463/): RCT (n = 3065); ambulatory LVEF ≤40%; hierarchical composite of death, HF hospitalization, and 6MWD not significant (win ratio 1.10; 99% CI 0.99-1.23).
-    - [FCM individual patient meta-analysis (2023)](https://pubmed.ncbi.nlm.nih.gov/37632415/): 3 trials (n = 4501); total CV hospitalization and CV death rate ratio 0.86 (95% CI 0.75-0.98); effect from fewer hospitalizations, not improved survival.
-- **Potassium binders** to enable RAAS inhibitor continuation after K+ ≥5.5 mEq/L: uncertain benefit (COR 2b, LOE B-R) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
-- **Loop diuretics**: for fluid retention to relieve congestion and symptoms (COR 1, LOE B-NR); add a thiazide (metolazone) only for inadequate response to moderate or high-dose loop diuretic (COR 1, LOE B-NR) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). Use the lowest dose that maintains euvolemia; requirements often fall as GDMT (especially ARNI and SGLT2i) takes effect.
+- **Hydralazine-isosorbide dinitrate**: self-identified African American patients with NYHA III-IV HFrEF on optimal therapy (COR 1, LOE A); alternative when ARNI, ACEi, and ARB cannot be used. Mortality 6.2% vs 10.2% in [A-HeFT (2004)](https://pubmed.ncbi.nlm.nih.gov/15533851/). Details: [H-ISDN](/reference/cardiology/heart-failure/hf-pharmacotherapy/#hydralazine-isosorbide-dinitrate).
+- **Ivabradine**: LVEF ≤35%, NYHA II-III, sinus rhythm, resting HR ≥70 bpm on maximally tolerated β-blocker (COR 2a, LOE B-R). Reduces HF hospitalization, not CV death ([SHIFT (2010)](https://pubmed.ncbi.nlm.nih.gov/20801500/)). Details: [ivabradine](/reference/cardiology/heart-failure/hf-pharmacotherapy/#ivabradine).
+- **Vericiguat**: selected high-risk patients with recent worsening HF on GDMT (COR 2b, LOE B-R). Primary endpoint HR 0.90 without a CV death reduction ([VICTORIA (2020)](https://pubmed.ncbi.nlm.nih.gov/32222134/)). Details: [vericiguat](/reference/cardiology/heart-failure/hf-pharmacotherapy/#vericiguat).
+- **Digoxin**: may be considered to reduce HF hospitalization (COR 2b, LOE B-R); mortality neutral in [DIG (1997)](https://pubmed.ncbi.nlm.nih.gov/9036306/). Digitoxin reduced death or HF hospitalization in [DIGIT-HF (2025)](https://pubmed.ncbi.nlm.nih.gov/40879434/), published after the guideline. Details: [cardiac glycosides](/reference/cardiology/heart-failure/hf-pharmacotherapy/#cardiac-glycosides).
+- **IV iron**: HFrEF with iron deficiency, with or without anemia, to improve functional status and QOL (COR 2a, LOE B-R). Trials show fewer HF hospitalizations but no mortality benefit. Details: [IV iron](/reference/cardiology/heart-failure/hf-pharmacotherapy/#intravenous-iron).
+- **Potassium binders** to enable RAAS inhibitor continuation after K+ ≥5.5 mEq/L: uncertain benefit (COR 2b, LOE B-R). Details: [potassium binders](/reference/cardiology/heart-failure/hf-pharmacotherapy/#potassium-binders).
+- **Loop diuretics**: for fluid retention to relieve congestion and symptoms (COR 1, LOE B-NR); add a thiazide (metolazone) only for inadequate response to moderate or high-dose loop diuretic (COR 1, LOE B-NR). Use the lowest dose that maintains euvolemia. Details: [diuretics](/reference/cardiology/heart-failure/hf-pharmacotherapy/#diuretics).
+- **Omecamtiv mecarbil**: modest reduction in HF events without a CV death or symptom benefit in [GALACTIC-HF (2021)](https://pubmed.ncbi.nlm.nih.gov/33185990/); not included in the 2022 US guideline recommendations.
+
 
 ![Figure 4. Primary endpoint effects in landmark HFrEF trials](/assets/images/reference/hfref/hfref-fig4-forest.svg)
 
