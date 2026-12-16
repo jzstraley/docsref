@@ -41,7 +41,9 @@ Planned pages, grouped by where they will sit in the nav. This file is the only 
 - [ ] Diuretic resistance section on Acute Heart Failure
 - [ ] Advanced Heart Failure and Durable LVAD
 - [ ] Heart Transplantation
-- [ ] Cardiomyopathy overview (classification, genetics, LV noncompaction as a phenotype)
+- [ ] Cardiomyopathy overview (classification, genetics; link LV noncompaction as a phenotypic trait)
+- [x] LV Noncompaction (Hypertrabeculation) (December 2026; Austin asked for a standalone page)
+- [x] PVC-Induced Cardiomyopathy (December 2026; link from a future PVC section on Ventricular Arrhythmias)
 - [ ] Arrhythmogenic Cardiomyopathy
 - [ ] Cardiac Amyloidosis *(split from rcm)*
 - [ ] Cardiac Sarcoidosis *(split from rcm)*

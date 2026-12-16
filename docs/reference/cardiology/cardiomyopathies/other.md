@@ -84,7 +84,7 @@ categories:
 ### [Tachycardia-Induced Cardiomyopathy][3]
 
 - Commonly due to Afib caused by structural changes in the heart
-    - May also be due to atrial flutter, MAT, reentrant SVT, VT, and rarely frequent PVCs
+    - May also be due to atrial flutter, MAT, reentrant SVT, VT, and rarely [frequent PVCs](/reference/cardiology/cardiomyopathies/pvc-cardiomyopathy/)
     -[Afib induced LV dysfunction][4]
 - Cardiomyopathy due to LV dilatation and dysfunction
 - Symptoms
