@@ -262,6 +262,7 @@ nav:
               - Overview: reference/cardiology/coronary-disease/index.md
               - Stable Ischemic Disease: reference/cardiology/coronary-disease/stable-ischemic-disease.md
               - Acute Coronary Syndromes: reference/cardiology/coronary-disease/acs.md
+              - Acute Coronary Syndromes (2026 Rewrite): reference/cardiology/coronary-disease/acute-coronary-syndromes.md
               - Vasospastic Angina: reference/cardiology/coronary-disease/vasospastic-angina.md
               # TODO: STEMI
               # TODO: NSTEMI
@@ -278,7 +279,7 @@ nav:
               - Chronic Heart Failure: reference/cardiology/heart-failure/chronic-hf.md
               - Cardiogenic Shock: reference/cardiology/heart-failure/cardiogenic-shock.md
               - Mechanical Circulatory Support: reference/cardiology/heart-failure/mechanical-circulatory-support.md
-              # TODO: HFrEF
+              - HFrEF: reference/cardiology/heart-failure/hfref.md
               # TODO: HFmrEF and HFimpEF
               # TODO: HFpEF
               # TODO: Right-Heart Failure
