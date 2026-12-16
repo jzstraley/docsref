@@ -7,7 +7,7 @@ categories:
     - Cardiology
 ---
 
-![Ten Commandments of Effective Consultation from Goldman, et al.](/assets/images/fellowship-guide/ten-commandments.png)
+![Ten Commandments of Effective Consultation from Goldman, et al.](/assets/images/fellowship-guide/ten-commandments.webp)
 
 ## Effective Consultation
 

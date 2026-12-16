@@ -96,7 +96,7 @@ tags:
 - [Mechanical Cardiac Support (MCS)](mechanical-circulatory-support.md)
 - [Shock Centers][7]
 
-![Courtesy of SCAI](/assets/images/fellowship-guide/cards/cicu/scai_cardiogenic_shock.jpeg)
+![Courtesy of SCAI](/assets/images/fellowship-guide/cards/cicu/scai_cardiogenic_shock.webp)
 
 ## Related Dotphrases
 

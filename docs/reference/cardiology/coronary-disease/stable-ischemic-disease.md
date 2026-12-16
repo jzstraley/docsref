@@ -43,7 +43,7 @@ categories:
         - [COURAGE: PCI w/BMS in Stable CAD non-superior to medical therapy][19]
         - [In life expectancy <1, discontinuation of statin did not increase 60-day mortality][20]
 
-![Courtesy of Rosenson RS, Hegele RA, Fazio S, Cannon CP. The Evolving Future of PCSK9 Inhibitors. J Am Coll Cardiol. 2018 Jul 17;72(3):314-329. doi: 10.1016/j.jacc.2018.04.054. Epub 2018 Jul 9. PMID: 30012326.](/assets/images/fellowship-guide/cards/chest-pain/LDL_ACS_CAD.jpg)
+![Courtesy of Rosenson RS, Hegele RA, Fazio S, Cannon CP. The Evolving Future of PCSK9 Inhibitors. J Am Coll Cardiol. 2018 Jul 17;72(3):314-329. doi: 10.1016/j.jacc.2018.04.054. Epub 2018 Jul 9. PMID: 30012326.](/assets/images/fellowship-guide/cards/chest-pain/LDL_ACS_CAD.webp)
 
 ![Courtesy of Riordan M, Schuetze K.](/assets/images/fellowship-guide/cards/stable-ischemic-disease/Vascular-EA-Schuetze-Riordan-Fig1.webp)
 

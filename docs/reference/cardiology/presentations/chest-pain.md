@@ -152,7 +152,7 @@ graph LR
             - Tachycardia
             - Severe HTN w/ + w/o LVH
 
-![Courtesy of Sandoval, Y. et al. J AM Coll Cardiology 2019;73(14):1846-60](/assets/images/fellowship-guide/cards/chest-pain/cp_algorithm.jpeg)
+![Courtesy of Sandoval, Y. et al. J AM Coll Cardiology 2019;73(14):1846-60](/assets/images/fellowship-guide/cards/chest-pain/cp_algorithm.webp)
 
 ## Risk Stratification
 
