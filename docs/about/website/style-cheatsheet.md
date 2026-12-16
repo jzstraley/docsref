@@ -139,13 +139,13 @@ graph LR
 </div>
 </div>
 
-  [mkdocs-material]: /about/contact.md
-  [pip]: /about/contact.md
-  [getting started]: /about/contact.md
-  [reference]: /about/contact.md
-  [customization]: /about/contact.md
-  [license]: /about/contact.md
-  [GitHub]: /about/contact.md
+  [mkdocs-material]: ../contact.md
+  [pip]: ../contact.md
+  [getting started]: ../contact.md
+  [reference]: ../contact.md
+  [customization]: ../contact.md
+  [license]: ../contact.md
+  [GitHub]: ../contact.md
 
 ## Creating Definitions
 

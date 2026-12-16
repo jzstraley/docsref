@@ -110,4 +110,4 @@ __*Again: Supporting the vibes of the entire team should be your #1 priority*__
 
 [1]: https://www.vumc.org/trauma-and-scc/sites/default/files/public_files/Protocols/Electrolyte%20Repletion%20Guideline%20PMG.pdf
 [2]: http://unmhospitalist.pbworks.com/w/file/fetch/145540203/Ward%20Team%20Expectations_Last%20Update%207.9.21.pdf
-[3]: /resident-guide/3-staying-organized/
+[3]: ../workflow/staying-organized.md

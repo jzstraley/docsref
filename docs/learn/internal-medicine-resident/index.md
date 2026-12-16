@@ -19,10 +19,10 @@ tags:
 
 </div>
 
-  [Basics]: /resident-guide/basics/1-basics
-  [Efficiency]: /resident-guide/efficiency/3-staying-organized
-  [Soft Skills]: /resident-guide/softskills/index
-  [Interesting]: /resident-guide/interesting
-  [Blog]: /resident-guide/blog/index
-  [Student/Intern Reading]: /resident-guide/student-intern-readings
+  [Basics]: getting-started/index.md
+  [Efficiency]: workflow/staying-organized.md
+  [Soft Skills]: teaching/index.md
+  [Interesting]: interesting-topics.md
+  [Blog]: ../../writing/blog/index.md
+  [Student/Intern Reading]: ../medical-student/student-intern-readings.md
   

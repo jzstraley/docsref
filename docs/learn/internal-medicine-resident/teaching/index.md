@@ -11,8 +11,8 @@ tags:
 - Verbal Communication: Clear, concise, and empathetic communication with patients, families, and colleagues.
 - Listening: Actively listening to patients and colleagues to understand concerns and provide appropriate care.
 - Non-Verbal Communication: Using body language, facial expressions, and tone to convey empathy and understanding.
-- [Providing Effective Feedback](/resident-guide/softskills/effectivefeedback/)
-- [Utilizing Received Feedback](/resident-guide/softskills/utilizingfeedback/)
+- [Providing Effective Feedback](effective-feedback.md)
+- [Utilizing Received Feedback](utilizing-feedback.md)
 
 ## 2. Empathy
 
@@ -38,7 +38,7 @@ tags:
 
 - Prioritization: Effectively managing time to prioritize patient care and administrative tasks.
 - Keeping effective and useful notes.
-- [Efficiency](/resident-guide/efficiency/3-staying-organized): Balancing multiple responsibilities without compromising the quality of care.
+- [Efficiency](../workflow/staying-organized.md): Balancing multiple responsibilities without compromising the quality of care.
 
 ## 7. Leadership
 
@@ -72,8 +72,8 @@ tags:
 
 ## 13.  Teaching and Mentorship
 
-- Knowledge Sharing: Effectively [educating](/resident-guide/softskills/residentsasteachers/) patients, families, and junior colleagues.
-- [Mentorship](/resident-guide/softskills/upperleveling101/): Guiding and supporting the development of others in the medical field.
+- Knowledge Sharing: Effectively [educating](residents-as-teachers.md) patients, families, and junior colleagues.
+- [Mentorship](upper-leveling.md): Guiding and supporting the development of others in the medical field.
 
 ## Resources
 

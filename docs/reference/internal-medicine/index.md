@@ -75,7 +75,7 @@ date: 2022-11-14
 
   [Language]: /about/
   [Navigation]: /about/
-  [Blog]: /resident-guide/blog/
+  [Blog]: ../../writing/blog/index.md
   [PowerPoint]: /about/
   [Search]: /about/
   [Tags]: /tags

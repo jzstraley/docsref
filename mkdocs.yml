@@ -1,6 +1,6 @@
 # Project information
 site_name: DocsRef
-site_url: https://docsref.com
+site_url: https://www.docsref.com/
 site_author: Austin
 site_description: >-
   Built in an effort to have a personal, accessible online reference.
@@ -78,7 +78,7 @@ plugins:
       post_url_format: "{date}/{slug}"
   - tags:
   - search:
-      separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+      separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;'
   # Optimizations:
   # - Minify plugin moved after git-revision for better caching
   # - git-revision set to enabled: false for faster local builds (enabled in CI)
@@ -101,6 +101,8 @@ plugins:
 hooks:
   - material/overrides/hooks/shortcodes.py
   - material/overrides/hooks/translations.py
+  - material/overrides/hooks/link_targets.py
+  - material/overrides/hooks/lazy_images.py
 
 # Additional configuration
 extra:

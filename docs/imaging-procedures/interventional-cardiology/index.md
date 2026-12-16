@@ -92,5 +92,5 @@ Structural and peripheral procedures will be organized into dedicated subsection
 
 ## Related Sections
 
-- [Diagnostic Catheterization](/imaging-procedures/diagnostic-catheterization/index/)
+- [Diagnostic Catheterization](../diagnostic-catheterization/index.md)
 - [Cardiology Fellowship Guide](/learn/cardiology-fellow/)

@@ -60,4 +60,4 @@ date: 2022-11-17
 [4]: https://www.amion.com/cgi-bin/ocs
 [6]: https://youtu.be/p6yKzWvLs74
 [8]: https://account.amsconnectapp.com/login
-[9]: /internguidepages/chapter15/3-important-websites/
+[9]: ../workflow/important-websites.md

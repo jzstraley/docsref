@@ -93,7 +93,7 @@ tags:
     - Levophed > Dopamine
         - Useful in Pulmonary congestion for rapid dyspnea relief if preserved Blood pressure
     - Epinephrine is good too but more arrhythmogenic
-- [Mechanical Cardiac Support (MCS)](/fellowship-guide/topics/mechanical_support)
+- [Mechanical Cardiac Support (MCS)](mechanical-circulatory-support.md)
 - [Shock Centers][7]
 
 ![Courtesy of SCAI](/assets/images/fellowship-guide/cards/cicu/scai_cardiogenic_shock.jpeg)

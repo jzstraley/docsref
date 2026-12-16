@@ -45,5 +45,5 @@ categories:
 [1]: https://pubmed.ncbi.nlm.nih.gov/33332150/
 [2]: https://pubmed.ncbi.nlm.nih.gov/33332149/
 [3]: https://pubmed.ncbi.nlm.nih.gov/8000586/
-[4]: /fellowship-guide/cards/vhd/as/
-[5]: /fellowship-guide/cards/vhd/mr/
+[4]: aortic-stenosis.md
+[5]: mitral-regurgitation.md

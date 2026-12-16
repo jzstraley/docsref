@@ -69,6 +69,6 @@ catagories:
 ![Picture 4](/assets/images/internguidepages/1.8/1.8.12-picture4.png)
     <br><br>
 
-[1]: /resources/dotphrases/
-[2]: /resources/shortcuts/
+[1]: dotphrases.md
+[2]: shortcuts.md
 [3]: https://www.youtube.com/watch?v=H45Tz3BLy04&feature=youtube
