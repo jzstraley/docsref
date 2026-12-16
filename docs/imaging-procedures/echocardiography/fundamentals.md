@@ -222,7 +222,7 @@ COMPARISON:
 - Confirm abnormalities in multiple views.
 - Interpret measurements in the context of rhythm, blood pressure, loading conditions, and image quality.
 
-## References
+## References { data-search-exclude }
 
 - [ASE Guidelines for Performing a Comprehensive TTE in Adults, 2019][1]
 - [ASE Guidelines for Standardization of Adult Echocardiography Reporting, 2025][2]

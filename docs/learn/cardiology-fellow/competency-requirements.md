@@ -252,7 +252,7 @@ Advanced imaging training may include expertise in:
 - Laboratory operations and quality improvement
 - Education and research
 
-## References
+## References { data-search-exclude }
 
 - [ACGME Program Requirements for Graduate Medical Education in Cardiovascular Disease — Effective July 1, 2026](https://www.acgme.org/globalassets/pfassets/programrequirements/2026-prs/141_cardiovasculardisease_2026.pdf)
 - [ACC Core Cardiovascular Training Statement — COCATS 4](https://www.acc.org/~/media/non-clinical/files-pdfs-excel-ms-word-etc/guidelines/2015/031315_cocats4_unified_document.pdf)

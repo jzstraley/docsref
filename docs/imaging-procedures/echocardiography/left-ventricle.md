@@ -186,7 +186,7 @@ ___ mm Hg at rest and ___ mm Hg with provocation.
 - Confirm regional abnormalities in two orthogonal views.
 - Dynamic LVOT obstruction produces a late-peaking, dagger-shaped envelope.
 
-## References
+## References { data-search-exclude }
 
 - [ASE/EACVI Recommendations for Cardiac Chamber Quantification, 2015][1]
 - [ASE Clinical Consensus Statement on Strain Echocardiography, 2025][2]

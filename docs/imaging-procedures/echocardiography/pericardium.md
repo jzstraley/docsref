@@ -154,7 +154,7 @@ Suspect it when constrictive physiology persists after pericardial drainage. Inv
 - Normal pericardial thickness does not exclude constrictive pericarditis.
 - Echocardiographic tamponade physiology must be interpreted clinically.
 
-## References
+## References { data-search-exclude }
 
 1. [Multimodality Cardiovascular Imaging of Patients With Pericardial Disease — ASE][1]
 2. [Concise Clinical Guidance for the Evaluation and Management of Pericarditis — ACC, 2025][2]

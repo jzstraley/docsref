@@ -71,7 +71,7 @@ Use the same modality when possible for longitudinal comparison.
 - First-pass imaging is better suited to RV transit and shunt evaluation.
 - MUGA is reproducible but provides little information about valves or myocardial tissue.
 
-## References
+## References { data-search-exclude }
 
 - [ASNC Cardio-Oncology Information Statement][asnc]
 - [SNMMI Procedure Standards][snmmi]

@@ -146,7 +146,7 @@ PET myocardial blood-flow quantification, CCTA, or angiography may be needed whe
 - Normal perfusion + multiple high-risk markers → consider balanced ischemia.
 - Never interpret SPECT without reviewing the raw projections and gated images.
 
-## References
+## References { data-search-exclude }
 
 - [ASNC SPECT Instrumentation and Interpretation][interpretation]
 - [ASNC SPECT Quality Metrics][quality]

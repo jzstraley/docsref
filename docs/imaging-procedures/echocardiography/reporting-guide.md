@@ -179,7 +179,7 @@ Before signing:
 - Keep the impression short and prioritized.
 - Communicate critical findings directly.
 
-## References
+## References { data-search-exclude }
 
 1. [Standardization of Adult Echocardiography Reporting — ASE, 2025][1]
 2. [Comprehensive Transthoracic Echocardiographic Examination — ASE, 2019][2]

@@ -170,7 +170,7 @@ The leaflets may appear fixed in a partially open position.
 - Document the mechanism and hemodynamic consequences, not severity alone.
 - A device lead is causal only when it interferes with leaflet motion.
 
-## References
+## References { data-search-exclude }
 
 1. [Guidelines for the Echocardiographic Assessment of the Right Heart in Adults — ASE, 2025][1]
 2. [Recommendations for Noninvasive Evaluation of Native Valvular Regurgitation — ASE, 2017][2]

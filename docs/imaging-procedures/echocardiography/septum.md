@@ -124,7 +124,7 @@ constrictive physiology in the appropriate clinical context.
 - The subcostal view is preferred for assessing interatrial septal integrity.
 - Abnormal septal motion is not synonymous with ischemia.
 
-## References
+## References { data-search-exclude }
 
 - [ASE Guidelines for Performing a Comprehensive TTE in Adults, 2019][1]
 - [ASE Guidelines for Echocardiographic Assessment of ASD and PFO, 2015][2]

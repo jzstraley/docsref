@@ -349,7 +349,7 @@ Interval Items: BMP in 1 to 2 weeks, lipid panel in 6 to 8 weeks.
 Next visit: Review lipids on ezetimibe, reassess orthostatic symptoms on reduced ARNI dose, consider re-uptitration if BP allows, review DAPT duration plan.
 ```
 
-## References
+## References { data-search-exclude }
 
 1. Bozkurt B, Coats AJS, Tsutsui H, et al. [Universal Definition and Classification of Heart Failure][1]. *J Card Fail.* 2021;27(4):387-413.
 2. Dehmer GJ, Badhwar V, Bermudez EA, et al. [2020 AHA/ACC Key Data Elements and Definitions for Coronary Revascularization][2]. *Circ Cardiovasc Qual Outcomes.* 2020;13:e000059.

@@ -141,7 +141,7 @@ assessment was limited by foreshortening/poor endocardial definition.
 - LAVi reflects chronic exposure to elevated filling pressure.
 - LA strain may supplement, but does not replace, standard diastolic assessment.
 
-## References
+## References { data-search-exclude }
 
 - [ASE/EACVI Recommendations for Cardiac Chamber Quantification, 2015][1]
 - [ASE Recommendations for LV Diastolic Function and HFpEF Diagnosis, 2025][2]

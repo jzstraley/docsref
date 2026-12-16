@@ -137,7 +137,7 @@ Aminophylline can reverse serious vasodilator effects but should not be used for
 - Regadenoson-related dyspnea does not necessarily mean bronchospasm
 - Interpret symptoms, workload, ECG, hemodynamics, and imaging together
 
-## References
+## References { data-search-exclude }
 
 - [ASNC Exercise Stress Testing Practice Points][exercise]
 - [ASNC Stress Protocols and Tracers][protocols]

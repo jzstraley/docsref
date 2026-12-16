@@ -174,7 +174,7 @@ Small errors in outflow-tract diameter are amplified because the diameter is squ
 - Severe TR may cause underestimation of RVSP.
 - Use integrated findings rather than a single parameter to estimate filling pressure.
 
-## References
+## References { data-search-exclude }
 
 1. [Right Heart and Pulmonary Hypertension — ASE, 2025][1]
 2. [Left Ventricular Diastolic Function — ASE, 2025][2]

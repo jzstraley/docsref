@@ -117,7 +117,7 @@ representing a normal anatomic variant.
 - Normal RAVi by the method of disks is **<30 mL/m²**.
 - Interpret RA enlargement with the RV, tricuspid valve, and pulmonary-pressure findings.
 
-## References
+## References { data-search-exclude }
 
 - [ASE Guidelines for Echocardiographic Assessment of the Right Heart and Pulmonary Hypertension, 2025](https://www.asecho.org/guideline/right-heart-in-adults-pulmonary-hypertension/)
 - [ASE Guidelines for Performing a Comprehensive TTE in Adults, 2019](https://www.asecho.org/guideline/comprehensive-tte-in-adults/)

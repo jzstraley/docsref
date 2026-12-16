@@ -83,7 +83,7 @@ Functional imaging is usually more useful than repeating anatomic imaging, parti
 - Ordering viability imaging when the result will not change management
 - Repeating a recent adequate test without a meaningful clinical change
 
-## References
+## References { data-search-exclude }
 
 - [2021 AHA/ACC Chest Pain Guideline][chest-pain]
 - [2022 ACC Acute Chest Pain Decision Pathway][acute]

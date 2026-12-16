@@ -163,7 +163,7 @@ The continuity method is unreliable with significant MR, AR, or intracardiac shu
 - Mitral valve area determines MS severity; the gradient is flow and heart-rate dependent.
 - Report the heart rate whenever documenting a transmitral gradient.
 
-## References
+## References { data-search-exclude }
 
 1. [Recommendations for Noninvasive Evaluation of Native Valvular Regurgitation — ASE, 2017][1]
 2. [Echocardiographic Assessment of Valve Stenosis — EAE/ASE][2]

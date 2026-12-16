@@ -66,7 +66,7 @@ DK-crush required more balloons, guidewires, fluoroscopy time, and total procedu
 - Intravascular imaging should be strongly considered during complex bifurcation and left-main PCI.
 - DK-crush should not be interpreted as superior for every bifurcation lesion.
 
-## References
+## References { data-search-exclude }
 
 1. [Five-Year Follow-Up of DKCRUSH-II](https://pubmed.ncbi.nlm.nih.gov/28122805/)
 2. [Evolution of the Crush Technique for Bifurcation Stenting](https://pubmed.ncbi.nlm.nih.gov/34736729/)

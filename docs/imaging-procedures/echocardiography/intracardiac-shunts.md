@@ -200,7 +200,7 @@ No residual shunt is identified adjacent to the septal closure device.
 - Restrictive VSDs typically have high-velocity jets.
 - Qp/Qs ≥1.5 suggests a hemodynamically important left-to-right shunt.
 
-## References
+## References { data-search-exclude }
 
 - [ASE Guidelines for Echocardiographic Assessment of ASD and PFO, 2015][1]
 - [ASE Guidelines for Performing a Comprehensive TTE in Adults, 2019][2]

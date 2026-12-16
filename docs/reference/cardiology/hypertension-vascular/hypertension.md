@@ -225,6 +225,6 @@ categories:
 [3]: https://pubmed.ncbi.nlm.nih.gov/30811320/{:target="_blank"}
 [4]: https://shmpublications.onlinelibrary.wiley.com/doi/10.1002/jhm.13185
 [5]: https://www.jogc.com/article/S1701-2163(15)30588-0/fulltext#t0010
-[6]: ttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC9207847/
+[6]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9207847/
 [7]: https://pubmed.ncbi.nlm.nih.gov/31678759/
 [8]: https://www.nejm.org/doi/full/10.1056/NEJMoa2201295

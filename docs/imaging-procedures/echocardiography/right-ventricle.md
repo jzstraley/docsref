@@ -146,7 +146,7 @@ Estimated RVSP is ___ mm Hg using an estimated RAP of ___ mm Hg.
 - Normal FAC is **>35%**.
 - Use an integrated assessment rather than a single measurement.
 
-## References
+## References { data-search-exclude }
 
 - [ASE Guidelines for Echocardiographic Assessment of the Right Heart and Pulmonary Hypertension, 2025](https://www.asecho.org/guideline/right-heart-in-adults-pulmonary-hypertension/)
 - [ASE Guidelines for Performing a Comprehensive TTE in Adults, 2019](https://www.asecho.org/guideline/comprehensive-tte-in-adults/)

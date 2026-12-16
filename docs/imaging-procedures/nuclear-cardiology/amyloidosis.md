@@ -79,7 +79,7 @@ Visual grading and SPECT localization take priority.
 - CMR supports cardiac amyloidosis but does not reliably determine amyloid type.
 - Genetic testing follows confirmation of ATTR and distinguishes variant from wild-type disease.
 
-## References
+## References { data-search-exclude }
 
 - [2023 ACC Expert Consensus on Cardiac Amyloidosis][acc]
 - [ASNC Cardiac Amyloidosis Resources][asnc]

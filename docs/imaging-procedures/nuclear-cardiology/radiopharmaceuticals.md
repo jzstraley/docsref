@@ -126,7 +126,7 @@ Advantages include reproducible LVEF measurement. Limitations include radiation 
 - FDG preparation must match the clinical indication.
 - Bone-avid tracer uptake alone does not exclude AL amyloidosis.
 
-## References
+## References { data-search-exclude }
 
 1. [ASNC SPECT Protocols and Tracers Guidelines][1]
 2. [ASNC/SNMMI PET Myocardial Perfusion and Metabolism Guidelines][2]

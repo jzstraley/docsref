@@ -166,7 +166,7 @@ Acute severe AR may occur without LV dilation. Premature mitral valve closure, r
 - Holodiastolic aortic flow reversal strongly supports severe AR.
 - Acute severe AR may have a normal-sized LV.
 
-## References
+## References { data-search-exclude }
 
 1. [Recommendations on the Echocardiographic Assessment of Aortic Valve Stenosis — EACVI/ASE][1]
 2. [Recommendations for Noninvasive Evaluation of Native Valvular Regurgitation — ASE, 2017][2]

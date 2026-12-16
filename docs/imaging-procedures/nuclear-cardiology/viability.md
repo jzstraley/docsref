@@ -97,7 +97,7 @@ Clinical decisions should integrate coronary anatomy, symptoms, LV remodeling, p
 - Transmural LGE >50% predicts poor functional recovery.
 - Viability does not automatically mean revascularization improves survival.
 
-## References
+## References { data-search-exclude }
 
 - [ASNC PET Viability Practice Points][asnc]
 - [REVIVED-BCIS2][revived]

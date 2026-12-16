@@ -193,7 +193,7 @@ TEE better evaluates the thoracic aorta when an embolic source is suspected, alt
 - Persistent antegrade diastolic flow is an important clue to coarctation.
 - Avoid calling a 1–2 mm interval difference true growth without reviewing technique.
 
-## References
+## References { data-search-exclude }
 
 1. [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease][1]
 2. [Multimodality Imaging of Diseases of the Thoracic Aorta in Adults — ASE/EACVI, 2015][2]

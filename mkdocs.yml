@@ -66,7 +66,7 @@ theme:
   # Fonts are self-hosted: see @font-face in assets/stylesheets/custom.css
   font: false
   favicon: favicon.ico
-  logo: assets/images/icon-logo/D2-48x48.svg
+  logo: assets/images/icon-logo/D2.svg
 
 # Plugins
 plugins:
@@ -77,6 +77,10 @@ plugins:
       post_url_format: "{date}/{slug}"
   - tags:
   - search:
+      pipeline:
+        - stemmer
+        - stopWordFilter
+        - trimmer
       separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;'
   # Optimizations:
   # - Minify plugin moved after git-revision for better caching
@@ -94,7 +98,7 @@ plugins:
       htmlmin_opts:
         remove_comments: true
       css_files:
-        - assets/stylesheets/extra.css
+        - assets/stylesheets/custom.css
 
 # Hooks
 hooks:
@@ -121,7 +125,7 @@ extra:
 
 # Extra CSS
 extra_css:
-  - assets/stylesheets/extra.css
+  - assets/stylesheets/custom.css
 
 # Extensions
 markdown_extensions:

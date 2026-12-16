@@ -113,7 +113,7 @@ These require different patient preparation and should not be interpreted as rou
 - High resting flow can lower MFR despite adequate stress flow.
 - PET flow results must be interpreted with perfusion, function, stress adequacy, and clinical context.
 
-## References
+## References { data-search-exclude }
 
 - [ASNC Cardiac PET Resources][pet]
 - [ASNC Practical Guide to Myocardial Blood Flow][flow]

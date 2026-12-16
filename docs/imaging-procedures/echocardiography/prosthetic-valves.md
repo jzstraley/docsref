@@ -175,7 +175,7 @@ TEE evaluates masses and regurgitation. CT is particularly useful for leaflet mo
 - Mechanical valves normally have small washing jets.
 - Use TEE, CT, or fluoroscopy when TTE cannot define the mechanism.
 
-## References
+## References { data-search-exclude }
 
 1. [Guidelines for the Evaluation of Prosthetic Valve Function With Cardiovascular Imaging — ASE, 2024][1]
 2. [Guidelines for the Evaluation of Valvular Regurgitation After Percutaneous Valve Repair or Replacement — ASE, 2019][2]

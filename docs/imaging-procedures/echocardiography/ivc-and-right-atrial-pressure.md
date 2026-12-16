@@ -125,7 +125,7 @@ The IVC was not adequately visualized; RAP could not be estimated.
 - Do not equate IVC size with volume status or fluid responsiveness.
 - State when RAP cannot be reliably estimated.
 
-## References
+## References { data-search-exclude }
 
 - [ASE Guidelines for Echocardiographic Assessment of the Right Heart and Pulmonary Hypertension, 2025](https://www.asecho.org/guideline/right-heart-in-adults-pulmonary-hypertension/)
 - [ASE Guidelines for Performing a Comprehensive TTE in Adults, 2019](https://www.asecho.org/guideline/comprehensive-tte-in-adults/)

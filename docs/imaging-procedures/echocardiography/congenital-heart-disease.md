@@ -183,7 +183,7 @@ Congenital cardiology review, TEE, CT, or CMR should be considered when:
 - Normal velocities do not exclude Fontan, conduit, or baffle obstruction.
 - Complex congenital studies should be interpreted with congenital imaging expertise.
 
-## References
+## References { data-search-exclude }
 
 1. [2018 AHA/ACC Guideline for the Management of Adults With Congenital Heart Disease][1]
 2. [Guidelines for the Echocardiographic Assessment of Atrial Septal Defect and Patent Foramen Ovale — ASE/SCAI][2]

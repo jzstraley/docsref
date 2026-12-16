@@ -101,7 +101,7 @@ Normal variants are identified by their characteristic location, attachment, tex
 - Near-field clutter is a major pitfall when assessing the LV apex.
 - Report uncertainty and recommend additional imaging when it would change management.
 
-## References
+## References { data-search-exclude }
 
 1. [Identification and Mitigation of Cardiac Ultrasound Artifacts — ASE, 2026][1]
 2. [Comprehensive Transthoracic Echocardiographic Examination — ASE, 2019][2]

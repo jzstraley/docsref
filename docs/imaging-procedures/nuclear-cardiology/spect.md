@@ -126,7 +126,7 @@ Include:
 - A normal relative study does not exclude balanced ischemia.
 - Review raw data before interpreting reconstructed images.
 
-## References
+## References { data-search-exclude }
 
 - [ASNC SPECT: Stress, Protocols, and Tracers][protocols]
 - [ASNC SPECT Instrumentation and Interpretation][interpretation]

@@ -116,7 +116,7 @@ For low-flow, low-gradient AS, low-dose dobutamine assesses changes in flow, gra
 - A biphasic dobutamine response indicates viable, ischemic myocardium.
 - Report workload, symptoms, ECG findings, hemodynamic response, and image quality.
 
-## References
+## References { data-search-exclude }
 
 1. [Stress Echocardiography in Ischemic Heart Disease — ASE, 2020][1]
 2. [Stress Echocardiography in Nonischemic Heart Disease — EACVI/ASE, 2017][2]

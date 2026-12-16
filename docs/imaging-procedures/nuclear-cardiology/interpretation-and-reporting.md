@@ -146,7 +146,7 @@ Include:
 - Report high-risk nonperfusion findings.
 - Automated analysis supports—but does not replace—visual interpretation.
 
-## References
+## References { data-search-exclude }
 
 1. [ASNC Imaging Guidelines for SPECT Nuclear Cardiology Procedures][1]
 2. [ASNC Practice Standards and Guidelines][2]

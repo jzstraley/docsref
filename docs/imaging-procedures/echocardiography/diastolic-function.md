@@ -133,7 +133,7 @@ Normal resting LAP does not exclude HFpEF. Consider diastolic exercise echocardi
 - E/A ≥2 with supporting evidence indicates restrictive filling and elevated LAP.
 - Diastolic grade and estimated LAP should both appear in the report when feasible.
 
-## References
+## References { data-search-exclude }
 
 1. [Recommendations for the Evaluation of Left Venticular Diastolic Function by Echocardiography and for HFpEF Diagnosis: An Update From the ASE — 2025][1]
 2. [Recommendations for the Evaluation of Left Ventricular Diastolic Function by Echocardiography — ASE/EACVI, 2016][2]

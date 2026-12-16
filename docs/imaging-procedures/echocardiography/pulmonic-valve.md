@@ -160,7 +160,7 @@ The valve may remain fixed in a partially open position.
 - RVOT acceleration time reflects pulmonary vascular hemodynamics, not valve stenosis.
 - Trace or mild PR is commonly physiologic.
 
-## References
+## References { data-search-exclude }
 
 1. [Guidelines for the Echocardiographic Assessment of the Right Heart in Adults — ASE, 2025][1]
 2. [Echocardiographic Assessment of Valve Stenosis — EAE/ASE][2]

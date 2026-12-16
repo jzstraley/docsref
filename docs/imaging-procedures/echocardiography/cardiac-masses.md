@@ -164,7 +164,7 @@ A normal variant should have a characteristic location and attachment and remain
 - TEE is best for small valvular, atrial, and LAA masses.
 - CMR is generally the preferred modality for tissue characterization.
 
-## References
+## References { data-search-exclude }
 
 1. [Multimodality Imaging in the Diagnostic Work-Up of Cardiac Masses — JACC: CardioOncology, 2024][1]
 2. [Cardiac Tumors: State-of-the-Art Review — JACC: CardioOncology][2]

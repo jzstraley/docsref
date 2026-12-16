@@ -178,7 +178,7 @@ Quality-control failure should be corrected before clinical imaging continues.
 - Attenuation-correction misregistration may create new artifacts.
 - Review quality-control results before attributing an abnormality to the patient.
 
-## References
+## References { data-search-exclude }
 
 1. [SPECT Instrumentation and Quality Assurance — ASNC][1]
 2. [ASNC Nuclear Cardiology Imaging Guidelines][2]

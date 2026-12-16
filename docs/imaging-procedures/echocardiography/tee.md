@@ -143,7 +143,7 @@ Three-dimensional imaging is particularly helpful for scallop localization and p
 - TEE does not completely visualize every portion of the ascending aorta.
 - Document structures not evaluated because of technical or patient limitations.
 
-## References
+## References { data-search-exclude }
 
 1. [Comprehensive Transesophageal Echocardiographic Examination — ASE/SCA, 2013][1]
 2. [ASD and PFO Assessment — ASE/SCAI, 2015][2]

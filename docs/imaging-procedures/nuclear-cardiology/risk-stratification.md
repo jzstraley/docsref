@@ -108,7 +108,7 @@ Suspect balanced ischemia when a normal-appearing study is accompanied by:
 - A normal scan is not automatically low risk if other findings are high risk.
 - PET flow can identify diffuse disease missed by relative perfusion imaging.
 
-## References
+## References { data-search-exclude }
 
 - [ASNC Clinical Guidelines][asnc]
 - [ASNC SPECT Quality Metrics][quality]

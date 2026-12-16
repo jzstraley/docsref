@@ -134,7 +134,7 @@ Most routine diagnostic studies do not require isolation, but instructions shoul
 - Use tracer-specific instructions.
 - Follow institutional radiation-safety procedures for spills and unusual exposures.
 
-## References
+## References { data-search-exclude }
 
 1. [NRC Standards for Protection Against Radiation — 10 CFR Part 20][1]
 2. [ASNC SPECT Protocols and Tracers Guidelines][2]
