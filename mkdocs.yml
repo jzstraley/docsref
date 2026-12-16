@@ -108,9 +108,21 @@ hooks:
   - overrides/hooks/translations.py
   - overrides/hooks/link_targets.py
   - overrides/hooks/lazy_images.py
+  - overrides/hooks/redirects.py
 
 # Additional configuration
 extra:
+  # Moved pages: old path -> new path (written by overrides/hooks/redirects.py)
+  redirects:
+    reference/cardiology/heart-failure/cardiogenic-shock.md: reference/cardiology/critical-care/cardiogenic-shock.md
+    reference/cardiology/heart-failure/mechanical-circulatory-support.md: reference/cardiology/critical-care/mechanical-circulatory-support.md
+    reference/cardiology/electrophysiology/ekg.md: imaging-procedures/ecg/index.md
+    reference/cardiology/electrophysiology/qtc.md: imaging-procedures/ecg/qtc.md
+    reference/cardiology/pericardial-disease/pericardial-disease.md: reference/cardiology/pericardial-disease/index.md
+    imaging-procedures/diagnostic-catheterization/index.md: reference/interventional/diagnostic-catheterization/index.md
+    imaging-procedures/diagnostic-catheterization/resources.md: reference/interventional/diagnostic-catheterization/resources.md
+    imaging-procedures/interventional-cardiology/index.md: reference/interventional/index.md
+    imaging-procedures/interventional-cardiology/bifurcation-stenting.md: reference/interventional/pci/bifurcation-stenting.md
   status:
     new: Recently added
     deprecated: Deprecated
@@ -241,6 +253,8 @@ nav:
 
       # ========================================================
       # CARDIOLOGY
+      # Planned pages live in TODO.md, not here.
+      # Map: /audits/site-architecture.md (project files)
       # ========================================================
       - Cardiology:
           - Overview: reference/cardiology/index.md
@@ -249,147 +263,72 @@ nav:
               - Chest Pain: reference/cardiology/presentations/chest-pain.md
               - Palpitations: reference/cardiology/presentations/palpitations.md
               - Syncope: reference/cardiology/presentations/syncope.md
-              # TODO: Dyspnea
-              # TODO: Edema
-              # TODO: Elevated Troponin
-              # TODO: Hypotension
-              # TODO: Bradycardia
-              # TODO: Wide-Complex Tachycardia
-              # TODO: New Murmur
-              # TODO: Cardiac Arrest
 
           - Coronary Artery Disease:
               - Overview: reference/cardiology/coronary-disease/index.md
               - Stable Ischemic Disease: reference/cardiology/coronary-disease/stable-ischemic-disease.md
-              - Acute Coronary Syndromes: reference/cardiology/coronary-disease/acs.md
               - Vasospastic Angina: reference/cardiology/coronary-disease/vasospastic-angina.md
-              # TODO: STEMI
-              # TODO: NSTEMI
-              # TODO: Unstable Angina
-              # TODO: MINOCA
-              # TODO: INOCA and Microvascular Angina
-              # TODO: Spontaneous Coronary Artery Dissection
-              # TODO: Coronary Anomalies
-              # TODO: Post-MI Complications (mechanical complications, RV infarction, post-MI pericarditis, LV thrombus, peri-infarct arrhythmias; covered only in the pre-2026 ACS page, now in git history)
+              - Acute Coronary Syndromes:
+                  - Overview: reference/cardiology/coronary-disease/acs/index.md
 
-          - Heart Failure:
-              - Heart Failure Basics: reference/cardiology/heart-failure/basics-hf.md
-              - Acute Heart Failure: reference/cardiology/heart-failure/acute-hf.md
-              - Chronic Heart Failure: reference/cardiology/heart-failure/chronic-hf.md
-              - Cardiogenic Shock: reference/cardiology/heart-failure/cardiogenic-shock.md
-              - Mechanical Circulatory Support: reference/cardiology/heart-failure/mechanical-circulatory-support.md
-              - HFrEF: reference/cardiology/heart-failure/hfref.md
-              # TODO: HFmrEF and HFimpEF
-              # TODO: HFpEF
-              # TODO: Right-Heart Failure
-              # TODO: Advanced Heart Failure
-              # TODO: Diuretic Resistance
-              # TODO: Inotropes and Vasopressors
+          - Heart Failure & Cardiomyopathy:
+              - Heart Failure:
+                  - Heart Failure Basics: reference/cardiology/heart-failure/basics-hf.md
+                  - HFrEF: reference/cardiology/heart-failure/hfref.md
+                  - Chronic Heart Failure: reference/cardiology/heart-failure/chronic-hf.md
+                  - Acute Heart Failure: reference/cardiology/heart-failure/acute-hf.md
+              - Cardiomyopathies:
+                  - Dilated Cardiomyopathy: reference/cardiology/cardiomyopathies/dcm.md
+                  - Hypertrophic Cardiomyopathy: reference/cardiology/cardiomyopathies/hcm.md
+                  - Restrictive Cardiomyopathy: reference/cardiology/cardiomyopathies/rcm.md
+                  - Other Cardiomyopathies: reference/cardiology/cardiomyopathies/other.md
 
-          - Cardiomyopathies:
-              - Hypertrophic Cardiomyopathy: reference/cardiology/cardiomyopathies/hcm.md
-              - Restrictive Cardiomyopathy: reference/cardiology/cardiomyopathies/rcm.md
-              - Dilated Cardiomyopathy: reference/cardiology/cardiomyopathies/dcm.md
-              - Other Cardiomyopathies: reference/cardiology/cardiomyopathies/other.md
-              # TODO: Cardiac Amyloidosis
-              # TODO: Cardiac Sarcoidosis
-              # TODO: Arrhythmogenic Cardiomyopathy
-              # TODO: Stress Cardiomyopathy
-              # TODO: Myocarditis
-              # TODO: Peripartum Cardiomyopathy
-              # TODO: Toxic Cardiomyopathies
-              # TODO: Athlete's Heart
-
-          - Electrophysiology:
-              - ECG Approach: reference/cardiology/electrophysiology/ekg.md
+          - Arrhythmias & Electrophysiology:
+              - Conduction Disorders: reference/cardiology/electrophysiology/conduction.md
+              - Sinus Node Disorders: reference/cardiology/electrophysiology/sinus-node-disorders.md
               - Atrial Fibrillation: reference/cardiology/electrophysiology/atrial-fibrillation.md
               - Atrial Flutter: reference/cardiology/electrophysiology/atrial-flutter.md
-              - Multifocal Atrial Tachycardia: reference/cardiology/electrophysiology/mat.md
-              - Cardioversion: reference/cardiology/electrophysiology/cardioversion.md
-              - Sinus Node Disorders: reference/cardiology/electrophysiology/sinus-node-disorders.md
-              - Conduction Disorders: reference/cardiology/electrophysiology/conduction.md
               - Supraventricular Tachycardia: reference/cardiology/electrophysiology/svt.md
+              - Multifocal Atrial Tachycardia: reference/cardiology/electrophysiology/mat.md
               - Ventricular Arrhythmias: reference/cardiology/electrophysiology/ventricular-arrhythmias.md
-              - QTc Disorders: reference/cardiology/electrophysiology/qtc.md
               - EP Emergencies: reference/cardiology/electrophysiology/emergencies.md
               - Cardiac Implantable Devices: reference/cardiology/electrophysiology/cieds.md
-              # TODO: Premature Atrial Contractions
-              # TODO: Premature Ventricular Contractions
-              # TODO: AV Block
-              # TODO: Bundle-Branch Block
-              # TODO: Pre-excitation and WPW
-              # TODO: Junctional Rhythms
-              # TODO: Tachycardia-Mediated Cardiomyopathy
-              # TODO: Device Interrogation
-              # TODO: Pacemaker Troubleshooting
-              # TODO: Electrical Storm
-              # TODO: EP Studies and Ablation
+              - Cardioversion: reference/cardiology/electrophysiology/cardioversion.md
 
-          - Valvular & Structural Heart Disease:
+          - Valvular Heart Disease:
               - Overview: reference/cardiology/valvular-structural/index.md
               - Aortic Stenosis: reference/cardiology/valvular-structural/aortic-stenosis.md
               - Aortic Regurgitation: reference/cardiology/valvular-structural/aortic-regurgitation.md
               - Mitral Stenosis: reference/cardiology/valvular-structural/mitral-stenosis.md
               - Mitral Regurgitation: reference/cardiology/valvular-structural/mitral-regurgitation.md
-              # TODO: Tricuspid Regurgitation
-              # TODO: Tricuspid Stenosis
-              # TODO: Pulmonic Valve Disease
-              # TODO: Prosthetic Valves
-              # TODO: Prosthetic Valve Dysfunction
-              # TODO: Infective Endocarditis
-              # TODO: Paravalvular Leak
-              # TODO: TAVR
-              # TODO: Mitral TEER
-              # TODO: Left Atrial Appendage Occlusion
-              # TODO: ASD and PFO Closure
+
+          - Pericardial Disease:
+              - Overview: reference/cardiology/pericardial-disease/index.md
 
           - Adult Congenital Heart Disease:
               - Overview: reference/cardiology/adult-congenital-heart-disease/index.md
 
-          - Pericardial Disease:
-              - Overview: reference/cardiology/pericardial-disease/pericardial-disease.md
-              # TODO: Acute Pericarditis
-              # TODO: Pericardial Effusion
-              # TODO: Cardiac Tamponade
-              # TODO: Constrictive Pericarditis
-              # TODO: Effusive-Constrictive Pericarditis
-              # TODO: Pericardial Masses and Cysts
-
-          - Pulmonary Hypertension & Right Ventricle:
+          - Pulmonary Circulation & Right Heart:
               - Cor Pulmonale: reference/cardiology/pulmonary-hypertension-rv/cor-pulmonale.md
-              # TODO: Right-Ventricular Anatomy
-              # TODO: Right-Ventricular Function
-              # TODO: Acute RV Failure
-              # TODO: Pulmonary Hypertension
-              # TODO: Pulmonary Arterial Hypertension
-              # TODO: Chronic Thromboembolic Pulmonary Hypertension
-              # TODO: Acute Pulmonary Embolism
-              # TODO: RHC in Pulmonary Hypertension
 
-          - Hypertension & Vascular Medicine:
+          - Vascular Medicine & Hypertension:
               - Overview: reference/cardiology/hypertension-vascular/index.md
               - Hypertension: reference/cardiology/hypertension-vascular/hypertension.md
-              # TODO: Hypertensive Emergency
-              # TODO: Resistant Hypertension
-              # TODO: Secondary Hypertension
-              # TODO: Aortic Aneurysm
-              # TODO: Aortic Dissection
-              # TODO: Aortitis
-              # TODO: Aortic Atheroma
-              # TODO: Peripheral Arterial Disease
-              # TODO: Carotid Disease
-              # TODO: Mesenteric Ischemia
-              # TODO: Renal Artery Stenosis
 
-          # Future: Prevention & Special Populations
-          # TODO: Dyslipidemia
-          # TODO: Cardiovascular Risk Assessment
-          # TODO: Obesity and Cardiovascular Disease
-          # TODO: Diabetes and Cardiovascular Disease
-          # TODO: Cardio-Obstetrics
-          # TODO: Cardio-Oncology
-          # TODO: Geriatric Cardiology
-          # TODO: Sports Cardiology
+          - Critical Care Cardiology:
+              - Cardiogenic Shock: reference/cardiology/critical-care/cardiogenic-shock.md
+              - Mechanical Circulatory Support: reference/cardiology/critical-care/mechanical-circulatory-support.md
+
+      # ========================================================
+      # INTERVENTIONAL CARDIOLOGY
+      # ========================================================
+      - Interventional Cardiology:
+          - Overview: reference/interventional/index.md
+          - Diagnostic Catheterization:
+              - Overview: reference/interventional/diagnostic-catheterization/index.md
+              - Resources: reference/interventional/diagnostic-catheterization/resources.md
+          - PCI:
+              - Bifurcation Stenting: reference/interventional/pci/bifurcation-stenting.md
 
       # ========================================================
       # PHARMACOLOGY
@@ -467,36 +406,41 @@ nav:
               - Steroids: reference/pharmacology/hematology-inflammation/steroids.md
 
   # ============================================================
-  # IMAGING & PROCEDURES
+  # TESTING & PROCEDURES (folder stays imaging-procedures/)
   # ============================================================
-  - Imaging & Procedures:
+  - Testing & Procedures:
       - Overview: imaging-procedures/index.md
       - Choosing the Right Cardiac Test: imaging-procedures/test-selection.md
+
+      - Electrocardiography:
+          - ECG Approach: imaging-procedures/ecg/index.md
+          - QTc Disorders: imaging-procedures/ecg/qtc.md
+
       - Stress Testing: imaging-procedures/stress-testing.md
 
       - Echocardiography:
           - Overview: imaging-procedures/echocardiography/index.md
           - Echo Fundamentals: imaging-procedures/echocardiography/fundamentals.md
+          - Hemodynamics by Echo: imaging-procedures/echocardiography/hemodynamics-by-echo.md
           - Indications: imaging-procedures/echocardiography/indications.md
+          - Transesophageal Echocardiography: imaging-procedures/echocardiography/tee.md
           - Left Ventricle: imaging-procedures/echocardiography/left-ventricle.md
-          - Right Ventricle: imaging-procedures/echocardiography/right-ventricle.md
-          - Right Atrium: imaging-procedures/echocardiography/right-atrium.md
-          - Left Atrium: imaging-procedures/echocardiography/left-atrium.md
-          - IVC and Right Atrial Pressure: imaging-procedures/echocardiography/ivc-and-right-atrial-pressure.md
-          - Septum: imaging-procedures/echocardiography/septum.md
           - Diastolic Function: imaging-procedures/echocardiography/diastolic-function.md
-          - Aortic Valve: imaging-procedures/echocardiography/aortic-valve.md
+          - Right Ventricle: imaging-procedures/echocardiography/right-ventricle.md
+          - Left Atrium: imaging-procedures/echocardiography/left-atrium.md
+          - Right Atrium: imaging-procedures/echocardiography/right-atrium.md
+          - Septum: imaging-procedures/echocardiography/septum.md
           - Mitral Valve: imaging-procedures/echocardiography/mitral-valve.md
+          - Aortic Valve: imaging-procedures/echocardiography/aortic-valve.md
           - Tricuspid Valve: imaging-procedures/echocardiography/tricuspid-valve.md
           - Pulmonic Valve: imaging-procedures/echocardiography/pulmonic-valve.md
           - Prosthetic Valves: imaging-procedures/echocardiography/prosthetic-valves.md
-          - Intracardiac Shunts: imaging-procedures/echocardiography/intracardiac-shunts.md
           - Pericardium: imaging-procedures/echocardiography/pericardium.md
           - Aorta: imaging-procedures/echocardiography/aorta.md
+          - IVC and Right Atrial Pressure: imaging-procedures/echocardiography/ivc-and-right-atrial-pressure.md
+          - Intracardiac Shunts: imaging-procedures/echocardiography/intracardiac-shunts.md
           - Congenital Heart Disease: imaging-procedures/echocardiography/congenital-heart-disease.md
-          - Transesophageal Echocardiography: imaging-procedures/echocardiography/tee.md
           - Stress Echocardiography: imaging-procedures/echocardiography/stress-echocardiography.md
-          - Hemodynamics by Echo: imaging-procedures/echocardiography/hemodynamics-by-echo.md
           - Cardiac Masses: imaging-procedures/echocardiography/cardiac-masses.md
           - Artifacts and Mimics: imaging-procedures/echocardiography/artifacts-and-mimics.md
           - Reporting Guide: imaging-procedures/echocardiography/reporting-guide.md
@@ -519,63 +463,9 @@ nav:
 
       - Cardiac CT:
           - Overview: imaging-procedures/cardiac-ct/index.md
-          # TODO: CT Fundamentals
-          # TODO: Acquisition and Protocols
-          # TODO: Coronary Anatomy
-          # TODO: Coronary CTA
-          # TODO: Calcium Scoring
-          # TODO: Plaque Characterization
-          # TODO: CT-FFR
-          # TODO: Structural Heart CT
-          # TODO: TAVR Planning
-          # TODO: Pulmonary Vein CT
-          # TODO: Congenital CT
-          # TODO: Aortic CT
-          # TODO: Artifacts and Pitfalls
-          # TODO: Reporting Guide
-          # TODO: Resources
 
       - Cardiac MRI:
           - Overview: imaging-procedures/cardiac-mri/index.md
-          # TODO: CMR Fundamentals
-          # TODO: Sequences
-          # TODO: Ventricular Function
-          # TODO: Late Gadolinium Enhancement
-          # TODO: T1 and T2 Mapping
-          # TODO: Cardiomyopathies
-          # TODO: Myocarditis
-          # TODO: Ischemic Heart Disease
-          # TODO: Viability
-          # TODO: Valvular Disease
-          # TODO: Congenital Heart Disease
-          # TODO: Cardiac Masses
-          # TODO: Pericardial Disease
-          # TODO: Artifacts and Pitfalls
-          # TODO: Reporting Guide
-          # TODO: Resources
-
-      - Diagnostic Catheterization:
-          - Overview: imaging-procedures/diagnostic-catheterization/index.md
-        #  - Cath Lab Fundamentals: imaging-procedures/diagnostic-catheterization/cath-lab-fundamentals.md
-        #  - Coronary Angiography: imaging-procedures/diagnostic-catheterization/coronary-angiography.md
-        #  - Hemodynamics:
-        #      - Overview: imaging-procedures/diagnostic-catheterization/hemodynamics/index.md
-        #      - Right Heart Catheterization: imaging-procedures/diagnostic-catheterization/hemodynamics/right-heart-catheterization.md
-        #      - Cardiac Output: imaging-procedures/diagnostic-catheterization/hemodynamics/cardiac-output.md
-        #      - Shunt Calculations: imaging-procedures/diagnostic-catheterization/hemodynamics/shunt-calculations.md
-        #      - Valve Hemodynamics: imaging-procedures/diagnostic-catheterization/hemodynamics/valve-hemodynamics.md
-        #      - Constriction vs Restriction: imaging-procedures/diagnostic-catheterization/hemodynamics/constriction-vs-restriction.md
-        #  - Coronary Physiology: imaging-procedures/diagnostic-catheterization/coronary-physiology.md
-        #  - Complications: imaging-procedures/diagnostic-catheterization/complications.md
-        #  - Cath Report Writing: imaging-procedures/diagnostic-catheterization/cath-report-writing.md
-          - Resources: imaging-procedures/diagnostic-catheterization/resources.md
-
-      - Interventional Cardiology:
-          - Overview: imaging-procedures/interventional-cardiology/index.md
-          - PCI Techniques:
-              - Bifurcation Stenting: imaging-procedures/interventional-cardiology/bifurcation-stenting.md
-          # Future groups: Fundamentals, Access, Equipment, PCI Techniques,
-          # Imaging & Physiology, Complications & Bailouts, Acute & Complex Care
 
   # ============================================================
   # LEARN BY LEVEL

@@ -16,7 +16,7 @@ Cardiac imaging should begin with the clinical question rather than the modality
 - [Nuclear Cardiology](nuclear-cardiology/index.md) — myocardial perfusion, viability, amyloidosis, inflammation, and ventricular function
 - [Cardiac CT](cardiac-ct/index.md) — coronary anatomy, calcium, cardiac structures, and procedural planning
 - [Cardiac MRI](cardiac-mri/index.md) — ventricular function, tissue characterization, flow, viability, and cardiomyopathy
-- [Diagnostic Catheterization](diagnostic-catheterization/index.md) — invasive coronary assessment and direct hemodynamic measurement
+- [Diagnostic Catheterization](../reference/interventional/diagnostic-catheterization/index.md) — invasive coronary assessment and direct hemodynamic measurement
 
 ## Choosing a Test
 

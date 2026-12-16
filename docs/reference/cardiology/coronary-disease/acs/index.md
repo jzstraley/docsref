@@ -121,8 +121,8 @@ Covers STEMI and NSTE-ACS (NSTEMI and unstable angina) from first medical contac
     - RCT (n = 706); AMI with shock and multivessel disease.
     - 30-day death or RRT: culprit-only 45.9% vs immediate multivessel 55.4% (RR 0.83; 95% CI 0.71-0.96); death alone RR 0.84 (0.72-0.98).
     - Proposed mechanism: added contrast, procedure time, and periprocedural ischemia in a patient with no physiologic reserve.
-- **[Mechanical circulatory support](/reference/cardiology/heart-failure/mechanical-circulatory-support/)**
-  - **Microaxial flow pump: reasonable in selected patients with [cardiogenic shock](/reference/cardiology/heart-failure/cardiogenic-shock/) to reduce death**, at the cost of more bleeding, limb ischemia, and renal failure than usual care; requires deliberate vascular access and weaning plans ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)). The supporting evidence is a single STEMI-only trial.
+- **[Mechanical circulatory support](/reference/cardiology/critical-care/mechanical-circulatory-support/)**
+  - **Microaxial flow pump: reasonable in selected patients with [cardiogenic shock](/reference/cardiology/critical-care/cardiogenic-shock/) to reduce death**, at the cost of more bleeding, limb ischemia, and renal failure than usual care; requires deliberate vascular access and weaning plans ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)). The supporting evidence is a single STEMI-only trial.
     - [DanGer Shock (2024)](https://pubmed.ncbi.nlm.nih.gov/38587239/)
       - RCT (n = 355 analyzed); **STEMI** with cardiogenic shock; Impella CP plus standard care vs standard care.
       - 180-day all-cause death 45.8% vs 58.5% (HR 0.74; 95% CI 0.55-0.99).

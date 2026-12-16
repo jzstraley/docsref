@@ -1,10 +1,14 @@
 # DocsRef To-Do
 
-Planned pages, grouped by where they will sit in the nav. Generated from the `# TODO` comments in `mkdocs.yml` (December 2026); keep both in sync when a page is added.
+Planned pages, grouped by where they will sit in the nav. This file is the only list of unwritten pages: they stay out of `mkdocs.yml` until written (no empty pages in the nav). Cardiology, Interventional, and Testing & Procedures follow the December 2026 architecture map. Items marked *(merge)* are consolidations of existing pages: retire the old page only after every piece of its unique content is accounted for in the destination, then add a redirect under `extra.redirects` in `mkdocs.yml`.
 
 ## Up Next
 
-- [ ] **Post-MI Complications** (Reference › Cardiology › Coronary Artery Disease). Mechanical complications (papillary muscle rupture, free wall rupture, VSR), RV infarction, post-MI pericarditis, LV thrombus, peri-infarct arrhythmias. The 2026 ACS rewrite does not cover these; the pre-2026 `acs.md` section is in git history but was uncited and should not be ported as is.
+- [ ] **Post-MI Complications** (CAD › ACS). Mechanical complications, RV infarction, post-MI pericarditis, LV thrombus, peri-infarct arrhythmias. The pre-2026 `acs.md` section is in git history but was uncited; do not port it as is.
+- [ ] **STEMI** (CAD › ACS)
+- [ ] **NSTE-ACS (NSTEMI and Unstable Angina)** (CAD › ACS)
+- [ ] **Heart Failure Pharmacotherapy** (HF & Cardiomyopathy › Heart Failure)
+- [ ] **HFpEF and HFmrEF** (HF & Cardiomyopathy › Heart Failure)
 
 ## Reference › Internal Medicine › General Medicine
 
@@ -15,161 +19,156 @@ Planned pages, grouped by where they will sit in the nav. Generated from the `# 
 
 ## Reference › Cardiology › Presentations
 
-- [ ] Dyspnea
-- [ ] Edema
-- [ ] Elevated Troponin
-- [ ] Hypotension
-- [ ] Bradycardia
-- [ ] Wide-Complex Tachycardia
-- [ ] New Murmur
-- [ ] Cardiac Arrest
+- [ ] Dyspnea (includes edema)
+- [ ] Elevated Troponin and Myocardial Injury (owns the Universal Definition of MI; ACS summarizes and links)
+- [ ] Wide-Complex Tachycardia (diagnostic approach; management stays in Ventricular Arrhythmias)
+- [ ] Heart Sounds and Murmurs (replaces "New Murmur")
 
 ## Reference › Cardiology › Coronary Artery Disease
 
-- [ ] STEMI
-- [ ] NSTEMI
-- [ ] Unstable Angina
-- [ ] MINOCA
-- [ ] INOCA and Microvascular Angina
+- [ ] Chronic Coronary Disease (rename and expand Stable Ischemic Disease)
+- [ ] ANOCA/INOCA: Microvascular and Vasospastic Angina *(merge vasospastic-angina; may split into two pages later)*
+- [ ] Antithrombotic Therapy in Coronary Disease (DAPT, de-escalation, HBR, AF plus PCI)
+- [ ] MINOCA *(merge from cardiomyopathies/other)*
 - [ ] Spontaneous Coronary Artery Dissection
-- [ ] Coronary Anomalies
+- [ ] ACS overview: becomes a summary hub once STEMI, NSTE-ACS, and Post-MI Complications exist
 
-## Reference › Cardiology › Heart Failure
+## Reference › Cardiology › Heart Failure & Cardiomyopathy
 
-- [ ] HFmrEF and HFimpEF
-- [ ] HFpEF
-- [ ] Right-Heart Failure
-- [ ] Advanced Heart Failure
-- [ ] Diuretic Resistance
-- [ ] Inotropes and Vasopressors
-
-## Reference › Cardiology › Cardiomyopathies
-
-- [ ] Cardiac Amyloidosis
-- [ ] Cardiac Sarcoidosis
+- [ ] Heart Failure overview and classification *(merge basics-hf into a section index)*
+- [ ] Retire Chronic Heart Failure *(merge: HFrEF content into hfref, HFpEF content into HFpEF and HFmrEF, rest into HF Pharmacotherapy; only after content audit)*
+- [ ] HFimpEF section on the HFrEF page
+- [ ] Diuretic resistance section on Acute Heart Failure
+- [ ] Advanced Heart Failure and Durable LVAD
+- [ ] Heart Transplantation
+- [ ] Cardiomyopathy overview (classification, genetics, LV noncompaction as a phenotype)
 - [ ] Arrhythmogenic Cardiomyopathy
-- [ ] Stress Cardiomyopathy
+- [ ] Cardiac Amyloidosis *(split from rcm)*
+- [ ] Cardiac Sarcoidosis *(split from rcm)*
 - [ ] Myocarditis
-- [ ] Peripartum Cardiomyopathy
-- [ ] Toxic Cardiomyopathies
-- [ ] Athlete's Heart
+- [ ] Takotsubo Syndrome *(split from cardiomyopathies/other)*
 
-## Reference › Cardiology › Electrophysiology
+## Reference › Cardiology › Arrhythmias & Electrophysiology
 
-- [ ] Premature Atrial Contractions
-- [ ] Premature Ventricular Contractions
-- [ ] AV Block
-- [ ] Bundle-Branch Block
-- [ ] Pre-excitation and WPW
-- [ ] Junctional Rhythms
-- [ ] Tachycardia-Mediated Cardiomyopathy
-- [ ] Device Interrogation
-- [ ] Pacemaker Troubleshooting
-- [ ] Electrical Storm
+- [ ] EP overview: conduction anatomy, mechanisms, ambulatory monitoring *(merge conduction)*; monitoring may become its own page
+- [ ] Bradycardia and Conduction Disease *(merge sinus-node-disorders)*
+- [ ] Supraventricular Tachycardia: absorb MAT *(merge mat)*, PACs, WPW
+- [ ] Inherited Arrhythmia Syndromes
+- [ ] Antiarrhythmic Pharmacotherapy (clinical use, analogous to HF Pharmacotherapy; drug-class facts stay in Pharmacology)
+- [ ] Device interrogation and troubleshooting sections on CIEDs
 - [ ] EP Studies and Ablation
+- [ ] Retire EP Emergencies *(Wellens to ECG ischemia page, rest to Cardiac Arrest; only after content audit)*
 
-## Reference › Cardiology › Valvular & Structural Heart Disease
+## Reference › Cardiology › Valvular Heart Disease
 
-- [ ] Tricuspid Regurgitation
-- [ ] Tricuspid Stenosis
+- [ ] Tricuspid Valve Disease
 - [ ] Pulmonic Valve Disease
-- [ ] Prosthetic Valves
-- [ ] Prosthetic Valve Dysfunction
+- [ ] Prosthetic Valves (selection, anticoagulation, dysfunction, PVL, PPM)
 - [ ] Infective Endocarditis
-- [ ] Paravalvular Leak
-- [ ] TAVR
-- [ ] Mitral TEER
-- [ ] Left Atrial Appendage Occlusion
-- [ ] ASD and PFO Closure
 
 ## Reference › Cardiology › Pericardial Disease
 
-- [ ] Acute Pericarditis
-- [ ] Pericardial Effusion
-- [ ] Cardiac Tamponade
-- [ ] Constrictive Pericarditis
-- [ ] Effusive-Constrictive Pericarditis
-- [ ] Pericardial Masses and Cysts
+- [ ] Acute and Recurrent Pericarditis
+- [ ] Pericardial Effusion and Tamponade
+- [ ] Constrictive Pericarditis (incl. effusive-constrictive)
 
-## Reference › Cardiology › Pulmonary Hypertension & Right Ventricle
+## Reference › Cardiology › Adult Congenital Heart Disease
 
-- [ ] Right-Ventricular Anatomy
-- [ ] Right-Ventricular Function
-- [ ] Acute RV Failure
-- [ ] Pulmonary Hypertension
-- [ ] Pulmonary Arterial Hypertension
-- [ ] Chronic Thromboembolic Pulmonary Hypertension
+- [ ] Shunt Lesions (ASD, PFO, VSD, AVSD, PDA)
+- [ ] Left-Sided Obstructive Lesions
+- [ ] Tetralogy of Fallot and Right-Sided Lesions
+- [ ] Transposition
+- [ ] Single Ventricle and Fontan
+- [ ] Coronary Anomalies
+
+## Reference › Cardiology › Pulmonary Circulation & Right Heart
+
+- [ ] Overview (RV anatomy and physiology)
+- [ ] Pulmonary Hypertension (incl. CTEPH and PH therapy)
 - [ ] Acute Pulmonary Embolism
-- [ ] RHC in Pulmonary Hypertension
+- [ ] Right Ventricular Failure *(merge cor-pulmonale)*
 
-## Reference › Cardiology › Hypertension & Vascular Medicine
+## Reference › Cardiology › Vascular Medicine & Hypertension
 
 - [ ] Hypertensive Emergency
-- [ ] Resistant Hypertension
-- [ ] Secondary Hypertension
 - [ ] Aortic Aneurysm
-- [ ] Aortic Dissection
-- [ ] Aortitis
-- [ ] Aortic Atheroma
-- [ ] Peripheral Arterial Disease
-- [ ] Carotid Disease
-- [ ] Mesenteric Ischemia
-- [ ] Renal Artery Stenosis
+- [ ] Acute Aortic Syndromes
+- [ ] Peripheral Artery Disease
+- [ ] Carotid and Cerebrovascular Disease
+- [ ] Venous Thromboembolism and Venous Disease
+- [ ] Other Arterial Disease (mesenteric, renal, FMD, aortitis)
 
-## Reference › Cardiology
+## Reference › Cardiology › Critical Care Cardiology
 
+- [ ] Cardiac Arrest and Post-Arrest Care
+
+## Reference › Cardiology › Prevention & Risk Factors
+
+- [ ] Risk Assessment and Primary Prevention
 - [ ] Dyslipidemia
-- [ ] Cardiovascular Risk Assessment
-- [ ] Obesity and Cardiovascular Disease
-- [ ] Diabetes and Cardiovascular Disease
-- [ ] Cardio-Obstetrics
+- [ ] Diabetes and Obesity
+- [ ] Cardiac Rehabilitation
+
+## Reference › Cardiology › Special Populations
+
 - [ ] Cardio-Oncology
-- [ ] Geriatric Cardiology
+- [ ] Cardio-Obstetrics
 - [ ] Sports Cardiology
+- [ ] Geriatric Cardiology
+
+## Reference › Interventional Cardiology
+
+Provisional and expected to grow; complex PCI topics (left main, calcium, CTO, complications) may each become their own page.
+
+- [ ] Cath Lab Fundamentals and Access
+- [ ] Coronary Angiography (anatomy and views)
+- [ ] Complications of Catheterization
+- [ ] Hemodynamics: Right Heart Catheterization; Cardiac Output and Shunts; Valve Hemodynamics; Constriction vs Restriction
+- [ ] Coronary Physiology and Intravascular Imaging
+- [ ] PCI Equipment
+- [ ] Complex PCI topics (left main, calcified lesions, CTO)
+- [ ] PCI Complications and Bailouts
+- [ ] Structural Interventions (TAVR; mitral and tricuspid transcatheter; LAAO; closure devices)
 
 ## Reference › Pharmacology › Cardiovascular
 
-- [ ] Heart-Failure Medications
 - [ ] Vasopressors and Inotropes
-- [ ] Pulmonary Hypertension Medications
 - [ ] Anticoagulant Reversal
 
-## Imaging & Procedures › Cardiac CT
+## Testing & Procedures › Electrocardiography
 
-- [ ] CT Fundamentals
-- [ ] Acquisition and Protocols
-- [ ] Coronary Anatomy
-- [ ] Coronary CTA
+- [ ] Fundamentals: Waves, Leads, and Axis
+- [ ] Chamber Enlargement and Hypertrophy
+- [ ] Conduction Abnormalities
+- [ ] ST Segment, T Waves, and Ischemia
+- [ ] QT Interval and Repolarization (expand QTc Disorders)
+- [ ] Electrolyte, Drug, and Special Patterns
+
+## Testing & Procedures › Echocardiography
+
+Order follows how a study is read. Echo pages own acquisition, measurement, quantitative severity criteria, integrated severity assessment, and technical limitations; disease pages own staging, surveillance, and management.
+
+- [ ] Transthoracic Echo (views and protocol)
+- [ ] Advanced Techniques (strain, 3D, contrast)
+- [ ] Atrial Assessment *(merge left-atrium and right-atrium)*
+- [ ] Congenital Heart Disease and Shunts *(merge intracardiac-shunts)*
+- [ ] Fold Indications into Fundamentals; Septum into LV and RV
+
+## Testing & Procedures › Cardiac CT
+
+- [ ] Principles, Acquisition, and Artifacts
+- [ ] Coronary CTA (anatomy, CAD-RADS, plaque, CT-FFR)
 - [ ] Calcium Scoring
-- [ ] Plaque Characterization
-- [ ] CT-FFR
-- [ ] Structural Heart CT
-- [ ] TAVR Planning
-- [ ] Pulmonary Vein CT
-- [ ] Congenital CT
-- [ ] Aortic CT
-- [ ] Artifacts and Pitfalls
-- [ ] Reporting Guide
-- [ ] Resources
+- [ ] Structural and EP CT (TAVR planning, LAA, pulmonary veins)
+- [ ] Non-Coronary CT (aorta, pericardium, masses, congenital)
 
-## Imaging & Procedures › Cardiac MRI
+## Testing & Procedures › Cardiac MRI
 
-- [ ] CMR Fundamentals
-- [ ] Sequences
-- [ ] Ventricular Function
-- [ ] Late Gadolinium Enhancement
-- [ ] T1 and T2 Mapping
-- [ ] Cardiomyopathies
-- [ ] Myocarditis
-- [ ] Ischemic Heart Disease
-- [ ] Viability
-- [ ] Valvular Disease
-- [ ] Congenital Heart Disease
-- [ ] Cardiac Masses
-- [ ] Pericardial Disease
-- [ ] Artifacts and Pitfalls
-- [ ] Reporting Guide
-- [ ] Resources
+- [ ] Overview and Sequences (incl. artifacts and safety)
+- [ ] Tissue Characterization (LGE, T1/T2, ECV)
+- [ ] Ischemia and Viability
+- [ ] Cardiomyopathy and Myocarditis
+- [ ] Structural, Pericardial, and Mass Imaging
 
 ## Learn › Student & Intern
 
