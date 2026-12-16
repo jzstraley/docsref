@@ -9,7 +9,6 @@
           "--disable-features=Translate",
           "--incognito"
         ],
-        "preLaunchTask": "Start and watch for changes",
         "url": "http://localhost:8000/",
         "webRoot": "${workspaceFolder}",
         "sourceMaps": true,
@@ -22,34 +21,22 @@
         "name": "MkDocs",
         "type": "python",
         "request": "launch",
-        "preLaunchTask": "Start and watch for changes",
         "program": "venv/bin/mkdocs",
-        "args": ["build"],
-        "env": {
-          "PYTHONPATH": "."
-        }
+        "args": ["build"]
       },
       {
         "name": "MkDocs server",
         "type": "python",
         "request": "launch",
-        "preLaunchTask": "Start and watch for changes",
         "program": "venv/bin/mkdocs",
-        "args": ["serve", "--watch-theme"],
-        "env": {
-          "PYTHONPATH": "."
-        }
+        "args": ["serve", "--watch-theme"]
       },
       {
         "name": "MkDocs server (dirty)",
         "type": "python",
         "request": "launch",
-        "preLaunchTask": "Start and watch for changes",
         "program": "venv/bin/mkdocs",
-        "args": ["serve", "--watch-theme", "--dirtyreload"],
-        "env": {
-          "PYTHONPATH": "."
-        }
+        "args": ["serve", "--watch-theme", "--dirtyreload"]
       }
     ],
     "compounds": [
