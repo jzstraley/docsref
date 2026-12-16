@@ -1,25 +1,3 @@
-/*
- * Copyright (c) 2016-2024 Martin Donath <martin.donath@squidfunk.com>
- *
- * Permission is hereby granted, free of charge, to any person obtaining a copy
- * of this software and associated documentation files (the "Software"), to
- * deal in the Software without restriction, including without limitation the
- * rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
- * sell copies of the Software, and to permit persons to whom the Software is
- * furnished to do so, subject to the following conditions:
- *
- * The above copyright notice and this permission notice shall be included in
- * all copies or substantial portions of the Software.
- *
- * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- * FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
- * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
- * FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
- * IN THE SOFTWARE.
- */
-
 import {
   Observable,
   Subject,
@@ -38,7 +16,6 @@ import {
   skip,
   startWith,
   subscribeOn,
-  switchMap,
   takeUntil,
   tap,
   withLatestFrom
@@ -137,7 +114,7 @@ export function mountContentTabs(
   return defer(() => {
     const push$ = new Subject<ContentTabs>()
     const done$ = push$.pipe(ignoreElements(), endWith(true))
-    combineLatest([push$, watchElementSize(el)])
+    combineLatest([push$, watchElementSize(el), watchElementVisibility(el)])
       .pipe(
         takeUntil(done$),
         auditTime(1, animationFrameScheduler)
@@ -281,14 +258,20 @@ export function mountContentTabs(
     /* Pause media (audio, video) on switch - see https://bit.ly/3Bk6cel */
     push$.pipe(takeUntil(done$))
       .subscribe(() => {
-        for (const media of getElements<HTMLAudioElement>("audio, video", el))
-          media.pause()
+        // If the video or audio is visible, and has autoplay enabled, it will
+        // continue playing. If it's not visible, it is paused in any case
+        for (const media of getElements<HTMLAudioElement>("audio, video", el)) {
+          if (media.offsetWidth && media.autoplay) {
+            media.play().catch(() => {}) // Just ignore errors
+          } else {
+            media.pause()
+          }
+        }
       })
 
     /* Create and return component */
-    return watchElementVisibility(el)
+    return watchContentTabs(inputs)
       .pipe(
-        switchMap(() => watchContentTabs(inputs)),
         tap(state => push$.next(state)),
         finalize(() => push$.complete()),
         map(state => ({ ref: el, ...state }))

@@ -1,23 +1,3 @@
-# Copyright (c) 2016-2024 Martin Donath <martin.donath@squidfunk.com>
-
-# Permission is hereby granted, free of charge, to any person obtaining a copy
-# of this software and associated documentation files (the "Software"), to
-# deal in the Software without restriction, including without limitation the
-# rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
-# sell copies of the Software, and to permit persons to whom the Software is
-# furnished to do so, subject to the following conditions:
-
-# The above copyright notice and this permission notice shall be included in
-# all copies or substantial portions of the Software.
-
-# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-# FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
-# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
-# FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
-# IN THE SOFTWARE.
-
 # -----------------------------------------------------------------------------
 # Disclaimer
 # -----------------------------------------------------------------------------
@@ -42,13 +22,13 @@ import sys
 
 from collections import defaultdict
 from hashlib import md5
+from html import unescape
 from io import BytesIO
 from mkdocs.commands.build import DuplicateFilter
 from mkdocs.exceptions import PluginError
 from mkdocs.plugins import BasePlugin
 from mkdocs.utils import write_file
 from shutil import copyfile
-from tempfile import NamedTemporaryFile
 
 from .config import SocialConfig
 
@@ -82,7 +62,8 @@ class SocialPlugin(BasePlugin[SocialConfig]):
     # Retrieve configuration
     def on_config(self, config):
         self.color = colors.get("indigo")
-        self.config.cards = self.config.enabled
+        if not self.config.enabled:
+            self.config.cards = False
         if not self.config.cards:
             return
 
@@ -162,7 +143,7 @@ class SocialPlugin(BasePlugin[SocialConfig]):
         self._image_promises = []
 
     # Create social cards
-    def on_page_markdown(self, markdown, page, config, files):
+    def on_page_content(self, html, page, config, files):
         if not self.config.cards:
             return
 
@@ -298,8 +279,9 @@ class SocialPlugin(BasePlugin[SocialConfig]):
         width = size[0]
         lines, words = [], []
 
-        # Remove remnant HTML tags
+        # Remove remnant HTML tags and convert HTML entities
         text = re.sub(r"(<[^>]+>)", "", text)
+        text = unescape(text)
 
         # Retrieve y-offset of textbox to correct for spacing
         yoffset = 0
@@ -338,9 +320,11 @@ class SocialPlugin(BasePlugin[SocialConfig]):
         file, _ = os.path.splitext(page.file.src_uri)
 
         # Compute page title
-        title = page.meta.get("title", page.title)
-        if not page.is_homepage:
-            title = f"{title} - {config.site_name}"
+        if page.is_homepage:
+            title = config.site_name
+        else:
+            page_title = page.meta.get("title", page.title)
+            title = f"{page_title} - {config.site_name}"
 
         # Compute page description
         description = config.site_description
@@ -441,7 +425,7 @@ class SocialPlugin(BasePlugin[SocialConfig]):
             data = data.replace("<svg", f"<svg fill=\"{fill}\"")
 
         # Convert to PNG and return image
-        svg2png(bytestring = data, write_to = file, scale = 10)
+        svg2png(bytestring = data.encode("utf-8"), write_to = file, scale = 10)
         return Image.open(file)
 
     # Retrieve font either from the card layout option or from the Material

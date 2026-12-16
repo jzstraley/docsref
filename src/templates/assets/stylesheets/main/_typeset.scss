@@ -53,6 +53,7 @@ kbd {
 .md-typeset {
   font-size: px2rem(16px);
   line-height: 1.6;
+  overflow-wrap: break-word;
   color-adjust: exact;
 
   // [print]: We'll use a smaller `font-size` for printing, so code examples
@@ -124,6 +125,11 @@ kbd {
   // Headline on level 5
   h5 {
     text-transform: uppercase;
+
+    // Don't uppercase code blocks
+    code {
+      text-transform: none;
+    }
   }
 
   // Horizontal separator
@@ -175,7 +181,7 @@ kbd {
     color: var(--md-code-fg-color);
     direction: ltr;
 
-    // [print]: Wrap text and hide scollbars
+    // [print]: Wrap text and hide scrollbar
     @media print {
       white-space: pre-wrap;
     }
@@ -188,7 +194,6 @@ kbd {
     word-break: break-word;
     background-color: var(--md-code-bg-color);
     border-radius: px2rem(2px);
-    -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
 
     // Hide outline for pointer devices
@@ -212,12 +217,11 @@ kbd {
       overflow: auto;
       word-break: normal;
       touch-action: auto;
+      scrollbar-color: var(--md-default-fg-color--lighter) transparent;
+      scrollbar-width: thin;
       outline-color: var(--md-accent-fg-color);
       box-shadow: none;
-      -webkit-box-decoration-break: slice;
       box-decoration-break: slice;
-      scrollbar-width: thin;
-      scrollbar-color: var(--md-default-fg-color--lighter) transparent;
 
       // Code block on hover
       &:hover {
@@ -263,7 +267,6 @@ kbd {
     color: inherit;
     word-break: break-word;
     background-color: var(--md-typeset-mark-color);
-    -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
   }
 
@@ -296,6 +299,12 @@ kbd {
   // Unordered list
   ul {
     list-style-type: disc;
+
+    // Hack: allow to override `list-style-type` via `type`, without breaking
+    // compatibility for explicitly setting it in CSS - see https://t.ly/izJyH
+    &[type] {
+      list-style-type: revert-layer;
+    }
   }
 
   // Unordered and ordered list
@@ -309,14 +318,30 @@ kbd {
       display: flow-root;
     }
 
-    // Nested ordered list
+    // 2nd layer nested ordered list
     ol {
       list-style-type: lower-alpha;
 
-      // Triply nested ordered list
+      // 3rd layer nested ordered list
       ol {
         list-style-type: lower-roman;
+
+        // 4th layer nested ordered list
+        ol {
+          list-style-type: upper-alpha;
+
+          // 5th layer nested ordered list
+          ol {
+            list-style-type: upper-roman;
+          }
+        }
       }
+    }
+
+    // Hack: allow to override `list-style-type` via `type`, without breaking
+    // compatibility for explicitly setting it in CSS - see https://t.ly/izJyH
+    &[type] {
+      list-style-type: revert-layer;
     }
 
     // List element
@@ -496,13 +521,10 @@ kbd {
       margin-inline-start: 0.5em;
       vertical-align: text-bottom;
       content: "";
-      transition: background-color 125ms;
-      -webkit-mask-image: var(--md-typeset-table-sort-icon);
-      -webkit-mask-repeat: no-repeat;
-      -webkit-mask-size: contain;
       mask-image: var(--md-typeset-table-sort-icon);
       mask-repeat: no-repeat;
       mask-size: contain;
+      transition: background-color 125ms;
     }
 
     // Show sort icon on hover
@@ -513,14 +535,12 @@ kbd {
     // Sort ascending icon
     &[aria-sort="ascending"]::after {
       background-color: var(--md-default-fg-color--light);
-      -webkit-mask-image: var(--md-typeset-table-sort-icon--asc);
       mask-image: var(--md-typeset-table-sort-icon--asc);
     }
 
     // Sort descending icon
     &[aria-sort="descending"]::after {
       background-color: var(--md-default-fg-color--light);
-      -webkit-mask-image: var(--md-typeset-table-sort-icon--desc);
       mask-image: var(--md-typeset-table-sort-icon--desc);
     }
   }

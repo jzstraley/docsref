@@ -1,25 +1,3 @@
-/*
- * Copyright (c) 2016-2024 Martin Donath <martin.donath@squidfunk.com>
- *
- * Permission is hereby granted, free of charge, to any person obtaining a copy
- * of this software and associated documentation files (the "Software"), to
- * deal in the Software without restriction, including without limitation the
- * rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
- * sell copies of the Software, and to permit persons to whom the Software is
- * furnished to do so, subject to the following conditions:
- *
- * The above copyright notice and this permission notice shall be included in
- * all copies or substantial portions of the Software.
- *
- * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- * FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
- * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
- * FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
- * IN THE SOFTWARE.
- */
-
 import {
   EMPTY,
   Subject,
@@ -47,6 +25,8 @@ import {
 } from "~/templates"
 
 import { fetchSitemap } from "../sitemap"
+
+import { selectedVersionCorrespondingURL } from "./findurl"
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -122,23 +102,23 @@ export function setupVersionSelector(
                     return EMPTY
                 }
                 ev.preventDefault()
-                return of(url)
+                return of(new URL(url))
               }
             }
             return EMPTY
           }),
-          switchMap(url => {
-            const { version } = urls.get(url)!
-            return fetchSitemap(new URL(url))
-              .pipe(
-                map(sitemap => {
-                  const location = getLocation()
-                  const path = location.href.replace(config.base, "")
-                  return sitemap.has(path.split("#")[0])
-                    ? new URL(`../${version}/${path}`, config.base)
-                    : new URL(url)
-                })
-              )
+          switchMap(selectedVersionBaseURL => {
+            return fetchSitemap(selectedVersionBaseURL).pipe(
+              map(
+                sitemap =>
+                  selectedVersionCorrespondingURL({
+                    selectedVersionSitemap: sitemap,
+                    selectedVersionBaseURL,
+                    currentLocation: getLocation(),
+                    currentBaseURL: config.base
+                  }) ?? selectedVersionBaseURL,
+              ),
+            )
           })
         )
       )
@@ -156,8 +136,11 @@ export function setupVersionSelector(
   document$.pipe(switchMap(() => current$))
     .subscribe(current => {
 
+      // Always scope outdate version banner to the base URL of the site
+      const base = new URL(config.base)
+
       /* Check if version state was already determined */
-      let outdated = __md_get("__outdated", sessionStorage)
+      let outdated = __md_get("__outdated", sessionStorage, base)
       if (outdated === null) {
         outdated = true
 
@@ -175,7 +158,7 @@ export function setupVersionSelector(
             }
 
         /* Persist version state in session storage */
-        __md_set("__outdated", outdated, sessionStorage)
+        __md_set("__outdated", outdated, sessionStorage, base)
       }
 
       /* Unhide outdated version banner */
