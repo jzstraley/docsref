@@ -8,473 +8,314 @@ tags:
     - Chest Pain
     - ACS
 ---
-## Background
 
-- Completely or partially occluding thrombus on a disrupted atherothrombotic coronary plaque leading to myocardial ischemia
-- 30% mortality rate, half of which are pre-hospital
-    - Decreased Cardiac Index, increased SVR, normal LVEDV
-        - Acute or recent MI, CI is reduced due to myocardial dysfunction, SVR is increased to maintain organ perfusion
-        - LVEDV remains relatively normal in the early phase before LV remodeling +/- dilatation occurs in the following weeks
+# Acute Coronary Syndromes
 
-## Types
+*Literature reviewed: December 2026*
 
-- ACS Includes: Unstable Angina, NSTEMI, STEMI
-    - Unstable Angina: Angina w/o evidence of myocardial necrosis (normal troponin + normal EKG)
-    - NSTEMI: Evidence of myocardial necrosis (elevated troponin) w/o ST segment elevation
-    - STEMI: Elevated troponin & elevation in ST segment or new LBBB with symptoms
-        - ≥ 0.1 mV in at least 2 contiguous leads
-        - Exception, in V2-V3:
-            - ≥ 0.2 mV in men older than 40 y/o
-            - ≥ 0.25 in men younger than 40 y/o
-            - ≥ 0.15 mV in women
+Covers STEMI and NSTE-ACS (NSTEMI and unstable angina) from first medical contact through secondary prevention. Framework: [2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS Guideline](https://pubmed.ncbi.nlm.nih.gov/40013746/), which incorporates evidence published since the 2013 STEMI and 2014 NSTE-ACS guidelines and, with the 2021 revascularization guideline, retires and replaces the 2016 DAPT focused update. Its literature search ran July 2023 to April 2024, so several trials discussed below (REBOOT, BETAMI-DANBLOCK, CLEAR) postdate it.
 
-### Unstable Angina
+## Definitions and Pathophysiology
 
-- W/U: Troponins at 3-6 hours after symptoms onset, remeasure within 8-12
-    - [HEART Score in the ER][11]
-    - Risk Assessment ([TIMI Risk Score][12])
-        - For TIMI, baseline needs to be normal
-            - ≥65, 3x (hypertension, DM, Dyslipidemia, FH, Smoking), >50% coronary stenosis, ST segment change, multiple episodes of angina in a day, increased troponin, aspirin in last week
-                - Associated with increased number of all cause mortality, new or recurrent MI, or severe recurrent ischemia requiring revascularization
-            - ≤2 = Low: Conservative w/medical therapy + stress tests within 48 hours
-                - <10% 2 weeks risk for serious event
-                - BB + Nitro + Statins + Heparin + Ticagrelor + Aspirin
-            - 3-4 = Intermediate: Early PCI within 24hrs
-                - Within 25-72 hours and TIMI 3 or 4 score (intermediate): Invasive assessment + consider cath
-            - ≥5 = High: PCI within 2 hours
-- Management
-    - Admission + Continuous Telemetry + O2 if needed
-    - Unstable, HF, new MR, Recurrent CP, Ventricular Arrythmia: Immediate Coronary Angiography
-    - Acute:
-        - 1) 160-325mg Aspirin for all
-        - 2) UFA w/bolus 60U/kg followed by infusion at 12U/kg/h or LMWH 1mg/kg
-            - [UFA is preferred for ESRD][14]
-        - 3) P2Y12 receptor inhibitors (Clopidogrel, Prasugrel), ticagrelor if PCI
-        - 4) BB if no contraindications
-            - Reduces infarct size, lowers risk of reinfarction and early mortality
-            - CI: Decompensated HF, Bradycardia
-        - IV Nitroglycerin at 10mcg/min
-            - Keep BP >100-110 mmHg
-        - GP IIBIIIA if PCI (Epitifibatide, Tirofiban)
-    - Long Term:
-        - Antiplatelet, ACEI, or ARB
-        - ACEI (Lisinopril)
-        - Clopidogrel reduces MI incidence + ASA for 12 months
-        - BBs (metoprolol, atenolol, propranolol)
-        - BP control (CCBs)
-        - Statins, Quit Smoking
-        - Diet and Diabetes Control
-        - Exercise
+- **Myocardial infarction** = acute myocardial injury (rise and/or fall of cTn with at least one value above the 99th percentile URL) plus clinical evidence of ischemia ([Fourth Universal Definition of MI (2018)](https://pubmed.ncbi.nlm.nih.gov/30153967/)).
+  - Injury without ischemic evidence is **myocardial injury**, not MI (sepsis, myocarditis, PE, CKD).
+  - **Type 1**: atherothrombotic event (plaque rupture or erosion with intraluminal thrombus). The guideline's recommendations address type 1 MI.
+  - **Type 2**: supply and demand mismatch without acute atherothrombosis (tachyarrhythmia, hypotension, anemia, hypoxemia, vasospasm, SCAD in the UDMI framework). Treat the trigger; ACS antithrombotic pathways do not apply.
+  - Types 3 to 5: sudden death before biomarkers, PCI-related, CABG-related.
+- **Unstable angina**: ischemic symptoms without cTn rise; increasingly rare as hs-cTn assays detect smaller injury.
+- **Why STEMI and NSTE-ACS differ mechanistically**
+  - Occlusive thrombus with absent collateral flow produces transmural ischemia; the injury current points toward the epicardium and produces ST elevation in leads facing the territory.
+  - Non-occlusive thrombus, distal embolization, or occlusion with collateral support produces subendocardial ischemia: ST depression, T inversion, or a normal ECG.
+  - The ECG classification is a surrogate for coronary occlusion and is imperfect in both directions. Posterior (circumflex) occlusion often shows only V1-V3 ST depression; LBBB and paced rhythms obscure ST analysis. These are the main "STEMI equivalents" that warrant the reperfusion pathway despite failing millimeter criteria.
+- **ECG criteria for STEMI** (new ST elevation at the J point in 2 contiguous leads, absent LVH or LBBB) ([30153967](https://pubmed.ncbi.nlm.nih.gov/30153967/)):
+  - V2-V3: ≥2 mm in men ≥40 y; ≥2.5 mm in men <40 y; ≥1.5 mm in women.
+  - All other leads: ≥1 mm.
 
-### Acute Myocardial Infarction
+## Initial Evaluation
 
-- [Definition][3]
-    - The term **acute myocardial infarction** should be used when there is acute myocardial injury with clinical evidence of acute myocardial ischemia + detection of a rise and/or fall of cTn values with at least one value above the 99th percentile URL + least one of the following:
-        - Symptoms of myocardial ischemia
-        - New ischemic ECG changes
-        - Development of pathological Q waves
-        - Imaging evidence of new loss of viable myocardium or new regional wall motion abnormality in a pattern consistent with an ischemic etiology
-        - Identification of a coronary thrombus by angiography or autopsy (not for type 2 or 3 MIs)
-    - Post-mortem demonstration of acute atherothrombosis in the artery supplying the infarcted myocardium meets criteria for type 1 MI
-    - Evidence of an imbalance between myocardial oxygen supply and demand unrelated to acute atherothrombosis meets criteria for type 2 MI
-    - Cardiac death in patients with symptoms suggestive of myocardial ischemia and presumed new ischemia ECG changes before cTn values become available or abnormal meets criteria for type 3 MI
+![Initial management algorithm for suspected ACS](/assets/images/reference/acs/acs-initial-management-algorithm.svg)
 
-### NSTEMI
+### ECG
 
-- W/U: Troponins at 3-6 hours after symptoms onset, remeasure within 8-12 HEART Score in the ER
-    - [HEART Score in the ER][11]
-    - Risk Assessment ([TIMI Risk Score][12])
-        - GRACE score predicts in-hospital and 6 month mortality
-- Treatment
-    - Initial Stabilization
-        - Aspirin: 325mg chewed immediately, 81mg QD
-            - If no aspirin initially: 300mg followed by 75mg daily
-            - If UA or NSTEMI: UFA: Bolus of 12-55 U/kg/min up to 60-70 U/kg/min maintained at 1.5-2.5x PTT for 2-5days
-        - 0.4mg sublingual nitrogen +/- 10 microg/min and increased by 5-10 microgram/min every 3-5 min until relief (200 usual max) for 12-24 hours
-        - IV Metoprolol: 5mg IV Q5minx3, then 25-50mg Q6hrPO
-            - OR IV Esmolol if COPD, Asthma
-            - OR CCBs if BB CI and hypertensive
-        - O2 if <90%, Aspirin, P2Y12 Inhibitor, Nitrates, BB, High-dose Statin, Anticoagulation
-        - < 12 hours of symptom onset + PCI CI
-            - Fibrinolysis
-                - Higher rate of recurrent MI, Intracranial Hemorrhage, Mortality
-        - NSTE-ACS + Low-Risk: Ischemia-Guided Strategy
-            - Noninvasive stress testing prior to discharge
-        - NSTE-ACS + High Risk (Refractory angina, HF, Arrythmia or Hemodynamic instability)
-            - Urgent cath
-    - Long-Term
-        - ACEI if LVD, DM, Hypertension
-        - Therapeutic ACEI + BB + LVEF ≤40 + (DM or HF): Eplerenone is beneficial
+- **12-lead ECG acquired and interpreted within 10 minutes** of first medical contact, prehospital or in the ED (COR 1, LOE B-NR) ([2025 ACC/AHA ACS Guideline](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+  - Nondiagnostic initial ECG with ongoing suspicion: serial ECGs (COR 1; LOE C-LD prehospital, B-NR in hospital).
+  - EMS advance notification of the receiving PCI center (COR 1, LOE B-NR).
 
-### STEMI
+### Troponin
 
-- General
-    - Usually due to ruptured/eroded or unstable atherosclerotic plaques with overlying thrombus formation, leading to reduced coronary blood flow
-    - [2013 ACCF/AHA Guideline for the Management of ST-Elevation Myocardial Infarction][13]
-    - Cardiogenic shock is leading cause of death, 50%
-        - [Restoration of Coronary blood flow (PCI > Fibrinolysis)][15]
-            - Most likely to improve CV and overall long-term mortality in Acute STEMI
-            - SHOCK Trial
-- Symptoms
-    - Pale, sweaty, may be agitated or restless
-    - Crushing, pressure like substernal chest pain, SOB, diaphoresis, and sometimes a history of exertional chest pain
-    - Often radiates down the left arm or into the jaw
-        - Aortic Dissection more likely if radiation to the back
-    - If recurrent MI:
-        - Dyspnea and wheezing
-            - Indicate LV impairment and pulmonary edema
-        - Bibasilar rales +/- JVD
-    - RVMI usually have hypotension, JVD, clear lungs (inferior MI MC)
-        - If RVMI w/hypotension, low-normal JVD, then give IV saline Bolus for inadequate RV preload, avoid nitrates
-- Exam
-    - Arrythmia, heart block, sinus tachycardia (Prior to BBs)
-    - JVP
-    - MR w/soft S1 and pansystolic murmur
-    - VSD
-    - Pericardial friction rub
-    - Aortic dissection
-- Diagnosis: EKG + Trops
-    - EKG
-        - ST-elevation at the J-point in 2 contiguous leads with the cut point: ≥1mm in all leads other than V2-V3 where the following cut-points apply:
-            - ≥2mm in men ≥40y
-            - ≥2.5mm in men <40y
-            - ≥1.5mm in women of any age
-        - Depression
-            - New horizontal or downsloping ST-depression ≥0.5mm in 2 continguous leads and/or T inversion ≥1mm in two contiguous leads with prominent R wave or R/S ratio >1.
-                - 1mm in two or more contiguous limb or chest leads, 2mm elevation in leads V2/V3 in men or 1.5mm in women.
-            - Posterior: 2mm in anterior V1-V4 with tall R waves often with ST-segment elevation in the inferior or lateral leads and ST elevation in posterior V7-V9
-    - Myoglobin rises within 1h of onset, peak at 6h, normal in 1 day
-    - CK-MB rises within 4-6h, peak at 1 day, normal in 2-3 days
-    - Troponin rises within 2-6h, peaks 2 days, normal in 4-10 days
-        - Good in both acute and recent Mis
-        - Most sensitive and specific
-- Acute ST-Segment Myocardial Infarction (STEMI)
-    - Anterior Wall STEMI
-        - Heart Failure
-            - Flash pulmonary edema
-                - Loop Diuretic (Furosemide), relieves pulmonary edema by decreasing the cardiac preload
-                - Venodilation, which further decreases the preload
-                - Hypotension and AKI if normo/hypovolemic (aka be careful)
-    - Inferior Wall STEMI (Inferior MI)
-        - General
-            - ST elevation in leads II, III, and aVF
-            - Usually due to occlusion of the RCA > LCX
-        - Transient Bradycardia or AV block
-            - Treatment
-                - Usually just Atropine
-                - Temporary pacemaker possibly
-        - Right Ventricular MI (RVMI)
-            - 30-50% of Acute inferior wall Mis
-                - Due to occlusion of the proximal RCA before the origin of the RV branches
-            - Leads to impaired RV filling and often creates high sensitivity to intravascular volume depletion
-                - Decreased preload and CO
-                - Not observed in a pure LVMI
-            - Clear lungs + Inferior wall MI indicate RVMI
-            - Exam
-                - Distended neck veins (JCD), clear lungs, tachycardia
-                - Hypotension + low/normal JVP (≤3cm above the sternal angle) suggest Cardiogenic Shock
-                    - Due to inadequate RV preload
-                    - Bolus with Isotonic Saline to increase RV preload and improve CO
-                    - Avoid Beta blockers
-                    - Beta blockers contraindicated in bradycardia or cardiogenic shock
-                - Hypotension in Right Ventricular MI with low-normal JVP
-                    - CVP = JVP + depth to right atrium (5cm)
-                        - 30-45 degrees, sternal angle
-                        - Normal CVP (6-8 cm H2O)
-                        - Elevated CVP (>8 cm H2O)
-                    - Indicates inadequate RV preload
-                    - IV saline bolus (avoid nitrates)
-            - Diagnosis: V4 on R-sided EKG is 100% specific (V4-V6R)
-            - Treatment
-                - Initial IV Normal Saline Bolus
-                - Vigorous fluid resuscitation
-                    - +/- Dopamine/dobutamine if refractory
-                - Manage Like an Acute STEMI after
-                - Diuretics (volume depletion) and opiates (venous dilation) should be avoided or used in caution
-                - Avoid Nitrates
-                    - Nitrates (venous dilation) will lead to profound hypotension due to decreased RV preload
-- Treatment
-    - Goal: Decrease Cardiac Myocardial O2 and increase O2 delivery
-        - Emergent PCI has shown to have higher rates of survival in active STEMI and Cardiogenic shock than ICU stabilization initially
-        - [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization][19]
-    - [ACC/AHA guideline update for the management of STEMI][18]
-    - General
-        - To reduce morbidity and mortality
-            - Aspirin + Clopidogrel, ticagrelor + BB + ACEI/ARB + Statins +/- Aldosterone antagonists
-        - ACEI: LV dysfunction, HF, EF ≤40%, Anterior wall infarction, diabetes
-            - Give ACEI/ARB within 24h to limit Ventricular Remodeling (AT2 mediated), results in dilatation of the ventricle
-            - [SAVE][7]: ACEI improve survival/morbidity/mortality in LV dysfunction after MI
-        - If Pulmonary Edema w/o hypotension or hypovolemic: IV Furosemide
-    - 1) Dual Antiplatelet Therapy (DAPT)
-        - P2Y12s
-            - [PLATO][1]: Ticagrelor > Clopidogrel in ACS including mortality
-            - [DAPT][2]: Continuing Thienopyridine after 12 months decreased risk of In-stent thrombosis and MI at 18 months, increased risk of bleeding
-            - [WOEST][4]: Bleeding w/AC + Plavix < Triple Therapy w/o change in MI/Stroke/MACE
-            - [COGENT][5]: PPI with DAPT reduces GIB 87%, no CV event change
-        - Acute Recommendations
-            - Give chewable Aspirin (325mg) at presentation
-            - P2Y12 Receptor Blocker (Clopidogrel, prasugrel, ticagrelor)
-                - If PCI: Loading dose of Clopidogrel 600mg or Ticagrelor 180mg
-                - If Fibrinolytics: Clopidogrel 300mg; 75mg if >75y/o
-            - PPI if on DAPT and high-risk for bleeding (previous bleed, PUD, active H. Pylori, Age >65)
-                - Decreases risk of UGIB
-                - Avoid Omeprazole if on Strong CYP2C19 (Plavix), use Protonix/Dexlansoprazole
-                    - Does not affect prasugrel or ticagrelor
-        - Duration Recommendations
-            - DAPT for minimum of 6-12 months after BMS/DES Placement
-                - Postpone elective surgeries until done with DAPT
-                - Can stop P2Y12 3-7 days prior to surgery
-                - [Continue aspirin perioperatively unless Neurosurgery][20]
-            - DAPT for 6 months if no stent w/ACS
-            - DAPT for ≥12 months for drug-eluting stent in ACS
-                - Clopidogrel or Ticagrelor
-                - Restart ASA after cessation of P2Y12
-                - Premature discontinuation is the strongest predictor of stent thrombosis within 1st 12 months
-            - DAPT > 1 year if: high risk for recurrence, depressed LV function, Saphenous vein graft stenting, diabetic
-                - In whom the risk < benefit for up to 36m
-                - May use DAPT bleeding risk score
-                - Clopidogrel if hx of upper gi bleed
-            - DAPT for minimum of 4 weeks in select patients after BMS
-                - Use in pts with high bleeding risk
-            - Continue DAPT for a total of 30 months if possible (Low bleeding risk)
-            - Continue Aspirin Indefinitely
-            - CAD + PAD
-                - COMPASS Trial: Aspirin 100mg + Xarelto 2.5mg BID improves MACE
-            - PCI
-                - [Prasugrel associated with increased bleeding, similar efficacy in those with stents][17]
-            - Perioperative Management
-                - Elective Surgery: Defer Surgery until after minimum DAPT duration
-                    - Urgent Surgery: Continue P2Y12 receptor blacker or hold for shortest duration possible
-                    - Continue aspirin unless high risk of severe surgical bleeding
-                    - Reduces rate of early graft occlusion and overall CV morbidity and mortality in CABG, continue
-                    - Hold P2Y12 inhibitors for 5-7 days prior to CABG
-                    - Increased risk of significant bleeding with increased requirements for blood transfusion and possible re-op
-    - 2) Beta-blockers (BBs) if Hypertensive/ongoing (Metoprolol)
-        - Beta-Blockers not always needed (*New*)
-            - [Did not lead to a lower risk of the composite primary end point of death from any cause or new myocardial infarction than no beta-blocker][9]
-            - Decrease myocardial demand, reduce incidence of ventricular arrythmias, improve long-term survival within 24 hours of presentation
-        - Oral only, IV has no benefit
-        - CI: HF, High risk for Shock, Bradycardia, hypotension, heart block
-            - Atropine if unstable sinus bradycardia
-    - 3) O2 for arterial saturation <90% (SaO2 <95%, breathless, or HF)
-    - 4) IV Opioids to relieve pain if needed
-    - 5) Anticoagulation
-        - If PCI: UFH, Enoxaparin, or Bivalirudin
-            - +/- Glycoprotein IIb/IIa inhibitor to UFH
-            - Determine Need for ongoing anticoagulation after
-                - Low risk: Stop IV UFH after cath
-                    - Low VTE risk: SCDs
-                    - Intermediate/High VTE risk: Give lovenox 6hr after stopping drip
-                - Intermediate Risk: May continue IV UFH
-                    - If Fibrinolytics: UFH, Enoxaparin, Fondaparinux
-                        - For 48h up to 8 days
-    - 6) Sublingual Nitrates > Morphine
-        - Nitrates: 3 x 0.4mg tablets, IV afterward
-            - CI: Sildenafil within 24-48 hours, Shock, RV infarction
-        - Morphine Sulfate: 2-4mg IV at 5-15min intervals
-        - No nitro if hypotension, RV infarct, severe AS
-    - 7) High dose Statins ASAP after stabilization (Atorvastatin 80mg)
-        - [PROVE-IT][6]: Significantly reduced CVD events following MI with High-dose Lipitor vs. Pravastatin
-        - Want LDL < 70 1 month after
-    - 8) Prompt reperfusion with PCI or Alteplase (fibrinolytics)
-        - [Early Invasive Strategy][10]
-        - Give IV UFH/Bivalirudin
-            - Abciximab
-        - PCI > Fibrinolysis (Alteplase, not for NSTEMI or Unstable)
-        - Ideal first medical contact to PCI ≤90mins or ≤30mins for fibrinolytics
-        - Avoid Milrinone and Dobutamine in Acute STEMI
-            - Increases mortality in cardiogenic shock, may cause hypotension
-            - Use Norepinephrine if hypotensive
-    - Reperfusion:
-        - Percutaneous Transluminal Coronary Angioplasty (PTCA)
-        - Thrombolysis (If PTCA not available within 120min)
-    - TIMI Grade
-        - Used to quantitatively evaluate coronary blood flow
-        - 0 = complete occlusion
-        - 1 = faint coronary flow
-        - 2 = delayed or sluggish but complete flow
-        - 3 = normal flow
-    - Initiate Reperfusion Therapy (Fibrinolysis/PCI) < 12 hours of symptom onset and within 90 minutes of medical contact (120 if transporting)
-        - Percutaneous Coronary Intervention (PCI)
-            - PCI = Angioplasty + Stent
-    - < 12 hours of symptom onset + PCI CI or > 12 hours of symptom onset
-        - Thrombolysis
-        - No PCI: Fibrinolytics within 30 mins of arrival
-            - Absolute CI to fibrinolytics:
-                - Ischemic stroke within 3 months, Intracranial Hemorrhage ever
-            - Relative CI:
-                - Ischemic stroke >3 months, SBP > 180, elevated INR on warfarin
-                    - Can still get FT
-            - Better if used within 12 hours, best within 60-70 minutes
-            - DAPT for at least 14 days up to 1 year
-    - Aldosterone antagonist if:
-        - NYHA II-IV HF & EF ≤35%
-        - On ACEI/BB, EF ≤40% and symptomatic HF or DM
-            - Therapeutic ACEI + BB + LVEF ≤40 + (DM or HF): [Eplerenone is beneficial][16]
-                - Improves mortality and morbidity
-                - Avoid if Cr <30, Hyperkalemia
-    - On Discharge:
-        - Cardiac Rehabilitation for those with PCI
-    - Eval for ICD if reduced EF after 40 days or 3 months after revascularization on optimal medical therapy
-        - [MADIT-II][8]: ICD improves survival in pts with prior MI and severe LV dysfunction
-    - Non-Culprit lesions
-        - 50% of STEMI have obstructive lesions remote form the area of infarction
-            - Consider revascularization
-        - Treat within 4-6 weeks if stable STEMI or low-complexity MCVD
+- **cTn as soon as possible, preferably hs-cTn** (COR 1, LOE B-NR); repeat at **1-2 h for hs-cTn** and 3-6 h for conventional assays (COR 1, LOE B-NR) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- Rapid algorithms trade sensitivity against the fraction ruled out; the tradeoff is assay specific.
+  - Prospective multicenter diagnostic study (n = 4,663; NSTEMI type 1 prevalence 14.2%), centrally adjudicated ([41706062](https://pubmed.ncbi.nlm.nih.gov/41706062/)):
+    - hs-cTnI Architect: ESC 0/1 h sensitivity 100% (95% CI 99.4-100) vs High-STEACS 0/2 h 98.1% (96.7-99), but rule-out fraction 52% vs 72.5%.
+    - Differences smaller with hs-cTnI Centaur/Atellica and absent with hs-cTnT Elecsys; specificity consistently higher with ESC 0/1 h.
 
-## Complications
+### Initial Medical Therapy
 
-- Prognostic
-    - The higher LVEF post MI, the better the prognosis
-- Post MI
-    - Sexual activity: 2 weeks if healthy, 6 weeks if not
-        - ED and decreased satisfaction are common, PDE-5s if not on nitrates
-- Pericardial Effusion
-    - Stop all AC unless Afib or LV thrombus
-- Post-PCI
-    - Reperfusion leading to contraction band necrosis from calcium influx
-- 3 Major Mechanical Complications
-    - MR due to Papillary muscle rupture
-    - LV free wall rupture
-    - Ventricular septal rupture
-- 0-4 Hours
-    - Microscopic/Gross: None
-    - Complications:
-        - Arrhythmia
-            - Bradycardia
-            - AV Block
-        - Fatal Arrhythmia
-            - Ventricular Extrasystole
-                - Electrical instability, risk of VF if R on T
-                - Most common fatal
-            - Immediate (<10mins): Acute ischemia predisposes to reentrant arrythmias
-                - Ventricular Fibrillation is the MCC of SCD during acute MI
-            - Delayed (10-60mins): Abnormal automaticity leads to arrythmias
-        - Cardiogenic Shock
-            - Severe SOB, chest pain, decreased CO, increased PCWP (indicates cardiac), causes pulmonary edema
-        - Congestive Heart Failure
-            - Inefficient pumping of the LV, decreased EF
-- 4-24 hours
-    - Microscopic: Coagulative necrosis, Edema, Wavy Fibers, Contraction bands
-    - Gross: Dark Discoloration
-    - Complications:
-        - Fatal Arrythmia
-        - Reperfusion injury
-            - Return of oxygen and inflammatory cells can cause reperfusion injury
-        - Right Ventricular Failure (Acute)
-            - RCA involvement
-            - Symptoms
-                - Hypotension and clear lungs
-                - Kussmaul sign
-            - Echocardiogram: Hypokinetic RV
-- 1-3 days then 4-7 days (1 week)
-    - Microscopic:
-        - First Neutrophils (inflammation)
-        - Then Macrophages (cleanup)
-    - Gross: Yellow Pallor
-    - Complications:
-        - Acute Peri-infarct Pericarditis (PIP)
-            - 1-3 days after an MI – diffuse ST-segment elevation
-                - Causes collagen deposition and increases risk of Ventricular free wall rupture
-                - More common in pts unable to be re-perfused
-            - Symptoms
-                - Pericardial friction rub with or without pleuritic chest pain with radiation to the shoulder
-                - Clear lungs, improves when leaning forward
-            - Treatment
-                - Self-limiting
-                - Increase aspirin to 650-1000mg TID
-                - Colchicine +/- Opioids if poor control
-                - D/C AC if no Afib/LV Thrombus with pericardial effusion
-                - No NSAIDS/No Steroids
-        - Papillary Muscle Rupture (Acute to 3-5 days)
-            - RCA or Dominant LCX
-            - Symptoms
-                - Soft new holosystolic or early systolic murmur (MR at apex), 50% may have silent MR
-                    - No thrill
-                    - Hyperdynamic precordium
-                - Acute inferior MI leading to acute mitral regurgitation and pulmonary edema
-                    - Excessive diastolic volume overload which leads to elevated LV EDP, LV filling pressure
-                    - Posteromedial Papillary muscle rupture
-                    - LHF symptoms but no RHF symptoms
-                - Acute, severe pulmonary edema
-                - Hypotension, dyspnea, tachypnea
-                - 50% have silent MR
-            - Diagnosis: TTE or TEE
-                - No persistent ST-elevation
-                - Echo: Severe MR with flail leaflet
-                    - [Massive mitral regurgitation secondary to acute ischemic papillary muscle rupture: the role of echocardiography][21]
-        - Interventricular Septal Rupture (Acute to 3-5 days)
-            - LAD – Apical Septal Rupture
-            - RCA – Basal Septal Rupture
-            - Symptoms
-                - Shock and chest pain, cardiogenic shock, palpable thrill
-                - Harsh new holosystolic murmur at the left sternal border (Thrill, step up O2 from RA to RV)
-                - Biventricular Failure
-                    - Causes a VSD, More RHF (JVD) > LHF
-                    - Step-up O2 between RA and RV, Left to right shunt at the level of the ventricle (pulmonary edema, JVD)
-            - Diagnosis: TTE
-            - Treatment
-                - Prompt surgical repair
-        - Ventricular Free Wall Rupture (50% by 5 days up to 2 weeks)
-            - LAD involved
-                - LV leak into pericardial space due to macrophages phagocytosing infarcted tissue
-                - Due to hemopericardium, typically leads to cardiac tamponade
-            - Majority are after transmural Anterior MI (<1% overall)
-            - Symptoms
-                - Sudden onset chest pain w/ profound shock, JVD
-                    - Acute Severe hypotension
-                    - Distant heart sounds
-                - Syncope w/rapid loss of pulses (PEA)
-            - Diagnosis
-                - Pericardial effusion with Cardiac tamponade on Echo
-            - Treatment
-                - Early Surgical Repair
-        - Pseudoaneurysm
-            - Gradual rupture later sealed off by pericardium
-- >1 month
-    - Microscopic: Fibrosis
-    - Gross: None +/- White Scarring
-    - Complications:
-        - Left Ventricular Aneurysm (5 days to 3 months)
-            - LAD involvement
-            - Scar Tissue deposition following transmural MI
-            - Aneurysm leads to LV enlargement
-            - Thin and dyskinetic myocardial wall
-            - Symptoms
-                - Subacute CHF (HF and angina) and Persistent ST elevation/Deep q waves with systolic MR murmur, Stroke, ventricular arrythmia
-            - Increased risk of mural thrombus due to slow blood flow
-            - Echo: Thin and dyskinetic myocardial wall
-        - Dressler Syndrome (Post-MI Pericarditis)
-        - Hemorrhagic Pericardial Effusion
-        - Depression
-            - 20% of post-MI patients
-            - Sertraline and Escitalopram
-            - CI: Citalopram, paroxetine
-- Months to years
-    - In-stent Restenosis
+- **Oxygen only for SpO2 <90%** (COR 1, LOE C-LD); routine oxygen at SpO2 ≥90% not recommended (COR 3: No Benefit, LOE A) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+  - [DETO2X-AMI (2017)](https://pubmed.ncbi.nlm.nih.gov/28844200/)
+    - Registry-based RCT (n = 6,629); suspected MI, SpO2 ≥90%.
+    - Oxygen 6 L/min for 6-12 h vs ambient air: 1-year death 5.0% vs 5.1% (HR 0.97; 95% CI 0.79-1.21). Peak troponin no different.
+- **Aspirin**: oral load then daily low dose to reduce death and MACE (COR 1, LOE A); load 162-325 mg, maintenance 75-100 mg ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **Nitroglycerin**: SL only with SBP ≥90 mm Hg; avoid IV nitroglycerin with suspected RV infarction, SBP <90 mm Hg, or SBP >30 mm Hg below baseline ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+  - Mechanism of harm in RV infarction: preload-dependent RV output collapses with venodilation.
+- **Morphine**: IV 2-4 mg, repeat every 5-15 min as needed; **delays absorption and effect of oral P2Y12 inhibitors** (opioid-induced gastroparesis) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **Nonaspirin NSAIDs**: avoid for ischemic pain; associated with increased MACE ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+
+### Risk Stratification
+
+- **GRACE** is superior to subjective physician assessment and is the score most tied to invasive timing ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+  - Derivation: 11,389 ACS patients across the STEMI and NSTE spectrum ([GRACE (2003)](https://pubmed.ncbi.nlm.nih.gov/14581255/)).
+    - 8 variables carry 89.9% of prognostic information: age (OR 1.7/10 y), Killip class (2.0/class), SBP (1.4/20 mm Hg decrease), ST deviation (2.4), cardiac arrest at presentation (4.3), creatinine (1.2/1 mg/dL), positive initial cardiac enzymes (1.6), heart rate (1.3/30 bpm).
+    - In-hospital mortality c statistic 0.83 (derivation), 0.84 (GRACE validation), 0.79 (GUSTO IIb).
+  - **GRACE >140** is the conventional high-risk threshold for early invasive timing (see VERDICT below).
+- TIMI scores: TIMI NSTE-ACS predicts 14-day death, MI, or urgent revascularization; TIMI STEMI predicts 30-day death ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+
+## STEMI: Reperfusion
+
+- **Primary PCI is the default reperfusion strategy**; fibrinolysis with a pharmacoinvasive strategy is the alternative when timely primary PCI is not achievable (below).
+  - Mechanism behind the time pressure: necrosis advances as a wavefront from subendocardium to epicardium; myocardial salvage, not just patency, depends on time to reperfusion.
+
+### Fibrinolysis and the Pharmacoinvasive Strategy
+
+- Use when timely primary PCI is not achievable; always followed by transfer to a PCI center.
+- **Clopidogrel concurrently** with fibrinolysis to reduce death and MACE (COR 1, LOE A) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **Parenteral anticoagulation for the duration of the hospital stay** (COR 1, LOE A); if no invasive approach is planned, **enoxaparin is preferred** (COR 1, LOE A), fondaparinux an alternative (COR 1, LOE B-R) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- [STREAM (2013)](https://pubmed.ncbi.nlm.nih.gov/23473396/)
+  - RCT (n = 1,892); STEMI ≤3 h from symptom onset, primary PCI not possible within 1 h.
+  - Prehospital tenecteplase (half dose at age ≥75 y after protocol amendment) + clopidogrel + enoxaparin, then angiography at 6-24 h (emergency angiography if fibrinolysis failed) vs primary PCI.
+    - 30-day death, shock, HF, or reinfarction: 12.4% vs 14.3% (RR 0.86; 95% CI 0.68-1.09).
+    - Emergency angiography needed in 36.3% of the fibrinolysis arm.
+    - Intracranial hemorrhage 1.0% vs 0.2% (p = 0.04); 0.5% vs 0.3% after the age-based dose reduction.
+  - Applicability: early presenters only; supports pharmacoinvasive therapy as an alternative when delay is unavoidable, not as a replacement for timely PCI.
+
+### Resuscitated Cardiac Arrest
+
+- Transfer by EMS preferentially to a primary PCI center (COR 1, LOE C-LD) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- Comatose after ROSC with unfavorable prognostic features: primary PCI may be reasonable after individualized assessment (COR 2b).
+- **No STEMI and hemodynamically stable: immediate angiography not recommended** (COR 3: No Benefit, LOE A).
+
+### Nonculprit Disease in Stable STEMI
+
+- **Complete revascularization is recommended** in STEMI with multivessel disease after successful culprit PCI ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+  - [COMPLETE (2019)](https://pubmed.ncbi.nlm.nih.gov/31475795/)
+    - RCT (n = 4,041); STEMI with multivessel disease after successful culprit PCI; median follow-up 3 y.
+    - CV death or MI: 7.8% vs 10.5% (HR 0.74; 95% CI 0.60-0.91).
+    - CV death, MI, or ischemia-driven revascularization: 8.9% vs 16.7% (HR 0.51; 95% CI 0.43-0.61).
+    - Benefit independent of intended timing (during vs after index hospitalization; p interaction 0.62).
+  - [FIRE (2023)](https://pubmed.ncbi.nlm.nih.gov/37634150/)
+    - RCT (n = 1,445); MI (35.2% STEMI) with multivessel disease, **median age 80 y**; physiology-guided complete vs culprit-only.
+    - 1-year death, MI, stroke, or any revascularization: 15.7% vs 21.0% (HR 0.73; 95% CI 0.57-0.93).
+    - CV death or MI: 8.9% vs 13.5% (HR 0.64; 95% CI 0.47-0.88); safety composite (contrast AKI, stroke, bleeding) 22.5% vs 20.4% (p = 0.37).
+    - Extends the complete revascularization benefit to older patients and to NSTEMI.
+
+## Cardiogenic Shock
+
+![Randomized trials in infarct-related cardiogenic shock](/assets/images/reference/acs/acs-cardiogenic-shock-trials.svg)
+
+- **Emergency revascularization of the culprit vessel.**
+  - [SHOCK (1999)](https://pubmed.ncbi.nlm.nih.gov/10460813/)
+    - RCT (n = 302); shock from LV failure complicating MI; emergency revascularization (PCI or CABG) vs initial medical stabilization.
+    - 30-day mortality 46.7% vs 56.0% (p = 0.11, primary endpoint not met); **6-month mortality 50.3% vs 63.1%** (p = 0.027).
+- **Culprit-only PCI at the index procedure**: routine immediate multivessel PCI increased death or renal replacement therapy.
+  - [CULPRIT-SHOCK (2017)](https://pubmed.ncbi.nlm.nih.gov/29083953/)
+    - RCT (n = 706); AMI with shock and multivessel disease.
+    - 30-day death or RRT: culprit-only 45.9% vs immediate multivessel 55.4% (RR 0.83; 95% CI 0.71-0.96); death alone RR 0.84 (0.72-0.98).
+    - Proposed mechanism: added contrast, procedure time, and periprocedural ischemia in a patient with no physiologic reserve.
+- **[Mechanical circulatory support](/reference/cardiology/heart-failure/mechanical-circulatory-support/)**
+  - **Microaxial flow pump: reasonable in selected patients with [cardiogenic shock](/reference/cardiology/heart-failure/cardiogenic-shock/) to reduce death**, at the cost of more bleeding, limb ischemia, and renal failure than usual care; requires deliberate vascular access and weaning plans ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)). The supporting evidence is a single STEMI-only trial.
+    - [DanGer Shock (2024)](https://pubmed.ncbi.nlm.nih.gov/38587239/)
+      - RCT (n = 355 analyzed); **STEMI** with cardiogenic shock; Impella CP plus standard care vs standard care.
+      - 180-day all-cause death 45.8% vs 58.5% (HR 0.74; 95% CI 0.55-0.99).
+      - Composite safety events (severe bleeding, limb ischemia, hemolysis, device failure, worsening AR) 24.0% vs 6.2% (RR 4.74); RRT 41.9% vs 26.7%.
+      - Selected population: the result should not be extrapolated to NSTEMI shock or to comatose post-arrest patients, who were not the enrolled phenotype.
+  - **Routine IABP: no mortality benefit.**
+    - [IABP-SHOCK II (2012)](https://pubmed.ncbi.nlm.nih.gov/22920912/): RCT (n = 600); 30-day mortality 39.7% vs 41.3% (RR 0.96; 95% CI 0.79-1.17); no difference in lactate, catecholamine dose, renal function, or ICU stay.
+  - **Routine VA-ECMO: no mortality benefit, more complications.**
+    - [ECLS-SHOCK (2023)](https://pubmed.ncbi.nlm.nih.gov/37634145/): RCT (n = 417 analyzed); 30-day death 47.8% vs 49.0% (RR 0.98; 95% CI 0.80-1.19); moderate or severe bleeding 23.4% vs 9.6%; peripheral vascular complications 11.0% vs 3.8%.
+    - Mechanistic caveat: peripheral VA-ECMO raises LV afterload; without venting, LV distension and pulmonary edema can offset the perfusion benefit.
+
+## NSTE-ACS: Invasive Strategy and Timing
+
+- **Intermediate or high ischemic risk: invasive approach with intent to revascularize during the hospitalization** ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **Low risk**: routine or selective invasive approach after further risk stratification, including CCTA or stress testing ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **Early (<24 h) vs delayed timing**: no overall hard-endpoint benefit; benefit concentrated in the highest-risk patients.
+  - [TIMACS (2009)](https://pubmed.ncbi.nlm.nih.gov/19458363/)
+    - RCT (n = 3,031); angiography ≤24 h (median 14 h) vs ≥36 h (median 50 h).
+    - 6-month death, MI, or stroke: 9.6% vs 11.3% (HR 0.85; 95% CI 0.68-1.06).
+    - Death, MI, or refractory ischemia: 9.5% vs 12.9% (HR 0.72; 95% CI 0.58-0.89), driven by refractory ischemia.
+    - Highest-risk third: HR 0.65 (0.48-0.89) vs 1.12 (0.81-1.56) in the lower two thirds (p heterogeneity 0.01).
+  - [VERDICT (2018)](https://pubmed.ncbi.nlm.nih.gov/30565996/)
+    - RCT (n = 2,147); angiography ≤12 h (median 4.7 h) vs 48-72 h (median 61.6 h); median follow-up 4.3 y.
+    - Death, reinfarction, refractory ischemia, or HF admission: 27.5% vs 29.5% (HR 0.92; 95% CI 0.78-1.08).
+    - **GRACE >140**: HR 0.81 (0.67-1.01; p interaction 0.023).
+- **Multivessel NSTE-ACS: a complete revascularization strategy is recommended** ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)). CABG vs multivessel PCI depends on anatomic complexity and comorbidity.
+
+## PCI Technique in ACS
+
+- **Radial access preferred** to reduce bleeding, vascular complications, and death ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+  - [MATRIX (2015)](https://pubmed.ncbi.nlm.nih.gov/25791214/)
+    - RCT (n = 8,404); ACS with or without STEMI.
+    - MACE 8.8% vs 10.3% (RR 0.85; 95% CI 0.74-0.99; p = 0.031, not significant at the prespecified α of 0.025).
+    - Net adverse clinical events 9.8% vs 11.7% (RR 0.83; 0.73-0.96), driven by BARC major bleeding (1.6% vs 2.3%) and all-cause death (1.6% vs 2.2%; RR 0.72; 0.53-0.99).
+- **Intravascular imaging (IVUS or OCT) is recommended to guide PCI of complex lesions** ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **GP IIb/IIIa inhibitors**: not routine (COR 3: Harm, LOE B-R); adjunctive IV or intracoronary use is reasonable in selected cases during PCI (COR 2a, LOE C-LD), typically large thrombus burden or no-reflow ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **Cangrelor** IV may be reasonable to reduce periprocedural ischemic events in P2Y12-naive patients (COR 2b, LOE B-R).
+
+## Antithrombotic Therapy
+
+### P2Y12 Inhibitors
+
+- **[Ticagrelor or prasugrel](/reference/pharmacology/hematology-inflammation/antiplatelets/#d-p2y12) preferred over clopidogrel** in ACS undergoing PCI (COR 1) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)). Clopidogrel is reserved for intolerance, access barriers, OAC co-therapy, or fibrinolysis.
+
+| | Clopidogrel | Prasugrel | Ticagrelor |
+|---|---|---|---|
+| **Mechanism** | Prodrug (two-step CYP activation, CYP2C19 dependent); irreversible | Prodrug (single-step activation); irreversible | Direct acting; reversible |
+| **Dosing in pivotal trial** | 300-600 mg load, 75 mg daily | 60 mg load, 10 mg daily | 180 mg load, 90 mg twice daily |
+| **Pivotal comparison** | Reference | [TRITON-TIMI 38 (2007)](https://pubmed.ncbi.nlm.nih.gov/17982182/) vs clopidogrel | [PLATO (2009)](https://pubmed.ncbi.nlm.nih.gov/19717846/) vs clopidogrel |
+| **Ischemic efficacy** | Reference | CV death, MI, stroke 9.9% vs 12.1% (HR 0.81); stent thrombosis 1.1% vs 2.4% | Vascular death, MI, stroke 9.8% vs 11.7% (HR 0.84); all-cause death 4.5% vs 5.9% |
+| **Bleeding** | Reference | TIMI major non-CABG 2.4% vs 1.8% (HR 1.32); fatal 0.4% vs 0.1% | Overall major 11.6% vs 11.2% (NS); non-CABG major 4.5% vs 3.8% |
+| **Key population** | Any, including with OAC | PCI-scheduled moderate to high risk ACS; anatomy known | STEMI and NSTE-ACS, invasive or medical |
+| **Practical limitations** | Variable response | Contraindicated with prior stroke or TIA | Dyspnea; twice daily; avoid aspirin >100 mg |
+
+- **Prasugrel vs ticagrelor**: [ISAR-REACT 5 (2019)](https://pubmed.ncbi.nlm.nih.gov/31475799/)
+  - Open-label RCT (n = 4,018); ACS with planned invasive evaluation.
+  - 1-year death, MI, or stroke: ticagrelor 9.3% vs prasugrel 6.9% (HR 1.36; 95% CI 1.09-1.70); MI 4.8% vs 3.0%.
+  - BARC 3-5 bleeding 5.4% vs 4.8% (HR 1.12; 0.83-1.51).
+  - Limitations: open label; in NSTE-ACS prasugrel was given after anatomy was defined, whereas ticagrelor was given upstream, so the comparison is of strategies as much as drugs.
+- **Pretreatment before angiography**
+  - [ACCOAST (2013)](https://pubmed.ncbi.nlm.nih.gov/23991622/)
+    - RCT (n = 4,033); troponin-positive NSTE-ACS with angiography planned at 2-48 h; prasugrel 30 mg pretreatment vs at PCI.
+    - 7-day ischemic composite HR 1.02 (0.84-1.25); **TIMI major bleeding HR 1.90** (1.19-3.02); non-CABG TIMI major and life-threatening bleeding increased 3-fold and 6-fold.
+  - Guideline: upstream clopidogrel or ticagrelor may be considered in NSTE-ACS when angiography is anticipated >24 h after presentation (COR 2b, LOE B-NR) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)). Rationale: pretreatment adds bleeding (and CABG delay) without ischemic benefit when the catheterization is imminent.
+
+### Parenteral Anticoagulation
+
+- NSTE-ACS: IV UFH (COR 1, LOE B-R); enoxaparin or fondaparinux are alternatives when an early invasive approach is not anticipated (COR 1, LOE B-R); continue until revascularization (COR 1, LOE C-LD) ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- During PCI: IV UFH (COR 1, LOE C-EO).
+  - **STEMI with PCI: bivalirudin is an alternative to UFH to reduce mortality and bleeding** (COR 1, LOE B-R).
+  - NSTE-ACS with PCI: bivalirudin may be reasonable as an alternative to UFH to reduce bleeding (COR 2b, LOE B-R). Any ACS with PCI: IV enoxaparin may be considered as an alternative to UFH (COR 2b, LOE B-R).
+  - **Fondaparinux should not be used to support PCI** (COR 3: Harm, LOE B-R): catheter thrombosis, because it lacks direct anti-IIa activity. Supplemental UFH is required if a fondaparinux-treated patient goes to PCI.
+
+### DAPT Duration and Bleeding Reduction
+
+![Antiplatelet strategies after ACS](/assets/images/reference/acs/acs-dapt-strategies.svg)
+
+- **Default: aspirin plus a P2Y12 inhibitor for at least 12 months** in patients not at high bleeding risk ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **Transition to ticagrelor monotherapy at ≥1 month after PCI is recommended** in patients who tolerated DAPT with ticagrelor ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+  - Mechanism: once potent P2Y12 inhibition is established, aspirin adds little incremental platelet inhibition but adds GI mucosal injury.
+  - [TWILIGHT (2019)](https://pubmed.ncbi.nlm.nih.gov/31556978/)
+    - RCT (n = 7,119 randomized after 3 months of DAPT); high-risk PCI.
+    - BARC 2, 3, or 5 bleeding: 4.0% vs 7.1% (HR 0.56; 95% CI 0.45-0.68); BARC 3 or 5: 1.0% vs 2.0%.
+    - Death, MI, or stroke 3.9% in both arms (noninferior).
+  - [ULTIMATE-DAPT (2024)](https://pubmed.ncbi.nlm.nih.gov/38599220/)
+    - Double-blind RCT (n = 3,400); **ACS only**, event free after 1 month of DAPT; ticagrelor plus placebo vs ticagrelor plus aspirin, months 1-12.
+    - Clinically relevant bleeding 2.1% vs 4.6% (HR 0.45; 95% CI 0.30-0.66); MACCE 3.6% vs 3.7% (HR 0.98; 0.69-1.39).
+
+### ACS with an Indication for Oral Anticoagulation
+
+- **Limit aspirin to the early post-PCI period; continue OAC plus a P2Y12 inhibitor.**
+  - [AUGUSTUS (2019)](https://pubmed.ncbi.nlm.nih.gov/30883055/)
+    - 2 × 2 factorial RCT (n = 4,614); AF with ACS or PCI, all on a P2Y12 inhibitor.
+    - Apixaban vs VKA: major or CRNM bleeding 10.5% vs 14.7% (HR 0.69; 95% CI 0.58-0.81); death or hospitalization 23.5% vs 27.4%.
+    - Aspirin vs placebo: bleeding 16.1% vs 9.0% (HR 1.89; 1.59-2.24); ischemic events similar.
+
+## Secondary Prevention
+
+### Lipid Lowering
+
+- **LDL-C ≥70 mg/dL on a maximally tolerated statin: adding a [nonstatin agent](/reference/pharmacology/cardiovascular/lipid-therapy/) is recommended** ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- **LDL-C 55-69 mg/dL: further intensification is reasonable** ([40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/)).
+- Supporting evidence (lower LDL-C after ACS lowers events, without an observed floor):
+  - [IMPROVE-IT (2015)](https://pubmed.ncbi.nlm.nih.gov/26039521/): RCT (n = 18,144) within 10 days of ACS; simvastatin plus ezetimibe vs simvastatin; time-averaged LDL-C 53.7 vs 69.5 mg/dL; 7-year primary composite 32.7% vs 34.7% (HR 0.936; 95% CI 0.89-0.99).
+  - [ODYSSEY OUTCOMES (2018)](https://pubmed.ncbi.nlm.nih.gov/30403574/): RCT (n = 18,924) 1-12 months after ACS on high-intensity statin; alirocumab vs placebo; MACE 9.5% vs 11.1% (HR 0.85; 0.78-0.93); death 3.5% vs 4.1% (HR 0.85; 0.73-0.98). Larger absolute benefit with baseline LDL-C ≥100 mg/dL.
+  - [FOURIER (2017)](https://pubmed.ncbi.nlm.nih.gov/28304224/): stable ASCVD rather than acute ACS (n = 27,564); evolocumab reduced LDL-C 59% to median 30 mg/dL; primary composite 9.8% vs 11.3% (HR 0.85; 0.79-0.92).
+
+### Beta-Blockers
+
+![Contemporary beta-blocker trials after MI](/assets/images/reference/acs/acs-beta-blocker-trials.svg)
+
+- **LVEF ≤40% or HF**: indication unchanged (HFrEF evidence base).
+- **LVEF ≥50% after revascularized MI: no benefit on hard outcomes.** The original mortality benefit came from large, pre-reperfusion infarcts with frequent arrhythmic death; contemporary infarcts are smaller and revascularized.
+  - [REDUCE-AMI (2024)](https://pubmed.ncbi.nlm.nih.gov/38587241/)
+    - Open-label RCT (n = 5,020); MI after angiography, LVEF ≥50%; metoprolol or bisoprolol vs none; median 3.5 y.
+    - Death or MI: 7.9% vs 8.3% (HR 0.96; 95% CI 0.79-1.16). No signal of safety benefit or harm (bradycardia, AV block, hypotension, syncope, pacemaker composite 3.4% vs 3.2%).
+  - [IPD meta-analysis (2026)](https://pubmed.ncbi.nlm.nih.gov/41211954/)
+    - 5 open-label RCTs (REBOOT, REDUCE-AMI, BETAMI, DANBLOCK, CAPITAL-RCT); n = 17,801; LVEF ≥50%.
+    - Death, MI, or HF: 8.1% vs 8.3% (HR 0.97; 95% CI 0.87-1.07); death HR 1.04 (0.89-1.21).
+- **LVEF 40-49% (mildly reduced, no HF): benefit signal.**
+  - [IPD meta-analysis (2025)](https://pubmed.ncbi.nlm.nih.gov/40897190/)
+    - 4 RCTs; n = 1,885.
+    - Death, MI, or HF: 32.6 vs 43.0 per 1,000 patient-years (HR 0.75; 95% CI 0.58-0.97); no between-trial heterogeneity.
+- **Conflicting trials with LVEF >40% as the entry threshold**
+  - [REBOOT (2025)](https://pubmed.ncbi.nlm.nih.gov/40888702/): open-label RCT (n = 8,438 analyzed); LVEF >40%; death, reinfarction, or HF hospitalization 22.5 vs 21.7 per 1,000 patient-years (HR 1.04; 95% CI 0.89-1.22).
+  - [BETAMI-DANBLOCK (2025)](https://pubmed.ncbi.nlm.nih.gov/40888716/): open-label RCT (n = 5,574); LVEF ≥40%; death or MACE 14.2% vs 16.3% (HR 0.85; 0.75-0.98), driven by MI (5.0% vs 6.7%; HR 0.73); all-cause death 4.2% vs 4.4%.
+  - Reconciliation: BETAMI-DANBLOCK used a broader composite (adding unplanned revascularization, ischemic stroke, HF, and malignant ventricular arrhythmias) and its benefit was driven by MI; the pooled LVEF ≥50% data are neutral. A reasonable reading is no routine long-term beta-blocker for LVEF ≥50% without another indication (angina, arrhythmia, hypertension), and benefit likely for LVEF 40-49%. These trials postdate the 2025 guideline's evidence review.
+
+### Anti-Inflammatory Therapy
+
+- **Colchicine after MI: conflicting trials.**
+  - [COLCOT (2019)](https://pubmed.ncbi.nlm.nih.gov/31733140/)
+    - RCT (n = 4,745) within 30 days of MI; colchicine 0.5 mg daily vs placebo; median 22.6 months.
+    - Primary composite 5.5% vs 7.1% (HR 0.77; 95% CI 0.61-0.96), driven by stroke (HR 0.26) and urgent angina hospitalization (HR 0.50); CV death and MI not reduced.
+    - Pneumonia 0.9% vs 0.4%.
+  - [CLEAR (2025)](https://pubmed.ncbi.nlm.nih.gov/39555823/)
+    - Factorial RCT (n = 7,062) started soon after MI; median 3 y.
+    - Primary composite 9.1% vs 9.3% (HR 0.99; 95% CI 0.85-1.16) despite CRP lowering (adjusted difference −1.28 mg/L at 3 months).
+    - Diarrhea 10.2% vs 6.6%.
+  - Reading: the larger, longer CLEAR trial was neutral; COLCOT's benefit rested on soft components. Early post-MI colchicine is not a routine add-on.
+
+### SGLT2 Inhibitors After MI
+
+- Neutral on hard outcomes in post-MI patients without diabetes or HF; use for their established indications (HFrEF, diabetes, CKD).
+  - [EMPACT-MI (2024)](https://pubmed.ncbi.nlm.nih.gov/38587237/): RCT (n = 6,522) at risk for HF after MI; empagliflozin vs placebo within 14 days; HF hospitalization or death 8.2% vs 9.1% (HR 0.90; 95% CI 0.76-1.06). First HF hospitalization HR 0.77 (0.60-0.98), a secondary finding.
+  - [DAPA-MI (2024)](https://pubmed.ncbi.nlm.nih.gov/38320489/): RCT (n = 4,017) with impaired LV function, no diabetes or HF; primary endpoint converted to a win ratio (1.34) because of low event accrual, driven by cardiometabolic components; CV death or HF hospitalization 2.5% vs 2.6% (HR 0.95; 0.64-1.40).
+
+### Other Measures
+
+- **Influenza vaccination after MI**
+  - [IAMI (2021)](https://pubmed.ncbi.nlm.nih.gov/34459211/)
+    - Double-blind RCT (n = 2,571; stopped early for COVID-19); inactivated vaccine vs placebo shortly after MI.
+    - 12-month death, MI, or stent thrombosis 5.3% vs 7.2% (HR 0.72; 95% CI 0.52-0.99); all-cause death 2.9% vs 4.9% (HR 0.59; 0.39-0.89).
 
 ## Other Resources
 
 - [PowerPoint: ACS Survival Guide - Seaberg CAMC/WVU 2022](https://www.dropbox.com/scl/fi/cd76rcwo7wxofonpiyth4/Cards-ACS-Survival-Guide-Seaberg-2022.pptx?rlkey=1n9dbr552d9rh0nxy3flvgcfv&dl=0)
 
-[1]: http://www.ncbi.nlm.nih.gov/pubmed/19717846
-[2]: https://pubmed.ncbi.nlm.nih.gov/25399658/{:target="_blank"}
-[3]: https://pubmed.ncbi.nlm.nih.gov/30153967/{:target="_blank"}
-[4]: https://pubmed.ncbi.nlm.nih.gov/23415013/{:target="_blank"}
-[5]: https://pubmed.ncbi.nlm.nih.gov/20925534/{:target="_blank"}
-[6]: http://www.ncbi.nlm.nih.gov/pubmed/15007110
-[7]: https://pubmed.ncbi.nlm.nih.gov/1386652/{:target="_blank"}
-[8]: https://pubmed.ncbi.nlm.nih.gov/11907286/{:target="_blank"}
-[9]: https://www.nejm.org/doi/10.1056/NEJMoa2401479
-[10]: https://pubmed.ncbi.nlm.nih.gov/17010789/{:target="_blank"}
-[11]: https://www.sciencedirect.com/science/article/pii/S016752731633282X
-[12]: https://pubmed.ncbi.nlm.nih.gov/10938172/{:target="_blank"}
-[13]: https://www.ahajournals.org/doi/epub/10.1161/CIR.0b013e3182742cf6
-[14]: https://pubmed.ncbi.nlm.nih.gov/25712269/{:target="_blank"}
-[15]: https://pubmed.ncbi.nlm.nih.gov/17964362/{:target="_blank"}
-[16]: https://pubmed.ncbi.nlm.nih.gov/12668699/{:target="_blank"}
-[17]: https://pubmed.ncbi.nlm.nih.gov/27036918/{:target="_blank"}
-[18]: https://pubmed.ncbi.nlm.nih.gov/19530638/{:target="_blank"}
-[19]: https://pubmed.ncbi.nlm.nih.gov/34882435/{:target="_blank"}
-[20]: https://pubmed.ncbi.nlm.nih.gov/18574269/{:target="_blank"}
-[21]: https://pubmed.ncbi.nlm.nih.gov/20690097/{:target="_blank"}
+## References
+
+1. Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. J Am Coll Cardiol. 2025;85:2135-2237. [40013746](https://pubmed.ncbi.nlm.nih.gov/40013746/) (Circulation version [40014670](https://pubmed.ncbi.nlm.nih.gov/40014670/))
+2. Thygesen K, et al. Fourth Universal Definition of Myocardial Infarction (2018). J Am Coll Cardiol. 2018. [30153967](https://pubmed.ncbi.nlm.nih.gov/30153967/)
+3. Granger CB, et al. Predictors of hospital mortality in the Global Registry of Acute Coronary Events. Arch Intern Med. 2003;163:2345-53. [14581255](https://pubmed.ncbi.nlm.nih.gov/14581255/)
+4. Glaeser J, et al. Comparison of the ESC 0/1-hour and High-STEACS 0/2-or-0/3-hour algorithms. J Am Coll Cardiol. 2026;87:2261-2278. [41706062](https://pubmed.ncbi.nlm.nih.gov/41706062/)
+5. Hofmann R, et al. DETO2X-AMI. N Engl J Med. 2017;377:1240. [28844200](https://pubmed.ncbi.nlm.nih.gov/28844200/)
+6. Armstrong PW, et al. STREAM. N Engl J Med. 2013;368:1379. [23473396](https://pubmed.ncbi.nlm.nih.gov/23473396/)
+7. Mehta SR, et al. COMPLETE. N Engl J Med. 2019. [31475795](https://pubmed.ncbi.nlm.nih.gov/31475795/)
+8. Biscaglia S, et al. FIRE. N Engl J Med. 2023;389:889. [37634150](https://pubmed.ncbi.nlm.nih.gov/37634150/)
+9. Hochman JS, et al. SHOCK. N Engl J Med. 1999. [10460813](https://pubmed.ncbi.nlm.nih.gov/10460813/)
+10. Thiele H, et al. CULPRIT-SHOCK. N Engl J Med. 2017. [29083953](https://pubmed.ncbi.nlm.nih.gov/29083953/)
+11. Thiele H, et al. IABP-SHOCK II. N Engl J Med. 2012;367:1287. [22920912](https://pubmed.ncbi.nlm.nih.gov/22920912/)
+12. Thiele H, et al. ECLS-SHOCK. N Engl J Med. 2023;389:1286. [37634145](https://pubmed.ncbi.nlm.nih.gov/37634145/)
+13. Møller JE, et al. DanGer Shock. N Engl J Med. 2024;390:1382. [38587239](https://pubmed.ncbi.nlm.nih.gov/38587239/)
+14. Mehta SR, et al. TIMACS. N Engl J Med. 2009. [19458363](https://pubmed.ncbi.nlm.nih.gov/19458363/)
+15. Kofoed KF, et al. VERDICT. Circulation. 2018;138:2741. [30565996](https://pubmed.ncbi.nlm.nih.gov/30565996/)
+16. Valgimigli M, et al. MATRIX. Lancet. 2015;385:2465. [25791214](https://pubmed.ncbi.nlm.nih.gov/25791214/)
+17. Wiviott SD, et al. TRITON-TIMI 38. N Engl J Med. 2007. [17982182](https://pubmed.ncbi.nlm.nih.gov/17982182/)
+18. Wallentin L, et al. PLATO. N Engl J Med. 2009. [19717846](https://pubmed.ncbi.nlm.nih.gov/19717846/)
+19. Schüpke S, et al. ISAR-REACT 5. N Engl J Med. 2019. [31475799](https://pubmed.ncbi.nlm.nih.gov/31475799/)
+20. Montalescot G, et al. ACCOAST. N Engl J Med. 2013;369:999. [23991622](https://pubmed.ncbi.nlm.nih.gov/23991622/)
+21. Mehran R, et al. TWILIGHT. N Engl J Med. 2019;381:2032. [31556978](https://pubmed.ncbi.nlm.nih.gov/31556978/)
+22. Ge Z, et al. ULTIMATE-DAPT. Lancet. 2024;403:1866. [38599220](https://pubmed.ncbi.nlm.nih.gov/38599220/)
+23. Lopes RD, et al. AUGUSTUS. N Engl J Med. 2019;380:1509. [30883055](https://pubmed.ncbi.nlm.nih.gov/30883055/)
+24. Cannon CP, et al. IMPROVE-IT. N Engl J Med. 2015. [26039521](https://pubmed.ncbi.nlm.nih.gov/26039521/)
+25. Schwartz GG, et al. ODYSSEY OUTCOMES. N Engl J Med. 2018. [30403574](https://pubmed.ncbi.nlm.nih.gov/30403574/)
+26. Sabatine MS, et al. FOURIER. N Engl J Med. 2017. [28304224](https://pubmed.ncbi.nlm.nih.gov/28304224/)
+27. Yndigegn T, et al. REDUCE-AMI. N Engl J Med. 2024;390:1372. [38587241](https://pubmed.ncbi.nlm.nih.gov/38587241/)
+28. Ibanez B, et al. REBOOT. N Engl J Med. 2025;393:1889-1900. [40888702](https://pubmed.ncbi.nlm.nih.gov/40888702/)
+29. Munkhaugen J, et al. BETAMI-DANBLOCK. N Engl J Med. 2025;393:1901-1911. [40888716](https://pubmed.ncbi.nlm.nih.gov/40888716/)
+30. Rossello X, et al. Beta-blockers after MI with mildly reduced LVEF: IPD meta-analysis. Lancet. 2025;406:1128-1137. [40897190](https://pubmed.ncbi.nlm.nih.gov/40897190/)
+31. Kristensen AMD, et al. Beta-blockers after MI with normal LVEF: IPD meta-analysis. N Engl J Med. 2026;394:540-550. [41211954](https://pubmed.ncbi.nlm.nih.gov/41211954/)
+32. Tardif JC, et al. COLCOT. N Engl J Med. 2019. [31733140](https://pubmed.ncbi.nlm.nih.gov/31733140/)
+33. Jolly SS, et al. CLEAR (colchicine). N Engl J Med. 2025;392:633. [39555823](https://pubmed.ncbi.nlm.nih.gov/39555823/)
+34. Butler J, et al. EMPACT-MI. N Engl J Med. 2024;390:1455. [38587237](https://pubmed.ncbi.nlm.nih.gov/38587237/)
+35. James S, et al. DAPA-MI. NEJM Evid. 2024. [38320489](https://pubmed.ncbi.nlm.nih.gov/38320489/)
+36. Fröbert O, et al. IAMI. Circulation. 2021;144:1476. [34459211](https://pubmed.ncbi.nlm.nih.gov/34459211/)

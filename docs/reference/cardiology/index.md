@@ -28,6 +28,7 @@ Practical cardiology reference organized by clinical presentation, disease proce
 - [Heart Failure Basics](heart-failure/basics-hf.md)
 - [Acute Heart Failure](heart-failure/acute-hf.md)
 - [Chronic Heart Failure](heart-failure/chronic-hf.md)
+- [HFrEF](heart-failure/hfref.md)
 - [Cardiogenic Shock](heart-failure/cardiogenic-shock.md)
 - [Mechanical Circulatory Support](heart-failure/mechanical-circulatory-support.md)
 

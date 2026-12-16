@@ -270,7 +270,7 @@ nav:
               # TODO: INOCA and Microvascular Angina
               # TODO: Spontaneous Coronary Artery Dissection
               # TODO: Coronary Anomalies
-              # TODO: Post-MI Complications
+              # TODO: Post-MI Complications (mechanical complications, RV infarction, post-MI pericarditis, LV thrombus, peri-infarct arrhythmias; covered only in the pre-2026 ACS page, now in git history)
 
           - Heart Failure:
               - Heart Failure Basics: reference/cardiology/heart-failure/basics-hf.md
@@ -278,7 +278,7 @@ nav:
               - Chronic Heart Failure: reference/cardiology/heart-failure/chronic-hf.md
               - Cardiogenic Shock: reference/cardiology/heart-failure/cardiogenic-shock.md
               - Mechanical Circulatory Support: reference/cardiology/heart-failure/mechanical-circulatory-support.md
-              # TODO: HFrEF
+              - HFrEF: reference/cardiology/heart-failure/hfref.md
               # TODO: HFmrEF and HFimpEF
               # TODO: HFpEF
               # TODO: Right-Heart Failure
