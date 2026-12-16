@@ -266,24 +266,29 @@
     max-height: 1rem !important;
 }
 
-/* ---- About page (formerly about.css), scoped via :has() ---- */
-body:has(.about-box) *,
-body:has(.about-box) *::before,
-body:has(.about-box) *::after {
+/* ---- About page (formerly about.css) ----
+   Scoped to the .about-page wrapper in overrides/about.html. The wrapper
+   uses display: contents so it doesn't change the flex layout. */
+.about-page {
+  display: contents;
+}
+.about-page *,
+.about-page *::before,
+.about-page *::after {
   box-sizing: border-box;
 }
-body:has(.about-box) a.md-content__button.md-icon,
-body:has(.about-box) .md-source-file,
-body:has(.about-box) article.md-content__inner.md-typeset h1 {
+.about-page a.md-content__button.md-icon,
+.about-page .md-source-file,
+.about-page h1 {
   display: none;
 }
-body:has(.about-box) .md-content {
+.about-page .md-content {
   display: flex !important;
 }
-body:has(.about-box) h2 {
+.about-page h2 {
   text-decoration: underline;
 }
-.row {
+.about-page .row {
   flex: 1 1;
   display: flex;
   flex-wrap: wrap;
@@ -292,15 +297,15 @@ body:has(.about-box) h2 {
   justify-content: space-evenly;
   flex-direction: row;
 }
-#mainp {
+.about-page #mainp {
   padding: 5px;
 }
-.picture {
+.about-page .picture {
   margin: 5px;
   max-width: 100%;
   max-height: 100%;
 }
-#profpicbg {
+.about-page #profpicbg {
   justify-content: center !important;
   max-height: 45dvh;
   max-width: 365px;
@@ -308,7 +313,7 @@ body:has(.about-box) h2 {
   filter: brightness(0.85) contrast(1.15);
   box-shadow: 12px 12px 2px 1px rgba(0, 0, 0, .744);
 }
-.about-box {
+.about-page .about-box {
   align-items: center;
   display: flex;
   border: 0;
@@ -319,12 +324,12 @@ body:has(.about-box) h2 {
   justify-content: center !important;
   text-align: center;
 }
-.about-box-container {
+.about-page .about-box-container {
   max-width: 350px;
   border: 3px solid var(--md-accent-bg-color);
   margin: 10px;
   box-shadow: 12px 12px 2px 1px rgba(0, 0, 0, .744);
 }
-.about {
+.about-page .about {
   margin-top: 10px !important;
 }
