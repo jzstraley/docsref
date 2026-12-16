@@ -285,6 +285,15 @@ Substrate is modifiable; risk factor modification improves ablation and drug out
 - Current guideline position (2023): percutaneous LAAO is **COR 2a** when long-term OAC is contraindicated for a nonreversible cause, and **2b** for high bleeding risk based on patient preference. OPTION and CHAMPION-AF postdate the guideline and may expand indications.
 - Post-implant antithrombotic regimens vary by device and trial; device-related thrombus and peridevice leak are the main device-specific failure modes and are the reason for post-implant TEE or CT surveillance.
 
+## Other Resources
+
+- [2023 ACC Guideline for the Diagnosis and Management of Atrial Fibrillation](https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017?_ga=2.45022564.1154516009.1714005509-1652560432.1713342738)
+- [StatPearls](https://www.ncbi.nlm.nih.gov/books/NBK526072/)
+- [EMCrit Afib/Aflutter](https://emcrit.org/ibcc/af/)
+- Arrhythmia Databases
+    - [Physionet](https://physionet.org/content/mitdb/1.0.0/)
+    - [Physionet Database](https://archive.physionet.org/physiobank/database/html/mitdbdir/mitdbdir.htm)
+
 ## References
 
 1. Joglar JA, et al. [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation](https://pubmed.ncbi.nlm.nih.gov/38033089/). Circulation. 2024.
