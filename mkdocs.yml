@@ -262,7 +262,6 @@ nav:
               - Overview: reference/cardiology/coronary-disease/index.md
               - Stable Ischemic Disease: reference/cardiology/coronary-disease/stable-ischemic-disease.md
               - Acute Coronary Syndromes: reference/cardiology/coronary-disease/acs.md
-              - Acute Coronary Syndromes (2026 Rewrite): reference/cardiology/coronary-disease/acute-coronary-syndromes.md
               - Vasospastic Angina: reference/cardiology/coronary-disease/vasospastic-angina.md
               # TODO: STEMI
               # TODO: NSTEMI
@@ -271,7 +270,7 @@ nav:
               # TODO: INOCA and Microvascular Angina
               # TODO: Spontaneous Coronary Artery Dissection
               # TODO: Coronary Anomalies
-              # TODO: Post-MI Complications
+              # TODO: Post-MI Complications (mechanical complications, RV infarction, post-MI pericarditis, LV thrombus, peri-infarct arrhythmias; covered only in the pre-2026 ACS page, now in git history)
 
           - Heart Failure:
               - Heart Failure Basics: reference/cardiology/heart-failure/basics-hf.md
