@@ -74,7 +74,7 @@ social:
     * Evaluated and gave feedback regarding presentation skills
     * June 2022
 
-<center><img src="../assets/images/aboutpage/IMG_1669.webp"></center>
+<center><img src="../assets/images/aboutpage/IMG_1669.webp" alt="Medical trainees practicing endotracheal intubation on an airway training mannequin"></center>
 
 ## Research Experience
 
@@ -167,7 +167,7 @@ social:
     * PI: Dr. R. Scott Morehead, MD, Pulmonology and Critical Care
     * April 19, 2022
 
-<center><img src="../assets/images/aboutpage/Poster1.webp"></center>
+<center><img src="../assets/images/aboutpage/Poster1.webp" alt="Research poster: The Confused Crab, hyperammonemic encephalopathy as an initial presentation of multiple myeloma"></center>
 
 ## Work Experience
 
@@ -186,7 +186,7 @@ social:
     * Graded assignments, assisted class activities, and served as an in-class liaison
     * Fall 2013, 2014, and 2015
 
-<center><img src="../assets/images/aboutpage/IMG_1748.webp"></center>
+<center><img src="../assets/images/aboutpage/IMG_1748.webp" alt="Three colleagues smiling together in an office break room"></center>
 
 ## Volunteer Experience and Community Activities
 
@@ -239,7 +239,7 @@ social:
 * Python, HTML, CSS- Intermediate
 * Javascript - Working
 
-<center><img src="../assets/images/aboutpage/IMG_1856.webp"></center>
+<center><img src="../assets/images/aboutpage/IMG_1856.webp" alt="Two residents in masks, fleece jackets and scrubs standing in a hospital hallway with coffee cups"></center>
 
 ## Honors and Awards
 
