@@ -7,6 +7,8 @@ permalink: /fibrinolytics
 categories:
     - Heme/Onc
     - Pharmacology
+tags:
+    - Alteplase
 ---
 
 ## General

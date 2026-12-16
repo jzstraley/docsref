@@ -7,6 +7,13 @@ permalink: /antiplatelets
 categories:
     - Heme/Onc
     - Pharmacology
+tags:
+    - Aspirin
+    - Clopidogrel
+    - Ticagrelor
+    - Prasugrel
+    - Cangrelor
+    - Eptifibatide
 ---
 ## 1) Antiplatelet Drugs
 

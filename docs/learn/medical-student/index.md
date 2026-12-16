@@ -16,7 +16,7 @@ The goal of this section is to focus on the information that is most useful earl
 
 - [Recommended Readings](student-intern-readings.md)
 
-## Planned Topics
+## Planned Topics { data-search-exclude }
 
 - Cardiology Basics
 - Surviving Intern Year

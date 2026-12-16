@@ -2,6 +2,13 @@
 title: Antibiotics
 author: J. Austin Straley, DO
 date: 2023-03-30
+tags:
+    - Vancomycin
+    - Ceftriaxone
+    - Cefepime
+    - Piperacillin
+    - Meropenem
+    - Daptomycin
 ---
 
 - General

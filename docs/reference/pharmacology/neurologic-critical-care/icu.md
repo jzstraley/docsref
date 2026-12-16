@@ -6,6 +6,14 @@ chapter: 9
 section: 01
 lesson: 26
 date: 2023-03-30
+tags:
+    - Vasopressors
+    - Norepinephrine
+    - Epinephrine
+    - Vasopressin
+    - Phenylephrine
+    - Dobutamine
+    - Milrinone
 ---
 
 - Sedatives/Paralytics

@@ -12,6 +12,8 @@ tags:
     - Nitrates
     - Angina
     - ACS
+    - Ranolazine
+    - Nitroprusside
 ---
 
 ## Nitrates

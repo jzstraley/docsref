@@ -7,6 +7,8 @@ permalink: /gout
 categories:
     - Rheumatology
     - Pharmacology
+tags:
+    - Colchicine
 ---
 
 - NSAIDS

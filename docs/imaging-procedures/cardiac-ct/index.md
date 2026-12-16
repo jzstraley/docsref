@@ -57,7 +57,7 @@ Cardiac CT is particularly useful for evaluating:
 - Obesity can reduce image quality and increase radiation exposure
 - CT stenosis severity does not always establish physiologic significance
 
-## Planned Topics
+## Planned Topics { data-search-exclude }
 
 - Cardiac CT Fundamentals
 - Acquisition and Protocols

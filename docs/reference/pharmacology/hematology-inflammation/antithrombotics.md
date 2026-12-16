@@ -7,6 +7,19 @@ permalink: /anticoagulants
 categories:
     - Heme/Onc
     - Pharmacology
+tags:
+    - Anticoagulation
+    - DOACs
+    - Warfarin
+    - Apixaban
+    - Rivaroxaban
+    - Dabigatran
+    - Edoxaban
+    - Heparin
+    - Enoxaparin
+    - Bivalirudin
+    - Argatroban
+    - Fondaparinux
 ---
 
 ## A) Vitamin K Antagonists

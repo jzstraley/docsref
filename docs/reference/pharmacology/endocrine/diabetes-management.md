@@ -6,6 +6,13 @@ chapter: 9
 section: 01
 lesson: 35
 date: 2023-03-30
+tags:
+    - Metformin
+    - Insulin
+    - SGLT2
+    - Empagliflozin
+    - Dapagliflozin
+    - Semaglutide
 ---
 
 

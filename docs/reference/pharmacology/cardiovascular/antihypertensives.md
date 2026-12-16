@@ -11,6 +11,20 @@ tags:
     - Hypertension
     - Diuretics
     - CCBs
+    - Amlodipine
+    - Nifedipine
+    - Nicardipine
+    - Clevidipine
+    - Hydralazine
+    - Lisinopril
+    - Spironolactone
+    - Eplerenone
+    - Furosemide
+    - Bumetanide
+    - Torsemide
+    - Hydrochlorothiazide
+    - Chlorthalidone
+    - Metolazone
 ---
 
 ## Physiology

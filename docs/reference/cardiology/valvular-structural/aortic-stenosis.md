@@ -5,6 +5,10 @@ date: 2024-05-27
 categories:
     - Cardiology
     - Valvular Disease
+tags:
+    - TAVR
+    - TAVI
+    - SAVR
 ---
 
 ## Etiology

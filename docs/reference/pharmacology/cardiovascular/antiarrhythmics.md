@@ -11,6 +11,22 @@ tags:
     - Anti-Arrhythmics
     - Beta-Blockers
     - Calcium Channel Blockers
+    - Amiodarone
+    - Dronedarone
+    - Sotalol
+    - Dofetilide
+    - Flecainide
+    - Propafenone
+    - Procainamide
+    - Lidocaine
+    - Adenosine
+    - Digoxin
+    - Metoprolol
+    - Carvedilol
+    - Esmolol
+    - Diltiazem
+    - Verapamil
+    - Ivabradine
 ---
 
 ## General

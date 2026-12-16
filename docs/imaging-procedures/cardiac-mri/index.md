@@ -54,7 +54,7 @@ CMR is particularly useful for evaluating:
 - Lower spatial resolution than CT for coronary anatomy
 - Hemodynamically unstable patients may not tolerate the examination
 
-## Planned Topics
+## Planned Topics { data-search-exclude }
 
 - CMR Fundamentals
 - Imaging Sequences

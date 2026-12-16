@@ -13,7 +13,7 @@ Each topic starts with the fundamentals and builds toward more advanced material
 
 - [Note Writing](note-writing.md)
 
-## Planned Topics
+## Planned Topics { data-search-exclude }
 
 - Medical Fundamentals
 - Clinical Reasoning and Differential Diagnosis

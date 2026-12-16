@@ -6,6 +6,8 @@ chapter: 9
 section: 01
 lesson: 36
 date: 2023-03-30
+tags:
+    - Levothyroxine
 ---
 
 - Levothyroxine

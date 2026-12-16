@@ -6,6 +6,9 @@ chapter: 9
 section: 01
 lesson: 15
 date: 2023-03-30
+tags:
+    - Haloperidol
+    - Quetiapine
 ---
 
 - Antipsychotics black box

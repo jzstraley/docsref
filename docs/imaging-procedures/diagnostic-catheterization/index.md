@@ -41,7 +41,7 @@ Diagnostic catheterization includes:
 | Intermediate coronary stenosis | FFR or non-hyperemic pressure ratio |
 | Coronary microvascular disease | CFR and microvascular resistance assessment |
 
-## Planned Topics
+## Planned Topics { data-search-exclude }
 
 - Cath Lab Fundamentals
 - Coronary Angiography

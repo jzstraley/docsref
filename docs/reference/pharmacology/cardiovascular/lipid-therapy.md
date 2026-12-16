@@ -8,6 +8,12 @@ categories:
 tags:
     - Lipids
     - Statins
+    - Atorvastatin
+    - Rosuvastatin
+    - Ezetimibe
+    - Evolocumab
+    - Alirocumab
+    - PCSK9
 ---
 
 
