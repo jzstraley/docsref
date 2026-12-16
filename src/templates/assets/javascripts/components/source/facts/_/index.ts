@@ -1,5 +1,3 @@
-
-
 import { EMPTY, Observable } from "rxjs"
 
 import { fetchSourceFactsFromGitHub } from "../github"

@@ -1,5 +1,3 @@
-
-
 // ----------------------------------------------------------------------------
 // Rules
 // ----------------------------------------------------------------------------
@@ -10,21 +8,18 @@
   // Deletion
   del.critic {
     background-color: var(--md-typeset-del-color);
-    -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
   }
 
   // Addition
   ins.critic {
     background-color: var(--md-typeset-ins-color);
-    -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
   }
 
   // Comment
   .critic.comment {
     color: var(--md-code-hl-comment-color);
-    -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
 
     // Comment opening mark

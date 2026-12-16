@@ -1,24 +1,22 @@
-@use "sass:map";
-
 // ----------------------------------------------------------------------------
 // Dependencies
 // ----------------------------------------------------------------------------
 
-@use "material-color";
-@use "material-shadows";
+@import "material-color";
+@import "material-shadows";
 
 // ----------------------------------------------------------------------------
 // Local imports
 // ----------------------------------------------------------------------------
 
-@use "utilities/break";
-@use "utilities/convert";
+@import "utilities/break";
+@import "utilities/convert";
 
-@use "config";
+@import "config";
 
-@use "custom/typeset";
+@import "custom/typeset";
 
-@use "custom/layout/banner";
-@use "custom/layout/hero";
-@use "custom/layout/iconsearch";
-@use "custom/layout/sponsorship";
+@import "custom/layout/banner";
+@import "custom/layout/hero";
+@import "custom/layout/iconsearch";
+@import "custom/layout/sponsorship";

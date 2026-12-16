@@ -2,10 +2,6 @@
 // Keyframes
 // ----------------------------------------------------------------------------
 
-@use "material-color";
-@use "../../../templates/assets/stylesheets/utilities/break" as break;
-
-
 // Pumping heart animation
 @keyframes heart {
   0%,
@@ -68,10 +64,10 @@
     animation: heart 1000ms infinite;
   }
 
-  // Insiders color (for links, etc.) - remove if not needed
-  // .mdx-insiders {
-  //   color: material-color.$clr-pink-500;
-  // }
+  // Insiders color (for links, etc.) // remove
+  .mdx-insiders {
+    color: $clr-pink-500;
+  }
 
   // BETA #####################################################################
 
@@ -81,11 +77,11 @@
 
     // Badge with heart
     &--heart {
-      --md-typeset-a-color: hsla(#{hex2hsl(material-color.$clr-pink-500)}, 1);
-      --md-accent-fg-color: hsla(#{hex2hsl(material-color.$clr-pink-a200)}, 1);
-      --md-accent-fg-color--transparent: hsla(#{hex2hsl(material-color.$clr-pink-500)}, 0.1);
+      --md-typeset-a-color:              hsla(#{hex2hsl($clr-pink-500)}, 1);
+      --md-accent-fg-color:              hsla(#{hex2hsl($clr-pink-a200)}, 1);
+      --md-accent-fg-color--transparent: hsla(#{hex2hsl($clr-pink-500)}, 0.1);
 
-      color: material-color.$clr-pink-500;
+      color: $clr-pink-500;
 
       // Animate icon
       .twemoji {
@@ -149,8 +145,8 @@
     ul {
       columns: 2;
 
-      // [("mobile", "portrait") -]: Reset columns on mobile
-      @include break.break-to-device(("mobile", "portrait")) {
+      // [mobile portrait -]: Reset columns on mobile
+      @include break-to-device(mobile portrait) {
         columns: initial;
       }
     }

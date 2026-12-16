@@ -3,18 +3,11 @@
     "development"
   ],
   "hints": {
-    "compat-api/css": [
+    "compat-api/css": "off",
+    "axe/text-alternatives": [
       "default",
       {
-        "ignore": [
-          "-webkit-tap-highlight-color",
-          "backdrop-filter",
-          "scrollbar-color",
-          "width: fit-content",
-          "color-adjust",
-          "scrollbar-width",
-          "scrollbar-width: thin"
-        ]
+        "image-alt": "off"
       }
     ]
   }

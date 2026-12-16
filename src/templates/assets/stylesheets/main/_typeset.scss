@@ -2,9 +2,6 @@
 // Rules: font definitions
 // ----------------------------------------------------------------------------
 
-@use "../utilities/break" as break;
-
-
 // Enable font-smoothing in Webkit and FF
 body {
   -webkit-font-smoothing: antialiased;
@@ -57,10 +54,7 @@ kbd {
   font-size: px2rem(16px);
   line-height: 1.6;
   overflow-wrap: break-word;
-  -webkit-print-color-adjust: exact;
-  print-color-adjust: exact;
   color-adjust: exact;
-
 
   // [print]: We'll use a smaller `font-size` for printing, so code examples
   // don't break too early, and `16px` looks too big anyway.
@@ -187,7 +181,7 @@ kbd {
     color: var(--md-code-fg-color);
     direction: ltr;
 
-    // [print]: Wrap text and hide scollbars
+    // [print]: Wrap text and hide scrollbar
     @media print {
       white-space: pre-wrap;
     }
@@ -200,7 +194,6 @@ kbd {
     word-break: break-word;
     background-color: var(--md-code-bg-color);
     border-radius: px2rem(2px);
-    -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
 
     // Hide outline for pointer devices
@@ -228,7 +221,6 @@ kbd {
       scrollbar-width: thin;
       outline-color: var(--md-accent-fg-color);
       box-shadow: none;
-      -webkit-box-decoration-break: slice;
       box-decoration-break: slice;
 
       // Code block on hover
@@ -275,7 +267,6 @@ kbd {
     color: inherit;
     word-break: break-word;
     background-color: var(--md-typeset-mark-color);
-    -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
   }
 
@@ -530,11 +521,8 @@ kbd {
       margin-inline-start: 0.5em;
       vertical-align: text-bottom;
       content: "";
-      -webkit-mask-image: var(--md-typeset-table-sort-icon);
       mask-image: var(--md-typeset-table-sort-icon);
-      -webkit-mask-repeat: no-repeat;
       mask-repeat: no-repeat;
-      -webkit-mask-size: contain;
       mask-size: contain;
       transition: background-color 125ms;
     }
@@ -547,14 +535,12 @@ kbd {
     // Sort ascending icon
     &[aria-sort="ascending"]::after {
       background-color: var(--md-default-fg-color--light);
-      -webkit-mask-image: var(--md-typeset-table-sort-icon--asc);
       mask-image: var(--md-typeset-table-sort-icon--asc);
     }
 
     // Sort descending icon
     &[aria-sort="descending"]::after {
       background-color: var(--md-default-fg-color--light);
-      -webkit-mask-image: var(--md-typeset-table-sort-icon--desc);
       mask-image: var(--md-typeset-table-sort-icon--desc);
     }
   }
@@ -592,7 +578,7 @@ kbd {
 // ----------------------------------------------------------------------------
 
 // [mobile -]: Align with body copy
-@include break.break-to-device(("mobile", "portrait")) {
+@include break-to-device(mobile) {
 
   // Top-level unformatted content
   .md-content__inner > pre {

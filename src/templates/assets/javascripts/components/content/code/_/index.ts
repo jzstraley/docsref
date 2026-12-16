@@ -1,5 +1,3 @@
-
-
 import ClipboardJS from "clipboard"
 import {
   EMPTY,

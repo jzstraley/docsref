@@ -1,5 +1,3 @@
-
-
 import { configuration, translation } from "~/_"
 import { h } from "~/utilities"
 
