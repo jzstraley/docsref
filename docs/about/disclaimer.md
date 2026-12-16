@@ -1,4 +1,6 @@
 ---
+search:
+  exclude: true
 title: Terms of Use and Disclaimer
 author: J. Austin Straley, DO
 date: 2022-11-24

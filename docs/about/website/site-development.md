@@ -1,4 +1,6 @@
 ---
+search:
+  exclude: true
 title: Site Development
 author: J. Austin Straley, DO
 date: 2024-03-28

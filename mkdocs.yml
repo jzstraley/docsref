@@ -33,7 +33,7 @@ theme:
     - navigation.instant
     # - navigation.instant.prefetch
     # - navigation.instant.progress
-    # - navigation.prune
+    - navigation.prune
     # - navigation.sections
     - navigation.tabs
     # - navigation.tabs.sticky
@@ -63,9 +63,8 @@ theme:
       toggle:
         icon: material/toggle-switch-off
         name: Switch to system preference
-  font:
-    text: IBM Plex Sans
-    code: JetBrains Mono
+  # Fonts are self-hosted: see @font-face in assets/stylesheets/custom.css
+  font: false
   favicon: favicon.ico
   logo: assets/images/icon-logo/D2-48x48.svg
 
@@ -721,7 +720,6 @@ nav:
       - License: about/license.md
 
       - About DocsRef:
-          - Changelog: about/website/changelog.md
           - Site Development: about/website/site-development.md
           - Style Cheatsheet: about/website/style-cheatsheet.md
           # TODO: How to Use DocsRef

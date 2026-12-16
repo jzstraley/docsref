@@ -1,4 +1,6 @@
 ---
+search:
+  exclude: true
 title: License
 author: J. Austin Straley, DO
 date: 2026-09-07

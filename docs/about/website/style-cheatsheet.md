@@ -1,4 +1,6 @@
 ---
+search:
+  exclude: true
 title: Style Cheatsheet
 author: J. Austin Straley, DO
 date: 2024-04-29

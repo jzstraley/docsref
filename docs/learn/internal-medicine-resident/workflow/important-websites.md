@@ -32,7 +32,7 @@ date: 2022-11-21
             <br>
         <table>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/amionapppic.png?raw=true" alt="AMION"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/amionapppic.png" alt="AMION"><br>
                 <a href="https://www.amion.com/cgi-bin/ocs">AMION</a>
                 </td>
                 <td><p>
@@ -45,7 +45,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/amsapppic.png?raw=true" alt="AMS Connect"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/amsapppic.png" alt="AMS Connect"><br>
                 <a href="https://account.amsconnectapp.com/login">AMS Connect</a>
                 </td>
                 <td><p>
@@ -58,7 +58,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/wvbopapppic.png?raw=true" alt="WVBOP"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/wvbopapppic.png" alt="WVBOP"><br>
                 <a href="https://www.csappwv.com/Account/Login.aspx?ReturnUrl=%2f">CSAPP/RxDataTrack/WV Board of Pharmacy</a>
                 </td>
                 <td><p>
@@ -67,7 +67,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/daveapppic.png?raw=true" alt="DAVE"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/daveapppic.png" alt="DAVE"><br>
                 <a href="https://davewv.vitalchek.com/web/Logon.aspx">DAVE (Database Application for Vital Events) System</a>
                 </td>
                 <td><p>
@@ -76,7 +76,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/excelapppic.jpeg?raw=true" alt="Excel"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/excelapppic.jpeg" alt="Excel"><br>
                 <a href="https://camcorg.sharepoint.com/:f:/r/sites/DPT_IAM_Internal_Medicine_Program_26296/Shared%20Documents/Med%20Service-ICU%20Team%20Lists?csf=1&web=1&e=4v9oTJ">Excel Teams</a>
                 </td>
                 <td><p>
@@ -85,7 +85,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/goodrxapppic.png?raw=true" alt="GoodRx"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/goodrxapppic.png" alt="GoodRx"><br>
                 GoodRx
                 </td>
                 <td><p>
@@ -93,7 +93,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/emcritapppic.png?raw=true" alt="EMCRIT"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/emcritapppic.png" alt="EMCRIT"><br>
                 <a href="https://emcrit.org/ibcc/toc/">EMCRIT - Internet Book of Critical Care (IBCC)</a>
                 </td>
                 <td><p>
@@ -101,7 +101,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/mdcalapppic.png?raw=true" alt="MDCalc"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/mdcalapppic.png" alt="MDCalc"><br>
                 <a href="https://www.mdcalc.com/">MDCalc</a>
                 </td>
                 <td><p>
@@ -109,7 +109,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/newinnovapppic.png?raw=true" alt="New Innovations"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/newinnovapppic.png" alt="New Innovations"><br>
                 <a href="https://www.new-innov.com/login/Login.aspx">New Innovations</a>
                 </td>
                 <td><p>
@@ -118,7 +118,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/outlookapppic.png?raw=true" alt="Outlook"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/outlookapppic.png" alt="Outlook"><br>
                 <a href="https://outlook.office.com/mail/">Outlook</a>
                 </td>
                 <td><p>
@@ -127,7 +127,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/onedriveapppic.jpeg?raw=true" alt="OneDrive"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/onedriveapppic.jpeg" alt="OneDrive"><br>
                 <a href="https://login.microsoftonline.com/">OneDrive</a>
                 </td>
                 <td><p>
@@ -136,7 +136,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/otherapppic.png?raw=true" alt="Supplementary Resources"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/otherapppic.png" alt="Supplementary Resources"><br>
                 Supplementary Resources
                 </td>
                 <td><p>
@@ -151,7 +151,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/uptotdateapppic.png?raw=true" alt="UpToDate"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/uptotdateapppic.png" alt="UpToDate"><br>
                 <a href="https://www.uptodate.com/login">UpToDate</a>
                 </td>
                 <td><p>
@@ -159,7 +159,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/duoapppic.png?raw=true" alt="Duo"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/duoapppic.png" alt="Duo"><br>
                 <a href="https://api-30013422.duosecurity.com/portal?code=21b4d5751036bfe5&akey=DA6CSOIIKNS6NKKMM3RG">WV DUO</a>
                 </td>
                 <td><p>
@@ -169,7 +169,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/wvuapppic.jpeg?raw=true" alt="WVUlib"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/wvuapppic.jpeg" alt="WVUlib"><br>
                 <a href="https://login.www.libproxy.wvu.edu/login?qurl=https%3a%2f%2fwww.ncbi.nlm.nih.gov%2fpubmed%3fholding%3dwvuhsclib_fft_ndi%26otool%3dwvuhsclib">WVU Library</a>
                 </td>
                 <td><p>
@@ -187,7 +187,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/wvumedapppic.jpeg?raw=true" alt="WVMED"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/wvumedapppic.jpeg" alt="WVMED"><br>
                 <a href="https://wvumedicine.org/login/">WVU Medicine</a>
                 </td>
                 <td><p>
@@ -196,7 +196,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/wvhinapppic.png?raw=true" alt="WVHIN"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/wvhinapppic.png" alt="WVHIN"><br>
                 <a href="https://idp.crisphealth.org/#login">WV Health Information Network (WVHIN)</a>
                 </td>
                 <td><p>
@@ -208,7 +208,7 @@ date: 2022-11-21
                     <br></p></td>
             </tr>
             <tr>
-                <td style="text-align: center;"><img src="https://github.com/jzstraley/jzstraley.github.io/blob/master/assets/images/internguidepages/1.11/zoomapppic.jpeg?raw=true" alt="Zoom"><br>
+                <td style="text-align: center;"><img src="/assets/images/internguidepages/1.11/zoomapppic.jpeg" alt="Zoom"><br>
                 <a href="https://wvumdtv.zoom.us/j/7684402271?pwd=M3lnR25sY0lRaFIzTjFaZ1AveCtDQT09">Zoom</a>
                 </td>
                 <td><p>
