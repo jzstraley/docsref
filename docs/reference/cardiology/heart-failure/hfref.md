@@ -55,10 +55,10 @@ The counter-regulatory natriuretic peptide (NP) system (natriuresis, vasodilatio
   - NPs are lower in obesity and higher with age, renal dysfunction, and AF; interpret in context. Sacubitril raises BNP (neprilysin substrate) but not NT-proBNP, so follow NT-proBNP on ARNI.
 - **Define the etiology**, because several causes have specific therapy:
   - **Ischemic**: coronary evaluation (invasive or CT angiography) in new HFrEF when revascularization would be considered.
-  - **CMR**: LGE pattern separates ischemic (subendocardial, coronary distribution) from nonischemic (midwall, epicardial, diffuse) disease; identifies myocarditis, sarcoidosis, amyloidosis, LV noncompaction; LGE burden informs arrhythmic risk.
+  - **CMR**: LGE pattern separates ischemic (subendocardial, coronary distribution) from nonischemic (midwall, epicardial, diffuse) disease; identifies myocarditis, sarcoidosis, amyloidosis, [LV noncompaction](/reference/cardiology/cardiomyopathies/lvnc/); LGE burden informs arrhythmic risk.
   - **Labs**: CBC, iron studies (ferritin, TSAT), CMP, TSH, HbA1c, lipids; HIV, SPEP/free light chains, and other targeted testing per phenotype.
   - **Genetic testing and family screening**: nonischemic DCM, especially with family history, conduction disease, or early arrhythmia (truncating TTN, LMNA, FLNC, DSP, and others).
-  - **Reversible contributors**: tachycardia (AF with RVR, frequent PVCs), alcohol, stimulants, cardiotoxic chemotherapy, peripartum state, thyroid disease.
+  - **Reversible contributors**: tachycardia (AF with RVR, [frequent PVCs](/reference/cardiology/cardiomyopathies/pvc-cardiomyopathy/)), alcohol, stimulants, cardiotoxic chemotherapy, peripartum state, thyroid disease.
 - **ECG**: QRS duration and morphology determine [CRT](/reference/cardiology/electrophysiology/cieds/#cardiac-resynchronization-therapy-crt) candidacy; AF and heart rate inform ivabradine, digoxin, and ablation decisions.
 
 ## Guideline-Directed Medical Therapy: The Four Pillars
