@@ -19,6 +19,7 @@ tags:
 - **Morphology**: a two-layer LV wall, with a thin compacted epicardial band and a much thicker endocardial layer of trabecular meshwork with deep recesses that communicate with the cavity ([11711464](https://pubmed.ncbi.nlm.nih.gov/11711464/)).
   - Predominantly mid-lateral, apical, and mid-inferior in the original pathology-validated series ([11711464](https://pubmed.ncbi.nlm.nih.gov/11711464/)).
   - On CMR, trabeculation in every group studied (healthy volunteers, athletes, HCM, DCM, hypertensive disease, AS) is more frequent in apical and lateral than in basal or septal segments ([15992642](https://pubmed.ncbi.nlm.nih.gov/15992642/)).
+  - In 63 adults with isolated LVNC on CMR, 62.3% of noncompacted segments (end-diastolic NC/C >2.3) were apical, 27.6% mid, and 10.1% basal ([33785853](https://pubmed.ncbi.nlm.nih.gov/33785853/)).
 - **Classification has moved from "distinct cardiomyopathy" to "phenotypic trait."**
   - Early series described isolated noncompaction as a rare disorder with high complication rates and argued for its classification as a distinct cardiomyopathy, at a time when the WHO left it unclassified ([2372897](https://pubmed.ncbi.nlm.nih.gov/2372897/); [10933363](https://pubmed.ncbi.nlm.nih.gov/10933363/); [11711464](https://pubmed.ncbi.nlm.nih.gov/11711464/)).
   - **[2023 ESC Cardiomyopathy Guidelines](https://doi.org/10.1093/eurheartj/ehad194)**: the Task Force does not consider LVNC a cardiomyopathy in the general sense. It is a phenotypic trait that occurs either in isolation or with other developmental abnormalities, ventricular hypertrophy, dilatation, and/or systolic dysfunction.
@@ -59,7 +60,7 @@ The low specificity of the diagnostic criteria is the central clinical problem: 
 
 ## Diagnostic Criteria
 
-No criterion is a gold standard. Each was derived in small, selected cohorts and loses specificity when applied to unselected, athletic, pregnant, or Black populations (above).
+No criterion is a gold standard, and there is no universally accepted definition ([25468766](https://pubmed.ncbi.nlm.nih.gov/25468766/)). Each was derived in small, selected cohorts and loses specificity when applied to unselected, athletic, pregnant, or Black populations (above).
 
 | Criterion | Modality | Cardiac phase | Threshold | Derivation and performance |
 |---|---|---|---|---|
@@ -74,6 +75,11 @@ No criterion is a gold standard. Each was derived in small, selected cohorts and
 
 <!-- IMAGE SLOT (Austin): echo example, apical or short-axis view with NC and C calipers at end-systole and color Doppler flow in the recesses. -->
 
+<figure markdown="span">
+  ![Isolated LV noncompaction on CMR cine with tissue-tracking contours and strain maps](/assets/images/reference/lvnc/lvnc-cmr-zhang2021.png){ loading=lazy width="468" }
+  <figcaption>Isolated LV noncompaction on CMR cine. Loose trabeculae and deep recesses fill the lateral wall and apex (star). (a) Short-axis and (b) long-axis cine with endocardial and epicardial contours drawn for tissue tracking; (c) circumferential and (d) longitudinal strain maps (%). From Zhang J, et al. Sci Rep 2021;11:7183, Figure 1 (<a href="https://pubmed.ncbi.nlm.nih.gov/33785853/">33785853</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cropped from the original.</figcaption>
+</figure>
+
 <!-- IMAGE SLOT (Austin): CMR example, long-axis SSFP cine at end-diastole with NC and C calipers. -->
 
 - **Echo vs CMR**: CMR images the apex with much better quality than echocardiography, where apical trabeculation is hardest to see ([15992642](https://pubmed.ncbi.nlm.nih.gov/15992642/)). See [Cardiac MRI](/imaging-procedures/cardiac-mri/).
@@ -85,7 +91,7 @@ No criterion is a gold standard. Each was derived in small, selected cohorts and
 
 ![LV hypertrabeculation and its complications](/assets/images/reference/lvnc/lvnc-complications.svg)
 
-- **Three complication pathways**: heart failure, ventricular arrhythmias and sudden death, and systemic embolism.
+- **Three complication pathways**: heart failure, ventricular arrhythmias and sudden death, and systemic embolism, the classic triad ([25468766](https://pubmed.ncbi.nlm.nih.gov/25468766/)).
   - Early referral series: 34 adults followed 44 ± 40 months had HF in 53%, thromboembolic events in 24%, and VT in 41%; 12 died, 6 of them suddenly ([10933363](https://pubmed.ncbi.nlm.nih.gov/10933363/)). Mean LVEF at diagnosis was 33% ± 13%, so this was a cohort with established cardiomyopathy.
 - **LV dilation, LV dysfunction, and LGE predict events; the extent of trabeculation does not.**
   - [Andreini (2016)](https://pubmed.ncbi.nlm.nih.gov/27855806/): prospective multicenter CMR study, 113 patients meeting NC/C >2.3, mean follow-up 48 ± 24 months.
@@ -96,6 +102,14 @@ No criterion is a gold standard. Each was derived in small, selected cohorts and
     - Event rates per 100 person-years: CV mortality 1.92 (95% CI 1.54-2.30); all-cause mortality 2.16; HF admission 3.53; ventricular arrhythmias 2.17; stroke and systemic embolism 1.54; transplant 1.24; device implantation 2.66.
     - CV mortality similar to DCM controls (OR 1.10; 95% CI 0.18-6.67). Thromboembolism and ventricular arrhythmia risks were similar to DCM; HF hospitalization was higher.
     - On meta-regression, **LVEF, not the extent of trabeculation, explained the variation in event rates**.
+- **LGE tracks dysfunction, not trabecular depth**: CMR in 63 adults with isolated LVNC, a cohort with mean LVEF 23.7% ([33785853](https://pubmed.ncbi.nlm.nih.gov/33785853/)).
+  - LGE in 46%, mid-myocardial in 86% of these and most often septal.
+  - NC/C was the same with and without LGE (3.10 vs 3.08), but LGE-positive patients had lower LVEF, larger LV volumes, and lower global radial, circumferential, and longitudinal strain.
+  - Strain was reduced compared with controls, and the normal base-to-apex increase in circumferential and longitudinal strain was lost.
+- **RV size and function**: echocardiographic study of 127 patients with LVNC followed a median 7.7 years; 17 died or underwent transplant ([Stämpfli (2020)](https://pubmed.ncbi.nlm.nih.gov/31587941/)).
+  - Indexed RV end-diastolic area (RV-EDAI) was the strongest univariate predictor (HR 1.48 per cm²/m²) and stayed independent of indexed LV end-diastolic volume (HR 1.41).
+  - RV fractional area change predicted outcome (HR 1.44 per 5% decrease) but not independently of LVEF. TAPSE did not predict outcome.
+  - 12-year survival was 18.5% with RV-EDAI >11.5 cm²/m² vs 93.8% below it.
 - **Arrhythmic substrate**: reentrant VT tends to colocalize with the noncompacted mid-apical segments and spares the perivalvular regions, but substrate is heterogeneous and VT can arise remote from the trabeculated segments ([2019 HRS/EHRA/APHRS/LAHRS VA Ablation Consensus](https://pubmed.ncbi.nlm.nih.gov/31085023/)).
   - Small observational series show that catheter ablation of drug-refractory VA can be done safely with long-term arrhythmia control.
 - **Thrombus**: intracavitary thrombus can be hard to see among dense trabeculations, so pre-ablation imaging must specifically exclude it ([31085023](https://pubmed.ncbi.nlm.nih.gov/31085023/)). See [LV Thrombus](/imaging-procedures/echocardiography/cardiac-masses/#lv-thrombus).
@@ -111,10 +125,17 @@ The finding of hypertrabeculation prompts three questions. Each maps to the evid
 
 ## Management
 
-- **There is no hypertrabeculation-specific therapy.** Because events follow LV dilation, LVEF, and LGE, management follows the coexisting phenotype:
+- **There is no hypertrabeculation-specific therapy** ([25468766](https://pubmed.ncbi.nlm.nih.gov/25468766/)). Because events follow LV dilation, LVEF, and LGE, management follows the coexisting phenotype:
   - Reduced LVEF: treat as [HFrEF](/reference/cardiology/heart-failure/hfref/), including [primary prevention ICD](/reference/cardiology/heart-failure/hfref/#primary-prevention-icd) criteria.
   - Isolated trabeculation with normal LV size, LVEF, and no LGE: the CMR and population data above show low event rates ([27855806](https://pubmed.ncbi.nlm.nih.gov/27855806/); [28899950](https://pubmed.ncbi.nlm.nih.gov/28899950/); [25440091](https://pubmed.ncbi.nlm.nih.gov/25440091/)).
 - **Anticoagulation**: pooled thromboembolism risk is similar to DCM and varies with LVEF ([31959004](https://pubmed.ncbi.nlm.nih.gov/31959004/)).
   - The 2019 VA ablation consensus states in its narrative (not as a graded recommendation) that long-term oral anticoagulation is usually warranted because of the thromboembolic risk in LVNC ([31085023](https://pubmed.ncbi.nlm.nih.gov/31085023/)).
   - AF with hypertrabeculation is managed on the usual [AF anticoagulation](/reference/cardiology/electrophysiology/atrial-fibrillation/#anticoagulation) framework.
 - **Ventricular arrhythmias**: catheter ablation is an option for drug-refractory VA. Exclude thrombus first, and perform the procedure on uninterrupted anticoagulation or with minimal interruption and heparin bridging ([31085023](https://pubmed.ncbi.nlm.nih.gov/31085023/)).
+
+## Other Resources
+
+- [Zuccarino F, et al. Left ventricular noncompaction: imaging findings and diagnostic criteria. AJR 2015](https://pubmed.ncbi.nlm.nih.gov/25905958/): imaging review of echo, CMR, and CT findings, criteria, and pitfalls.
+- [Ikeda U, et al. Isolated left ventricular non-compaction cardiomyopathy in adults. J Cardiol 2015](https://pubmed.ncbi.nlm.nih.gov/25468766/): clinical review.
+- [JCS/JCC/JSPCCS 2024 Guideline on Genetic Testing and Counseling in Cardiovascular Disease](https://pubmed.ncbi.nlm.nih.gov/39961651/)
+- [Zhang J, et al. CMR tissue tracking in isolated LV noncompaction. Sci Rep 2021](https://doi.org/10.1038/s41598-021-86695-0): open access.
