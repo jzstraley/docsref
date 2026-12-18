@@ -65,6 +65,7 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 ### Aspirin Added to VKA
 
 - **No longer routine.** Add aspirin 75-100 mg only when there is a separate antiplatelet indication and bleeding risk is low (COR 2b, LOE B-R).
+  - The [2014 AHA/ACC VHD Guideline](https://pubmed.ncbi.nlm.nih.gov/24603191/) recommended aspirin 75-100 mg with VKA for all mechanical valves (Class I, LOE A); the 2020 guideline downgraded this.
   - Rationale: aspirin adds bleeding with uncertain thrombotic benefit in contemporary prostheses; in pooled data, adding antiplatelet therapy to VKA increased bleeding without further reducing thromboembolism ([8313552](https://pubmed.ncbi.nlm.nih.gov/8313552/)).
 
 ### On-X Aortic Valve: Reduced-Intensity Warfarin
