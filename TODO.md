@@ -142,7 +142,7 @@ Provisional and expected to grow; complex PCI topics (left main, calcium, CTO, c
 - [ ] Fundamentals: Waves, Leads, and Axis
 - [ ] Chamber Enlargement and Hypertrophy
 - [ ] Conduction Abnormalities
-- [ ] ST Segment, T Waves, and Ischemia
+- [x] ST Segment, T Waves, and Ischemia *(started: ST measurement; T waves, localization, OMI patterns to come)*
 - [ ] QT Interval and Repolarization (expand QTc Disorders)
 - [ ] Electrolyte, Drug, and Special Patterns
 

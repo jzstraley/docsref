@@ -44,6 +44,11 @@ RBBB alone does not make the ECG uninterpretable, although V1–V3 are unreliabl
 - ≥1 mm horizontal or downsloping ST depression
 - Measured approximately 60–80 ms after the J point
 - Occurring during exercise or recovery
+- Resting ECG and acute ischemia use the J point instead; see [Measuring the ST Segment](ecg/st-segment.md#measuring-the-st-segment)
+
+![ECG beat with ST elevation measured 60 ms after the J point](/assets/images/reference/stress-testing/ecgpedia-measure-st-elevation.png)
+
+*Exercise convention: ST level read 60 ms after the J point. The bracket labeled "ST segment" spans the S-wave nadir to the T-wave peak; the ST segment runs from the J point to the onset of the T wave. Rob (R.C.B.) Kreuger, CardioNetworks ECGpedia, "How to measure ST elevation?", 2007, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stelevatie_en_(CardioNetworks_ECGpedia).png). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Unmodified.*
 
 New ST elevation ≥1 mm in a lead without a prior Q wave is a high-risk finding.
 

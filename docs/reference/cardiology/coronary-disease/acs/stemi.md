@@ -35,7 +35,7 @@ Shared ACS content (initial evaluation, troponin, initial medical therapy, P2Y12
 
 - **Mimics** that produce or obscure ST elevation: acute pericarditis, LVH, LBBB, Brugada syndrome, RV pacing, Takotsubo syndrome, early repolarization ([2025 ACC/AHA ACS Guideline](https://pubmed.ncbi.nlm.nih.gov/40013746/), Table 3).
 - **Pathologic Q waves**: ≥40 ms and/or ≥25% of the R-wave amplitude in 2 contiguous leads ([Fifth Universal Definition of MI (2026)](https://pubmed.ncbi.nlm.nih.gov/42663357/)).
-- Measurement at the J point and ST-segment morphology: [ECG](/imaging-procedures/ecg/).
+- Measurement at the J point and ST-segment morphology: [Measuring the ST Segment](../../../../imaging-procedures/ecg/st-segment.md#measuring-the-st-segment).
 
 ### STEMI Equivalents and Occlusion MI Patterns
 
