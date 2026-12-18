@@ -41,6 +41,8 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
   - Mitral position nearly doubled the risk of major embolism compared with the aortic position in the same meta-analysis ([8313552](https://pubmed.ncbi.nlm.nih.gov/8313552/)).
   - Mechanism: lower transvalvular flow velocity in diastole, larger sewing ring, and LA stasis (frequent coexisting [AF](/reference/cardiology/electrophysiology/atrial-fibrillation/) and LA enlargement) favor thrombus formation; the aortic position has high-velocity systolic washout.
 - **Bioprosthetic valves** carry their highest thromboembolic risk early, before endothelialization of the sewing ring; this is the rationale for early VKA after surgical bioprosthetic replacement.
+  - Mayo series of 816 surgical bioprostheses: thromboembolism fell from 55%/year (mitral) and 41%/year (aortic) in days 1-10, to 10% and 3.6%/year in days 11-90, to 2.4% and 1.9%/year after 90 days ([7897124](https://pubmed.ncbi.nlm.nih.gov/7897124/)).
+  - Danish registry, bioprosthetic AVR (n = 4,075): stopping warfarin within 30-89 days was associated with more stroke (7.00 vs 2.69 per 100 person-years; adjusted IRR 2.46) and CV death (31.74 vs 3.83; IRR 7.61); excess CV death persisted at 90-179 days (IRR 3.51) ([23188028](https://pubmed.ncbi.nlm.nih.gov/23188028/)).
 - **Thromboembolic risk factors** (raise mechanical AVR target to INR 3.0):
   - AF.
   - Previous thromboembolism.
@@ -65,6 +67,7 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 ### Aspirin Added to VKA
 
 - **No longer routine.** Add aspirin 75-100 mg only when there is a separate antiplatelet indication and bleeding risk is low (COR 2b, LOE B-R).
+  - The [2014 AHA/ACC VHD Guideline](https://pubmed.ncbi.nlm.nih.gov/24603191/) recommended aspirin 75-100 mg with VKA for all mechanical valves (Class I, LOE A); the 2020 guideline downgraded this.
   - Rationale: aspirin adds bleeding with uncertain thrombotic benefit in contemporary prostheses; in pooled data, adding antiplatelet therapy to VKA increased bleeding without further reducing thromboembolism ([8313552](https://pubmed.ncbi.nlm.nih.gov/8313552/)).
 
 ### On-X Aortic Valve: Reduced-Intensity Warfarin
@@ -179,6 +182,7 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 ### Urgent Reversal and Bleeding
 
 - **Emergency surgery or invasive procedure, or uncontrollable bleeding, on VKA with a mechanical valve: 4F-PCC** (or its activated form) is reasonable (COR 2a, LOE C-LD).
+  - Phase 3b RCT, VKA-associated major bleeding (n = 202): rapid INR correction (≤1.3 at 30 minutes after infusion) 62.2% with 4F-PCC vs 9.6% with plasma; hemostatic efficacy 72.4% vs 65.4% (noninferior) ([23935011](https://pubmed.ncbi.nlm.nih.gov/23935011/)).
 - **IV vitamin K** as an adjunct after PCC for uncontrollable bleeding only if VKA will not be resumed within 7 days (COR 2a, LOE C-LD).
   - Reason: high-dose vitamin K causes prolonged warfarin resistance after reinitiation, exposing the mechanical valve to a subtherapeutic period.
 - INR >5.0 without bleeding: the benefit of oral vitamin K, in addition to temporarily holding VKA, is uncertain (COR 2b, LOE C-LD).
@@ -194,6 +198,9 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 - **Tradeoff:** warfarin gives the lowest maternal thrombotic risk and the highest fetal risk (miscarriage, fetal death, congenital abnormalities), particularly in the first trimester and at doses >5 mg/day; heparins reverse that balance. Strategy is chosen by shared decision-making (COR 1, LOE B-NR).
 - **Warfarin fetal toxicity is dose dependent.**
   - Single-center cohort of 58 pregnancies on warfarin (INR 2.5-3.5): 22 fetal complications with doses >5 mg/day vs 5 with ≤5 mg/day (p = 0.0001) ([10334435](https://pubmed.ncbi.nlm.nih.gov/10334435/)).
+  - Meta-analysis of 800 pregnancies (18 observational studies; dose-adjusted heparins only) ([28571631](https://pubmed.ncbi.nlm.nih.gov/28571631/)):
+    - Composite fetal risk (spontaneous abortion, fetal death, congenital defect): VKA throughout 39.2%, low-dose warfarin (≤5 mg/day) 4.8%, LMWH throughout 13.9%, LMWH then VKA 16.4%, UFH then VKA 33.6%. Low-dose warfarin vs LMWH: no significant difference.
+    - Composite maternal risk (death, valve failure, thromboembolism): VKA 5.0% vs about 16% with each heparin-based regimen.
 
 | Warfarin dose needed for therapeutic INR | Preferred strategy | COR / LOE |
 |---|---|---|
@@ -204,7 +211,7 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 | >5 mg/day | Alternative: dose-adjusted LMWH for all 3 trimesters | 2b / B-NR |
 
 - **LMWH requires anti-Xa monitoring**: target 0.8-1.2 U/mL measured 4-6 hours after dose. LMWH without anti-Xa monitoring and dose adjustment is COR 3: Harm (LOE B-NR).
-  - Reason: rising volume of distribution and renal clearance in pregnancy reduce anti-Xa levels on a fixed dose. In ROPAC, all 5 first-trimester valve thromboses occurred in women switched to heparin.
+  - Reason: rising volume of distribution and renal clearance in pregnancy reduce anti-Xa levels on a fixed dose; fixed-dose LMWH has been associated with catastrophic valve failure ([28571631](https://pubmed.ncbi.nlm.nih.gov/28571631/)). In ROPAC, all 5 first-trimester valve thromboses occurred in women switched to heparin.
 - Aspirin 75-100 mg daily in addition to anticoagulation may be considered (COR 2b, LOE B-NR).
 - **Peripartum transitions** (all COR 1, LOE C-LD):
   - Warfarin to BID LMWH (anti-Xa 0.8-1.2 U/mL) or IV UFH (aPTT 2 times control) **≥1 week before planned delivery**.
@@ -238,6 +245,9 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 | Possible pannus | Thrombus visualized |
 | Patient choice | Patient choice |
 
+- **Comparative evidence is observational only; no RCT.**
+  - Meta-analysis of 7 studies (690 episodes): urgent surgery vs fibrinolysis, complete restoration of valve function 86.5% vs 69.7% (OR 2.53; 95% CI 0.94-6.78; NS); death 13.5% vs 9% (NS); surgery reduced thromboembolism (1.6% vs 16%), major bleeding (1.4% vs 5%), and recurrence (7.1% vs 25.4%) ([23329151](https://pubmed.ncbi.nlm.nih.gov/23329151/)).
+  - Larger meta-analysis of 114 studies (6,744 episodes): success 83.9% with fibrinolysis vs 85.1% with surgery; mortality 8.5% vs 15% (p = 0.001). Slow or very slow infusion subgroup: success 91.4%, mortality 2.1% ([42571223](https://pubmed.ncbi.nlm.nih.gov/42571223/)).
 - [PROMETEE (2015)](https://pubmed.ncbi.nlm.nih.gov/26299240/)
   - Single-center study (2009-2013); 114 patients with 120 episodes of mechanical valve thrombosis (64.2% obstructive); TEE-guided **ultraslow infusion of low-dose tPA (25 mg over 25 hours, no bolus)**.
     - Thrombolytic success: 90% (95% CI 85-95%).
@@ -247,6 +257,8 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 
 ### Bioprosthetic Valve Thrombosis
 
+- **Not limited to the early postoperative period.** Mayo explant series: 46 of 397 explanted bioprostheses (11.6%) had thrombosis; 65% occurred >12 months after implantation ([26610876](https://pubmed.ncbi.nlm.nih.gov/26610876/)).
+  - Independent predictors: >50% increase in mean Doppler gradient from baseline within 5 years (OR 12.7), increased cusp thickness (OR 12.2), subtherapeutic INR (OR 7.37), abnormal cusp mobility (OR 6.94), paroxysmal AF (OR 5.19). All 5 together: sensitivity 76%, specificity 93%.
 - Diagnosis: 3D TEE or 4D CT can rule out leaflet thrombosis (COR 2a, LOE C-LD).
 - **Hemodynamically stable, no contraindication: initial VKA** is reasonable (COR 2a, LOE B-NR).
   - Rationale: leaflet thrombus typically resolves with anticoagulation, restoring leaflet motion ([Makkar 2015](#subclinical-leaflet-thrombosis-halt)).
@@ -266,5 +278,12 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 11. Van Mieghem NM, et al. [Edoxaban versus vitamin K antagonist for atrial fibrillation after TAVR](https://pubmed.ncbi.nlm.nih.gov/34449183/). N Engl J Med. 2021;385(23):2150-2160. doi:10.1056/NEJMoa2111016.
 12. Makkar RR, et al. [Possible subclinical leaflet thrombosis in bioprosthetic aortic valves](https://pubmed.ncbi.nlm.nih.gov/26436963/). N Engl J Med. 2015;373(21):2015-2024. doi:10.1056/NEJMoa1509233.
 13. van Hagen IM, et al. [Pregnancy in women with a mechanical heart valve: data of the ESC Registry of Pregnancy and Cardiac Disease (ROPAC)](https://pubmed.ncbi.nlm.nih.gov/26100109/). Circulation. 2015;132(2):132-142. doi:10.1161/CIRCULATIONAHA.115.015242.
-14. Vitale N, et al. [Dose-dependent fetal complications of warfarin in pregnant women with mechanical heart valves](https://pubmed.ncbi.nlm.nih.gov/10334435/). J Am Coll Cardiol. 1999;33(6):1637-1641. doi:10.1016/s0735-1097(99)00044-3.
-15. Özkan M, et al. [Ultraslow thrombolytic therapy: the Ultra-slow PROMETEE trial](https://pubmed.ncbi.nlm.nih.gov/26299240/). Am Heart J. 2015;170(2):409-418. doi:10.1016/j.ahj.2015.04.025.
+14. Heras M, et al. [High risk of thromboemboli early after bioprosthetic cardiac valve replacement](https://pubmed.ncbi.nlm.nih.gov/7897124/). J Am Coll Cardiol. 1995;25(5):1111-1119. doi:10.1016/0735-1097(94)00563-6.
+15. Mérie C, et al. [Association of warfarin therapy duration after bioprosthetic aortic valve replacement with risk of mortality, thromboembolic complications, and bleeding](https://pubmed.ncbi.nlm.nih.gov/23188028/). JAMA. 2012;308(20):2118-2125. doi:10.1001/jama.2012.54506.
+16. Sarode R, et al. [Efficacy and safety of a 4-factor prothrombin complex concentrate in patients on vitamin K antagonists presenting with major bleeding](https://pubmed.ncbi.nlm.nih.gov/23935011/). Circulation. 2013;128(11):1234-1243. doi:10.1161/CIRCULATIONAHA.113.002283.
+17. Steinberg ZL, et al. [Maternal and fetal outcomes of anticoagulation in pregnant women with mechanical heart valves](https://pubmed.ncbi.nlm.nih.gov/28571631/). J Am Coll Cardiol. 2017;69(22):2681-2691. doi:10.1016/j.jacc.2017.03.605.
+18. Karthikeyan G, et al. [Urgent surgery compared with fibrinolytic therapy for the treatment of left-sided prosthetic heart valve thrombosis](https://pubmed.ncbi.nlm.nih.gov/23329151/). Eur Heart J. 2013;34(21):1557-1566. doi:10.1093/eurheartj/ehs486.
+19. Bagheri B, et al. [Thrombolytic therapy versus cardiac surgery for left-sided prosthetic heart valve thrombosis: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/42571223/). Am Heart J Plus. 2026;69:100849. doi:10.1016/j.ahjo.2026.100849.
+20. Egbe AC, et al. [Bioprosthetic valve thrombosis versus structural failure: clinical and echocardiographic predictors](https://pubmed.ncbi.nlm.nih.gov/26610876/). J Am Coll Cardiol. 2015;66(21):2285-2294. doi:10.1016/j.jacc.2015.09.022.
+21. Vitale N, et al. [Dose-dependent fetal complications of warfarin in pregnant women with mechanical heart valves](https://pubmed.ncbi.nlm.nih.gov/10334435/). J Am Coll Cardiol. 1999;33(6):1637-1641. doi:10.1016/s0735-1097(99)00044-3.
+22. Özkan M, et al. [Ultraslow thrombolytic therapy: the Ultra-slow PROMETEE trial](https://pubmed.ncbi.nlm.nih.gov/26299240/). Am Heart J. 2015;170(2):409-418. doi:10.1016/j.ahj.2015.04.025.
