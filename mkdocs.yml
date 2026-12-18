@@ -77,10 +77,14 @@ plugins:
       post_url_format: "{date}/{slug}"
   - tags:
   - search:
+      # No stemmer: Material appends * to every term as you type, and lunr
+      # skips stemming for wildcard terms, so a stemmed index makes whole
+      # words miss ("pericarditis*" never matches the stem "pericard").
+      # The trailing wildcard already covers word forms while typing
+      # ("anticoagul" finds anticoagulants and anticoagulation).
       pipeline:
-        - stemmer
-        - stopWordFilter
         - trimmer
+        - stopWordFilter
       separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;'
   # Optimizations:
   # - Minify plugin moved after git-revision for better caching
@@ -108,6 +112,7 @@ hooks:
   - overrides/hooks/translations.py
   - overrides/hooks/link_targets.py
   - overrides/hooks/lazy_images.py
+  - overrides/hooks/image_dimensions.py
   - overrides/hooks/redirects.py
 
 # Additional configuration
