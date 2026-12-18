@@ -15,7 +15,7 @@ date: 2024-05-13
       - .abappointment
       - /docsabappointment
 
-![Shortcut 1.1](/assets/images/internguidepages/1.2/1.2.2-picture1.webp)
+![Shortcut 1.1](/assets/images/internguidepages/1.2/1.2.2-picture1.webp){ loading=eager fetchpriority=high }
 
 ## Afib
 
