@@ -175,10 +175,14 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 | Bioprosthetic valve or annuloplasty ring on OAC for AF | Bridging decision based on CHA2DS2-VASc vs bleeding risk | 2a / C-LD |
 
 - Rationale for not bridging low-risk bileaflet AVR: the brief subtherapeutic period carries a low thrombotic risk, and bridging adds bleeding.
+- Timing ([2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.2020.11.018)):
+  - Low-risk bileaflet AVR: stop VKA 2-4 days before the procedure.
+  - Bridged patients: hold VKA 3-4 days; start UFH or LMWH about 36-48 hours before surgery once INR falls below 2.0 (or 2.5, depending on thrombotic risk).
 
 ### Urgent Reversal and Bleeding
 
 - **Emergency surgery or invasive procedure, or uncontrollable bleeding, on VKA with a mechanical valve: 4F-PCC** (or its activated form) is reasonable (COR 2a, LOE C-LD).
+  - 4F-PCC: onset 5-15 minutes, duration 12-24 hours. FFP: onset 1-4 hours, with a larger volume load.
 - **IV vitamin K** as an adjunct after PCC for uncontrollable bleeding only if VKA will not be resumed within 7 days (COR 2a, LOE C-LD).
   - Reason: high-dose vitamin K causes prolonged warfarin resistance after reinitiation, exposing the mechanical valve to a subtherapeutic period.
 - INR >5.0 without bleeding: the benefit of oral vitamin K, in addition to temporarily holding VKA, is uncertain (COR 2b, LOE C-LD).
@@ -218,10 +222,14 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 
 ### Mechanical Valve Thrombosis
 
+- **Incidence 0.1-5.7%/year** ([2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.2020.11.018)).
 - **Usually a consequence of subtherapeutic anticoagulation**; duration of suboptimal anticoagulation predicted fibrinolysis failure in PROMETEE.
 - **Diagnosis:** urgent TTE, TEE, fluoroscopy, and/or multidetector CT to assess valve function, leaflet motion, and thrombus extent (COR 1, LOE B-NR).
+  - Obstruction: mean gradient increase >50% from baseline (or >10 mm Hg across an aortic prosthesis) after excluding high-output states.
   - Fluoroscopy shows restricted disk or leaflet excursion. CT and TEE distinguish [thrombus from pannus](/imaging-procedures/echocardiography/prosthetic-valves/#thrombus-versus-pannus): thrombus is soft, larger, of shorter history, and linked to a subtherapeutic INR; **pannus** is fibrous ingrowth, small, chronic, and develops despite a therapeutic INR. Pannus does not respond to fibrinolysis.
 - **Symptomatic obstructive left-sided thrombosis: urgent low-dose slow-infusion fibrinolysis or emergency surgery** (COR 1, LOE B-NR).
+  - Surgery: 30-day mortality 10-15%, or <5% in NYHA I-II.
+  - Low-dose slow-infusion fibrinolysis: hemodynamic success >90%, embolic events <2%, major bleeding <2%.
 - **Choosing between surgery and fibrinolysis:**
 
 | Favors surgery | Favors fibrinolysis |
@@ -247,6 +255,7 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 
 ### Bioprosthetic Valve Thrombosis
 
+- **Most common within the first 3 months** after implantation; reported as late as 6.5 years ([2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.2020.11.018)).
 - Diagnosis: 3D TEE or 4D CT can rule out leaflet thrombosis (COR 2a, LOE C-LD).
 - **Hemodynamically stable, no contraindication: initial VKA** is reasonable (COR 2a, LOE B-NR).
   - Rationale: leaflet thrombus typically resolves with anticoagulation, restoring leaflet motion ([Makkar 2015](#subclinical-leaflet-thrombosis-halt)).
