@@ -174,6 +174,10 @@ Add-on therapies for persistent symptoms or high risk despite the four pillars (
   - [MITRA-FR (2018)](https://pubmed.ncbi.nlm.nih.gov/30145927/): RCT (n = 304); severe secondary MR (EROA >20 mm² or RVol >30 mL), LVEF 15-40%.
     - Death or unplanned HF hospitalization at 12 months 54.6% vs 51.3% (OR 1.16; 95% CI 0.73-1.84).
   - Reconciling them: COAPT required more severe MR, less dilated ventricles, and maximal GDMT with core-lab and HF specialist adjudication. The proposed explanation is "proportionate" MR (explained by LV dilation; MITRA-FR) vs "disproportionate" MR (more MR than LV size predicts; COAPT). This framework is a hypothesis; select TEER candidates who resemble the COAPT population (severe MR, not end-stage LV dilation, persistent symptoms on maximal GDMT).
+- **TEER for severe secondary MR with LVEF <50%: COR 2a** when symptoms persist on optimal GDMT and the patient meets COAPT-like criteria: favorable mitral anatomy, **LVEF 20-50%, LVESD ≤70 mm, and PASP ≤70 mm Hg** ([2020 ACC/AHA VHD Guideline](https://pubmed.ncbi.nlm.nih.gov/33342586/), as reproduced in Figure 10 of the [2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
+  - Severe (stage D) secondary MR in that pathway: RVol ≥60 mL, RF ≥50%, ERO ≥0.40 cm².
+  - The HF guideline defers the valve recommendation itself to the VHD guideline and requires a cardiologist with HF expertise to confirm that GDMT has been optimized for an appropriate period before intervention.
+  - Same pathway: MV surgery is COR 2b for severe symptoms when TEER criteria are not met, and COR 2a when the patient is undergoing CABG.
 
 ### Rhythm and Revascularization
 

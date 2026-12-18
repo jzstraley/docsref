@@ -64,6 +64,7 @@ tags:
 | **PVCs persisting throughout the day** | 65% vs 22% | [21235667](https://pubmed.ncbi.nlm.nih.gov/21235667/) |
 | **Repetitive monomorphic VT** | 24% vs 0.9% | [21235667](https://pubmed.ncbi.nlm.nih.gov/21235667/) |
 | **Longer exposure to PVCs** | Listed as a risk factor | [31085023](https://pubmed.ncbi.nlm.nih.gov/31085023/) |
+| **NSVT; retrograde P wave after the PVC** | Associated with LV dysfunction, along with burden >10% (usually >20%) and interpolation | [2017 AHA/ACC/HRS VA/SCD Guideline](https://pubmed.ncbi.nlm.nih.gov/29097296/) |
 
 ## Diagnostic Evaluation
 
@@ -93,6 +94,7 @@ The goal is to suppress the PVCs, then reassess LV function before committing to
 
 | Recommendation | COR | LOE | Source |
 |---|---|---|---|
+| Symptoms or declining ventricular function suspected to be due to frequent PVCs (generally >15% of beats and predominantly one morphology), when AADs are ineffective, not tolerated, or not preferred: catheter ablation is useful | I | B-NR | [2017 AHA/ACC/HRS VA/SCD Guideline](https://pubmed.ncbi.nlm.nih.gov/29097296/) |
 | Cardiomyopathy suspected to be caused by frequent, predominantly monomorphic PVCs: catheter ablation recommended (upgraded from IIa in 2015) | I | Not verified | [2022 ESC VA Guidelines](https://doi.org/10.1093/eurheartj/ehac262) |
 | Cardiomyopathy suspected to be caused by frequent, predominantly monomorphic PVCs, when AADs are ineffective, not tolerated, or not preferred: catheter ablation recommended | I | B-NR | [2019 VA Ablation Consensus](https://pubmed.ncbi.nlm.nih.gov/31085023/) |
 | Structural heart disease with frequent PVCs suspected to contribute to cardiomyopathy, when AADs are ineffective, not tolerated, or not preferred: catheter ablation can be useful | IIa | B-NR | [2019 VA Ablation Consensus](https://pubmed.ncbi.nlm.nih.gov/31085023/) |
@@ -100,7 +102,7 @@ The goal is to suppress the PVCs, then reassess LV function before committing to
 | CRT nonresponders with frequent, predominantly monomorphic PVCs limiting biventricular pacing despite drug therapy: catheter ablation or AADs should be considered | IIa | Not verified | [2022 ESC VA Guidelines](https://doi.org/10.1093/eurheartj/ehac262) |
 | Asymptomatic idiopathic VT/PVCs with a PVC burden repeatedly >20% per day at follow-up: catheter ablation may be considered | IIb | Not verified | [2022 ESC VA Guidelines](https://doi.org/10.1093/eurheartj/ehac262) |
 
-The 2019 consensus is an expert consensus document, not a guideline.
+The 2017 AHA/ACC/HRS document is the current US guideline; the 2019 consensus is an expert consensus document, not a guideline. The US guideline's >15% figure is a typical burden, not a minimum: reversible cases are reported at lower burdens (see [Risk Factors](#risk-factors)).
 
 - **Reported success in PVC-induced cardiomyopathy is 65-90%, with a low complication rate.** Predictors of success are RVOT origin and uniform morphology ([31085023](https://pubmed.ncbi.nlm.nih.gov/31085023/)).
 - [Bogun (2007)](https://pubmed.ncbi.nlm.nih.gov/17599667/): 60 consecutive patients with frequent idiopathic PVCs (>10/hour), 22 with reduced LVEF.
@@ -132,7 +134,12 @@ The 2019 consensus is an expert consensus document, not a guideline.
   - Burden fell from 36.2% to 10.0%, and LVEF rose from 37.4% to 49.0%.
   - No sustained VA or SCD over 3.8 ± 0.9 treatment-years.
   - Small retrospective series. Class IC drugs increase mortality in patients with PVCs and LV dysfunction after MI, the safety concern this series addressed.
+- **US guideline**: in PVC-induced cardiomyopathy, pharmacological treatment (e.g., β-blocker, amiodarone) is reasonable to reduce recurrent arrhythmias and improve symptoms and LV function (COR IIa, LOE B-NR) ([2017 AHA/ACC/HRS VA/SCD Guideline](https://pubmed.ncbi.nlm.nih.gov/29097296/)).
+  - Supporting data, as summarized in the guideline, were not collected in PVC-induced cardiomyopathy specifically:
+    - Sotalol vs propranolol, double-blind (n = 30; >30 PVCs/hour, with or without ischemic heart disease): PVC suppression 65% vs 44% (not significant); couplet reduction 99% vs 49%; QTc rose on sotalol and 1 patient had proarrhythmia.
+    - Amiodarone vs placebo (n = 674; HF with LVEF <40% and ≥10 PVCs/hour): fewer VA, slower heart rate, and an LVEF increase reported as 42% at 2 years, with a nonsignificant trend toward lower mortality. Whether the VA were contributing to the LV dysfunction is unknown.
 - **Amiodarone is not recommended as first-line therapy for idiopathic VT/PVCs** (COR III) ([2022 ESC VA Guidelines](https://doi.org/10.1093/eurheartj/ehac262)).
+  - The two statements address different populations: the ESC Class III applies to first-line therapy of idiopathic VT/PVCs, the US Class IIa to established PVC-induced cardiomyopathy.
 
 ### Primary Prevention ICD Timing
 

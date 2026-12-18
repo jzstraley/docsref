@@ -25,6 +25,8 @@ tags:
   - **[2023 ESC Cardiomyopathy Guidelines](https://doi.org/10.1093/eurheartj/ehad194)**: the Task Force does not consider LVNC a cardiomyopathy in the general sense. It is a phenotypic trait that occurs either in isolation or with other developmental abnormalities, ventricular hypertrophy, dilatation, and/or systolic dysfunction.
     - The guideline recommends the term **"hypertrabeculation"** instead of LVNC, particularly when the finding is transient or clearly adult-onset.
     - Rationale: there is no morphometric evidence that the human ventricle compacts, and adult cardiomyocytes cannot form new structures, so acquired trabeculation reflects a more prominent version of normal architecture.
+  - **[2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/)** takes the older view: it groups LVNC with the arrhythmogenic cardiomyopathies and describes it as a genetic disorder thought to arise from developmental arrest, with failure to fully form the compact myocardium in the final phase of cardiac development.
+    - It describes 9 phenotypic forms: benign (normal size, thickness, and function without early arrhythmia), RV, biventricular, dilated, hypertrophic, restrictive, mixed, congenital heart disease, and arrhythmogenic. The phenotype can change from one form to another over time ("undulating phenotype").
 - **Why it matters**: the label now describes a pattern, not a disease. Outcomes track the coexisting phenotype (LV size, LVEF, LGE, genotype) rather than the depth of the trabeculae (see [Prognosis](#prognosis)).
 
 ## Trabeculation Is Common and Load-Dependent
@@ -57,6 +59,14 @@ The low specificity of the diagnostic criteria is the central clinical problem: 
   - LV systolic dysfunction was more frequent in genetic cases, most of all with multiple variants or TTN variants.
   - Variants were more frequent in children and were associated with MACE. MYH7 carriers had a low MACE risk.
   - High event risk was tied to LV systolic dysfunction in variant carriers but not in sporadic cases.
+- **Genetic testing and family screening** (expert consensus recommendations):
+
+| Recommendation | COR | LOE | Source |
+|---|---|---|---|
+| Clinical diagnosis of pathologic LVNC: genetic counseling and genetic testing are reasonable for diagnosis and for gene-specific cascade family screening | IIa | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+| Proband with a disease-causing variant: clinical screening of first-degree relatives, with genetic counseling and genetic testing | I | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+
+  - Rationale in the consensus: in 194 relatives of 50 unrelated probands, 64% had familial cardiomyopathy, including HCM and DCM, so gene panels should cover the genes of those cardiomyopathies too. In 128 pediatric patients (75 tested), genetic yield was 9%.
 
 ## Diagnostic Criteria
 
@@ -64,6 +74,7 @@ No criterion is a gold standard, and there is no universally accepted definition
 
 | Criterion | Modality | Cardiac phase | Threshold | Derivation and performance |
 |---|---|---|---|---|
+| [Chin (1990)](https://pubmed.ncbi.nlm.nih.gov/2372897/) | Echo (parasternal short-axis and/or apical views) | End-diastole | **X/Y ≤0.5**, where X/Y = compacted myocardium / (noncompacted + compacted myocardium) | 8 patients. Also requires two layers, excessively prominent trabeculations, and total wall thickness increasing from the mitral valve toward the apex. Threshold and phase as tabulated in the [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) (Table 5); the original full text was not read |
 | [Jenni (2001)](https://pubmed.ncbi.nlm.nih.gov/11711464/) | Echo | End-systole | **Maximal NC/C >2** | 34 patients, 7 validated at pathology. Also requires no coexisting cardiac abnormality, predominant mid-lateral, apical, or mid-inferior location, and color Doppler flow in deep recesses |
 | [Petersen (2005)](https://pubmed.ncbi.nlm.nih.gov/15992642/) | CMR cine | Diastole | **NC/C >2.3** | SN 86%, SP 99%, PPV 75%, NPV 99% against healthy, athletic, HCM, DCM, hypertensive, and AS controls; only 7 LVNC patients |
 | [Jacquier (2010)](https://pubmed.ncbi.nlm.nih.gov/20089517/) | CMR | Not stated in abstract | **Trabeculated LV mass >20%** of global LV mass | SN 93.7%, SP 93.7%; 16 LVNC vs 16 DCM, 16 HCM, 16 controls. Trabeculated mass 32% ± 10% in LVNC vs 11-12% in the other groups |
@@ -86,6 +97,12 @@ No criterion is a gold standard, and there is no universally accepted definition
 - **Phase matters**: the echo ratio is taken at end-systole and the CMR ratio in diastole. The thresholds are not interchangeable.
 - **Measurement site**: Jenni uses the maximal ratio. Ratios differ by imaging plane; at the apex, T/M ratios were lower on short-axis than on long-axis images ([22499849](https://pubmed.ncbi.nlm.nih.gov/22499849/)).
 - **LVEF is not part of the morphologic criteria.** Jenni and Petersen define the trabecular pattern only. Ventricular size and function are assessed separately and drive prognosis.
+- **Consensus recommendations for imaging** reflect the weak specificity of the ratios:
+
+| Recommendation | COR | LOE | Source |
+|---|---|---|---|
+| Suspected LVNC: echo or CMR diagnostic criteria, measured as the maximal NC/C ratio, may be reasonable for establishing a diagnosis | IIb | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+| Suspected LVNC with ventricular arrhythmias: CMR or other advanced cardiac imaging may be reasonable for diagnosis and risk stratification | IIb | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
 
 ## Prognosis
 
@@ -128,9 +145,24 @@ The finding of hypertrabeculation prompts three questions. Each maps to the evid
 - **There is no hypertrabeculation-specific therapy** ([25468766](https://pubmed.ncbi.nlm.nih.gov/25468766/)). Because events follow LV dilation, LVEF, and LGE, management follows the coexisting phenotype:
   - Reduced LVEF: treat as [HFrEF](/reference/cardiology/heart-failure/hfref/), including [primary prevention ICD](/reference/cardiology/heart-failure/hfref/#primary-prevention-icd) criteria.
   - Isolated trabeculation with normal LV size, LVEF, and no LGE: the CMR and population data above show low event rates ([27855806](https://pubmed.ncbi.nlm.nih.gov/27855806/); [28899950](https://pubmed.ncbi.nlm.nih.gov/28899950/); [25440091](https://pubmed.ncbi.nlm.nih.gov/25440091/)).
+- **ICD**: follows general primary and secondary prevention criteria; the consensus adds LVNC-specific statements ([2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/)):
+
+| Recommendation | COR | LOE | Source |
+|---|---|---|---|
+| LVNC with ventricular tachyarrhythmias associated with syncope or resuscitated sudden death, if meaningful survival >1 year is expected: ICD recommended | I | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+| LVNC with nonsustained VT associated with a reduced ejection fraction: ICD is reasonable | IIa | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+
+  - Supporting cohort: of 44 patients with LVNC and an ICD (12 secondary, 32 primary prevention for HF with severe LV dysfunction), 8 received appropriate therapies over a median 6.1 months, 4 in each group; 9 had inappropriate therapies.
 - **Anticoagulation**: pooled thromboembolism risk is similar to DCM and varies with LVEF ([31959004](https://pubmed.ncbi.nlm.nih.gov/31959004/)).
+
+| Recommendation | COR | LOE | Source |
+|---|---|---|---|
+| LVNC with AF, or with a previous embolic event: anticoagulation recommended | I | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+| LVNC with ventricular dysfunction: anticoagulation may be reasonable | IIb | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+
+  - Anticoagulation here means vitamin K antagonists or DOACs; children often receive aspirin. In the cohort behind these statements, 22 of 144 patients with LVNC had stroke or peripheral embolism, 14 cardioembolic, related to AF or systolic dysfunction.
   - The 2019 VA ablation consensus states in its narrative (not as a graded recommendation) that long-term oral anticoagulation is usually warranted because of the thromboembolic risk in LVNC ([31085023](https://pubmed.ncbi.nlm.nih.gov/31085023/)).
-  - AF with hypertrabeculation is managed on the usual [AF anticoagulation](/reference/cardiology/electrophysiology/atrial-fibrillation/#anticoagulation) framework.
+  - The consensus statement for AF does not condition anticoagulation on a stroke risk score; the general framework is under [AF anticoagulation](/reference/cardiology/electrophysiology/atrial-fibrillation/#anticoagulation).
 - **Ventricular arrhythmias**: catheter ablation is an option for drug-refractory VA. Exclude thrombus first, and perform the procedure on uninterrupted anticoagulation or with minimal interruption and heparin bridging ([31085023](https://pubmed.ncbi.nlm.nih.gov/31085023/)).
 
 ## Other Resources
