@@ -421,6 +421,7 @@ nav:
 
       - Electrocardiography:
           - ECG Approach: imaging-procedures/ecg/index.md
+          - ST Segment, T Waves, and Ischemia: imaging-procedures/ecg/st-segment.md
           - QTc Disorders: imaging-procedures/ecg/qtc.md
 
       - Stress Testing: imaging-procedures/stress-testing.md
