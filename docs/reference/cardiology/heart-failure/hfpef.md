@@ -96,11 +96,21 @@ US classes of recommendation from the [2022 AHA/ACC/HFSA HF Guideline](https://d
 
 | Therapy | HFmrEF (LVEF 41-49%) | HFpEF (LVEF ≥50%) |
 |---|---|---|
-| **SGLT2 inhibitor** | COR 2a | COR 2a |
-| **ARNI** | COR 2b | COR 2b |
-| **MRA** | COR 2b | COR 2b |
+| **Diuretics** for fluid retention | COR 1 (as needed) | COR 1, LOE B-NR (applies to all HF with fluid retention) |
+| **SGLT2 inhibitor** | COR 2a, LOE B-R | COR 2a, LOE B-R |
+| **ARNI** | COR 2b, LOE B-NR | COR 2b, LOE B-R |
+| **MRA** | COR 2b, LOE B-NR | COR 2b, LOE B-R |
+| **ARB** | COR 2b, LOE B-NR | COR 2b, LOE B-R |
+| **ACEi** | COR 2b, LOE B-NR | No recommendation |
+| **Evidence-based β-blocker for HFrEF** | COR 2b, LOE B-NR | No recommendation |
+| **Nitrates or PDE5 inhibitors** to increase activity or QOL | No recommendation | COR 3: No Benefit, LOE B-R |
 
-- **HFmrEF only**: evidence-based β-blocker, ACEi, or ARB, each COR 2b.
+- **Wording carries the nuance.** SGLT2 inhibitors "can be beneficial in decreasing HF hospitalizations and cardiovascular mortality" in both phenotypes.
+  - HFmrEF: β-blocker, ARNI, ACEi or ARB, and MRA "may be considered" in current or previous symptomatic HFmrEF, particularly with LVEF at the lower end of the range. A single recommendation covers all five; the evidence is post hoc and subgroup analyses of HFrEF and HFpEF trials, since no RCT enrolled HFmrEF specifically.
+  - HFpEF: MRA, ARB, and ARNI each "may be considered" in selected patients to decrease hospitalizations, particularly with LVEF at the lower end of the spectrum. No mortality claim is attached.
+- **Comorbidity recommendations in HFpEF**:
+  - Hypertension: titrate medication to guideline blood pressure targets to prevent morbidity (COR 1, LOE C-LD).
+  - AF: management can be useful to improve symptoms (COR 2a, LOE C-EO).
 - The 2022 guideline predates FINEARTS-HF, STEP-HFpEF, and SUMMIT; none of finerenone, semaglutide, or tirzepatide carries a US class of recommendation for HF.
 - HFimpEF: continue GDMT (COR 1, LOE B-R); see the [HFrEF page](/reference/cardiology/heart-failure/hfref/#heart-failure-with-improved-ejection-fraction-hfimpef).
 

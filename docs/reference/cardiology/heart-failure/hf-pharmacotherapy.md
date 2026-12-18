@@ -33,7 +33,7 @@ Drug-level reference for chronic and hospitalized HF: mechanism, dosing, monitor
   - BNP is a neprilysin substrate and rises on ARNI; NT-proBNP is not, so follow NT-proBNP.
 - **Where it fits** ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)):
   - HFrEF, NYHA II-III: first-line RAS inhibitor (COR 1, LOE A); switch patients tolerating ACEi/ARB (COR 1, LOE B-R).
-  - HFmrEF: COR 2b. HFpEF: COR 2b.
+  - HFmrEF: COR 2b, LOE B-NR. HFpEF: COR 2b, LOE B-R (selected patients, to decrease hospitalizations).
   - The 2026 ECDP considers ARNI selectively in HFpEF, specifically in women and in LVEF below about 55-60% (as summarized by [Ripoll (2026)](https://pubmed.ncbi.nlm.nih.gov/42760239/)).
 - **Contraindications and precautions**:
   - **36-hour washout after the last ACEi dose** (concurrent use or initiation within 36 hours is COR 3: Harm): dual ACE and neprilysin inhibition impairs bradykinin breakdown and increases angioedema ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
@@ -60,7 +60,7 @@ Drug-level reference for chronic and hospitalized HF: mechanism, dosing, monitor
 ### ACE Inhibitors and ARBs
 
 - **Mechanism**: ACEi reduce angiotensin II formation and bradykinin degradation (cough, angioedema); ARBs block the AT1 receptor directly and do not raise bradykinin.
-- **Where it fits**: HFrEF, ACEi when ARNI is not feasible (COR 1, LOE A); ARB for ACEi cough or angioedema when ARNI is not feasible (COR 1, LOE A). HFmrEF: ACEi or ARB COR 2b ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
+- **Where it fits**: HFrEF, ACEi when ARNI is not feasible (COR 1, LOE A); ARB for ACEi cough or angioedema when ARNI is not feasible (COR 1, LOE A). HFmrEF: ACEi or ARB COR 2b, LOE B-NR. HFpEF: ARB COR 2b, LOE B-R ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
 - **Foundational HFrEF trials** established RAS inhibition as the mortality baseline:
   - [CONSENSUS (1987)](https://pubmed.ncbi.nlm.nih.gov/2883575/): NYHA IV (n = 253); 6-month mortality 26% vs 44% with enalapril (40% relative reduction; p = 0.002); benefit entirely from fewer progressive HF deaths.
   - [SOLVD-Treatment (1991)](https://pubmed.ncbi.nlm.nih.gov/2057034/): LVEF ≤35%, mostly NYHA II-III (n = 2569); mortality 35.2% vs 39.7% over 41.4 months (16% risk reduction; 95% CI 5-26%).
@@ -74,7 +74,7 @@ Drug-level reference for chronic and hospitalized HF: mechanism, dosing, monitor
 
 - **Mechanism**: block chronic adrenergic toxicity (β1-receptor downregulation, calcium mishandling, myocyte apoptosis, arrhythmogenesis). Benefit comes from fewer sudden deaths and fewer pump-failure deaths.
   - Acute negative inotropy explains why initiation must wait for euvolemia and why the early weeks can transiently worsen congestion; reverse remodeling follows over months.
-- **Only three β-blockers have HFrEF mortality benefit**: bisoprolol, carvedilol, metoprolol succinate (COR 1, LOE A). Metoprolol tartrate and atenolol are not substitutes. HFmrEF: COR 2b ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
+- **Only three β-blockers have HFrEF mortality benefit**: bisoprolol, carvedilol, metoprolol succinate (COR 1, LOE A). Metoprolol tartrate and atenolol are not substitutes. HFmrEF: COR 2b, LOE B-NR ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
   - Carvedilol also blocks α1 receptors (more BP lowering); bisoprolol and metoprolol are β1-selective.
 - [CIBIS-II (1999)](https://pubmed.ncbi.nlm.nih.gov/10023943/)
   - RCT (n = 2647); NYHA III-IV, LVEF ≤35%; bisoprolol up to 10 mg daily; mean follow-up 1.3 years.
@@ -95,7 +95,7 @@ Drug-level reference for chronic and hospitalized HF: mechanism, dosing, monitor
 
 ### Steroidal MRAs (Spironolactone, Eplerenone)
 
-- **Where it fits**: HFrEF, NYHA II-IV (COR 1, LOE A). HFmrEF: COR 2b. HFpEF: COR 2b ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). After MI, MRA indications are on the [ACS overview](/reference/cardiology/coronary-disease/acs/#raas-inhibition).
+- **Where it fits**: HFrEF, NYHA II-IV (COR 1, LOE A). HFmrEF: COR 2b, LOE B-NR. HFpEF: COR 2b, LOE B-R ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). After MI, MRA indications are on the [ACS overview](/reference/cardiology/coronary-disease/acs/#raas-inhibition).
 - **Spironolactone vs eplerenone**: spironolactone also blocks androgen and progesterone receptors (gynecomastia, breast pain, menstrual irregularity); eplerenone is MR-selective and avoids these effects.
 - [RALES (1999)](https://pubmed.ncbi.nlm.nih.gov/10471456/)
   - RCT (n = 1663); severe HF, LVEF ≤35%, on ACEi and loop diuretic; spironolactone 25 mg daily; mean follow-up 24 months.
@@ -129,7 +129,7 @@ Drug-level reference for chronic and hospitalized HF: mechanism, dosing, monitor
 - **Mechanism**: not fully defined. Proximal tubular natriuresis and glycosuria without proportional RAAS or sympathetic activation; restored tubuloglomerular feedback lowers intraglomerular pressure. Proposed myocardial energetic and anti-inflammatory effects are hypothesis level. Benefit is independent of diabetes.
   - **The early eGFR dip on initiation is hemodynamic** and should not prompt discontinuation; long-term eGFR decline is slower ([EMPEROR-Reduced (2020)](https://pubmed.ncbi.nlm.nih.gov/32865377/)).
 - **Fixed dose, no titration**: dapagliflozin 10 mg or empagliflozin 10 mg daily.
-- **Where it fits**: HFrEF regardless of diabetes (COR 1, LOE A); HFmrEF COR 2a; HFpEF COR 2a ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). The 2026 ECDP treats SGLT2 inhibition as foundational HFpEF therapy (as summarized by [Ripoll (2026)](https://pubmed.ncbi.nlm.nih.gov/42760239/)).
+- **Where it fits**: HFrEF regardless of diabetes (COR 1, LOE A); HFmrEF COR 2a, LOE B-R; HFpEF COR 2a, LOE B-R ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)). The 2026 ECDP treats SGLT2 inhibition as foundational HFpEF therapy (as summarized by [Ripoll (2026)](https://pubmed.ncbi.nlm.nih.gov/42760239/)).
 - **Adverse effects**: uncomplicated genital mycotic infections; volume depletion and hypotension are uncommon in trials ([DAPA-HF (2019)](https://pubmed.ncbi.nlm.nih.gov/31535829/); [EMPEROR-Preserved (2021)](https://pubmed.ncbi.nlm.nih.gov/34449189/)).
   - Perioperative: hold SGLT2 inhibitors at least 3 days before surgery (ertugliflozin at least 4) because of perioperative diabetic and euglycemic ketoacidosis risk, per the [2025 ACC/AHA ACS Guideline](https://pubmed.ncbi.nlm.nih.gov/40013746/) perioperative guidance.
 - **Across the LVEF spectrum**, pooled data from five trials (n = 21,947): CV death or HF hospitalization HR 0.77 (95% CI 0.72-0.82); CV death HR 0.87 (0.79-0.95); all-cause death HR 0.92 (0.86-0.99) ([Vaduganathan (2022)](https://pubmed.ncbi.nlm.nih.gov/36041474/)).
@@ -296,7 +296,7 @@ Initial and target doses from the [2022 AHA/ACC/HFSA HF Guideline](https://doi.o
 
 - **Omecamtiv mecarbil** (cardiac myosin activator; prolongs systolic ejection time without raising myocyte calcium):
   - [GALACTIC-HF (2021)](https://pubmed.ncbi.nlm.nih.gov/33185990/): RCT (n = 8256); LVEF ≤35%; HF event or CV death 37.0% vs 39.1% (HR 0.92; 95% CI 0.86-0.99); no effect on CV death (HR 1.01) or KCCQ symptom score. Not included in the 2022 US guideline recommendations.
-- **Nitrates and PDE5 inhibitors in HFpEF** reduce preload or target NO-cGMP signaling but did not improve exercise capacity or activity:
+- **Nitrates and PDE5 inhibitors in HFpEF** reduce preload or target NO-cGMP signaling but did not improve exercise capacity or activity. Routine use to increase activity or QOL is ineffective (COR 3: No Benefit, LOE B-R) ([2022 AHA/ACC/HFSA HF Guideline](https://doi.org/10.1161/CIR.0000000000001063)).
   - [RELAX (2013)](https://pubmed.ncbi.nlm.nih.gov/23478662/): RCT (n = 216); HF with LVEF ≥50%; sildenafil up to 60 mg TID for 24 weeks; no change in peak VO2 vs placebo (p = 0.90).
   - [NEAT-HFpEF (2015)](https://pubmed.ncbi.nlm.nih.gov/26549714/): crossover RCT (n = 110); isosorbide mononitrate 30-120 mg daily lowered activity (hours active per day -0.30; 95% CI -0.55 to -0.05), with a dose-dependent decline and no improvement in QOL or 6MWD.
 
