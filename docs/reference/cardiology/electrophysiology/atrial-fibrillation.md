@@ -95,7 +95,7 @@ The stroke risk of AHRE is lower than for clinical AF, and the absolute benefit 
 
 ### DOAC vs Warfarin
 
-- **[DOACs](/reference/pharmacology/hematology-inflammation/antithrombotics/#b-factor-xa-inhibitors) are preferred over warfarin** (COR 1) except in moderate to severe mitral stenosis or a mechanical valve ([2023 ACC/AHA/ACCP/HRS AF Guideline](https://pubmed.ncbi.nlm.nih.gov/38033089/)).
+- **[DOACs](/reference/pharmacology/hematology-inflammation/antithrombotics/#b-factor-xa-inhibitors) are preferred over warfarin** (COR 1) except in moderate to severe mitral stenosis or a [mechanical valve](/reference/cardiology/valvular-structural/prosthetic-valves/#doacs-are-contraindicated) ([2023 ACC/AHA/ACCP/HRS AF Guideline](https://pubmed.ncbi.nlm.nih.gov/38033089/)).
 - **Aspirin alone, or aspirin plus clopidogrel, is not an alternative** for stroke prevention in AF; bleeding risk approaches OAC with much less efficacy.
 - Pooled phase 3 trials (n = 71,683) ([24315724](https://pubmed.ncbi.nlm.nih.gov/24315724/)):
   - Stroke or SE: RR **0.81** (95% CI 0.73-0.91), driven by hemorrhagic stroke (RR 0.49).
