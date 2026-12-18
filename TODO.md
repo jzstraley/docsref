@@ -65,7 +65,7 @@ Planned pages, grouped by where they will sit in the nav. This file is the only 
 
 - [ ] Tricuspid Valve Disease
 - [ ] Pulmonic Valve Disease
-- [ ] Prosthetic Valves (selection, anticoagulation, dysfunction, PVL, PPM)
+- [ ] Prosthetic Valves: valve selection, structural dysfunction, PVL, PPM still to add (anticoagulation and valve thrombosis live at `valvular-structural/prosthetic-valves.md`)
 - [ ] Infective Endocarditis
 
 ## Reference › Cardiology › Pericardial Disease

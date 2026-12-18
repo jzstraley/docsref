@@ -253,7 +253,7 @@ Values are TAVR vs comparator; HR with 95% CI.
 
 ### Post-TAVR Antithrombotic Therapy
 
-- **Single antiplatelet therapy (aspirin) is preferred after TAVI in patients without another indication; routine DAPT is not recommended** ([2025 ESC/EACTS VHD Guidelines](https://pubmed.ncbi.nlm.nih.gov/40878295/)).
+- **Single antiplatelet therapy (aspirin) is preferred after TAVI in patients without another indication; [routine DAPT is not recommended](/reference/cardiology/valvular-structural/prosthetic-valves/#no-other-indication-for-oac)** ([2025 ESC/EACTS VHD Guidelines](https://pubmed.ncbi.nlm.nih.gov/40878295/)).
   - Patients with an independent indication for anticoagulation (e.g., AF) continue OAC alone.
 
 ## References
