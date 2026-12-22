@@ -108,11 +108,13 @@ plugins:
 
 # Hooks
 hooks:
+  - overrides/hooks/nested_lists.py
   - overrides/hooks/shortcodes.py
   - overrides/hooks/translations.py
   - overrides/hooks/link_targets.py
   - overrides/hooks/lazy_images.py
   - overrides/hooks/image_dimensions.py
+  - overrides/hooks/recommendation_tables.py
   - overrides/hooks/redirects.py
 
 # Additional configuration
