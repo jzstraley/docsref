@@ -178,10 +178,14 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 | Bioprosthetic valve or annuloplasty ring on OAC for AF | Bridging decision based on CHA2DS2-VASc vs bleeding risk | 2a / C-LD |
 
 - Rationale for not bridging low-risk bileaflet AVR: the brief subtherapeutic period carries a low thrombotic risk, and bridging adds bleeding.
+- Timing ([2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.2020.11.018)):
+  - Low-risk bileaflet AVR: stop VKA 2-4 days before the procedure.
+  - Bridged patients: hold VKA 3-4 days; start UFH or LMWH about 36-48 hours before surgery once INR falls below 2.0 (or 2.5, depending on thrombotic risk).
 
 ### Urgent Reversal and Bleeding
 
 - **Emergency surgery or invasive procedure, or uncontrollable bleeding, on VKA with a mechanical valve: 4F-PCC** (or its activated form) is reasonable (COR 2a, LOE C-LD).
+  - 4F-PCC: onset 5-15 minutes, duration 12-24 hours. FFP: onset 1-4 hours, with a larger volume load.
   - Phase 3b RCT, VKA-associated major bleeding (n = 202): rapid INR correction (≤1.3 at 30 minutes after infusion) 62.2% with 4F-PCC vs 9.6% with plasma; hemostatic efficacy 72.4% vs 65.4% (noninferior) ([23935011](https://pubmed.ncbi.nlm.nih.gov/23935011/)).
 - **IV vitamin K** as an adjunct after PCC for uncontrollable bleeding only if VKA will not be resumed within 7 days (COR 2a, LOE C-LD).
   - Reason: high-dose vitamin K causes prolonged warfarin resistance after reinitiation, exposing the mechanical valve to a subtherapeutic period.
@@ -225,10 +229,14 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 
 ### Mechanical Valve Thrombosis
 
+- **Incidence 0.1-5.7%/year** ([2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.2020.11.018)).
 - **Usually a consequence of subtherapeutic anticoagulation**; duration of suboptimal anticoagulation predicted fibrinolysis failure in PROMETEE.
 - **Diagnosis:** urgent TTE, TEE, fluoroscopy, and/or multidetector CT to assess valve function, leaflet motion, and thrombus extent (COR 1, LOE B-NR).
+  - Obstruction: mean gradient increase >50% from baseline (or >10 mm Hg across an aortic prosthesis) after excluding high-output states.
   - Fluoroscopy shows restricted disk or leaflet excursion. CT and TEE distinguish [thrombus from pannus](/imaging-procedures/echocardiography/prosthetic-valves/#thrombus-versus-pannus): thrombus is soft, larger, of shorter history, and linked to a subtherapeutic INR; **pannus** is fibrous ingrowth, small, chronic, and develops despite a therapeutic INR. Pannus does not respond to fibrinolysis.
 - **Symptomatic obstructive left-sided thrombosis: urgent low-dose slow-infusion fibrinolysis or emergency surgery** (COR 1, LOE B-NR).
+  - Surgery: 30-day mortality 10-15%, or <5% in NYHA I-II.
+  - Low-dose slow-infusion fibrinolysis: hemodynamic success >90%, embolic events <2%, major bleeding <2%.
 - **Choosing between surgery and fibrinolysis:**
 
 | Favors surgery | Favors fibrinolysis |
@@ -257,7 +265,8 @@ Guideline basis: [2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.202
 
 ### Bioprosthetic Valve Thrombosis
 
-- **Not limited to the early postoperative period.** Mayo explant series: 46 of 397 explanted bioprostheses (11.6%) had thrombosis; 65% occurred >12 months after implantation ([26610876](https://pubmed.ncbi.nlm.nih.gov/26610876/)).
+- **Most common within the first 3 months** after implantation; reported as late as 6.5 years ([2020 ACC/AHA VHD Guideline](https://doi.org/10.1016/j.jacc.2020.11.018)).
+- **Late thrombosis is not rare in surgical explants.** Mayo explant series: 46 of 397 explanted bioprostheses (11.6%) had thrombosis; 65% occurred >12 months after implantation ([26610876](https://pubmed.ncbi.nlm.nih.gov/26610876/)).
   - Independent predictors: >50% increase in mean Doppler gradient from baseline within 5 years (OR 12.7), increased cusp thickness (OR 12.2), subtherapeutic INR (OR 7.37), abnormal cusp mobility (OR 6.94), paroxysmal AF (OR 5.19). All 5 together: sensitivity 76%, specificity 93%.
 - Diagnosis: 3D TEE or 4D CT can rule out leaflet thrombosis (COR 2a, LOE C-LD).
 - **Hemodynamically stable, no contraindication: initial VKA** is reasonable (COR 2a, LOE B-NR).

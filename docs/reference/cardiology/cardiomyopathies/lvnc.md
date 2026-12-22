@@ -61,10 +61,13 @@ The low specificity of the diagnostic criteria is the central clinical problem: 
   - High event risk was tied to LV systolic dysfunction in variant carriers but not in sporadic cases.
 - **Genetic testing and family screening** (expert consensus recommendations):
 
-| Recommendation | COR | LOE | Source |
-|---|---|---|---|
-| Clinical diagnosis of pathologic LVNC: genetic counseling and genetic testing are reasonable for diagnosis and for gene-specific cascade family screening | IIa | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
-| Proband with a disease-causing variant: clinical screening of first-degree relatives, with genetic counseling and genetic testing | I | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+| Recommendation | COR | LOE |
+|---|---|---|
+| Clinical diagnosis of pathologic LVNC: genetic counseling and genetic testing are reasonable for diagnosis and for gene-specific cascade family screening | IIa | B-NR |
+| Proband with a disease-causing variant: clinical screening of first-degree relatives, with genetic counseling and genetic testing | I | B-NR |
+
+Source: [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/)
+{ .table-source }
 
   - Rationale in the consensus: in 194 relatives of 50 unrelated probands, 64% had familial cardiomyopathy, including HCM and DCM, so gene panels should cover the genes of those cardiomyopathies too. In 128 pediatric patients (75 tested), genetic yield was 9%.
 
@@ -88,7 +91,7 @@ No criterion is a gold standard, and there is no universally accepted definition
 
 <figure markdown="span">
   ![Isolated LV noncompaction on CMR cine with tissue-tracking contours and strain maps](/assets/images/reference/lvnc/lvnc-cmr-zhang2021.png){ loading=lazy width="468" }
-  <figcaption>Isolated LV noncompaction on CMR cine. Loose trabeculae and deep recesses fill the lateral wall and apex (star). (a) Short-axis and (b) long-axis cine with endocardial and epicardial contours drawn for tissue tracking; (c) circumferential and (d) longitudinal strain maps (%). From Zhang J, et al. Sci Rep 2021;11:7183, Figure 1 (<a href="https://pubmed.ncbi.nlm.nih.gov/33785853/">33785853</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cropped from the original.</figcaption>
+  <figcaption>Isolated LV noncompaction on CMR cine. Loose trabeculae and deep recesses fill the lateral wall and apex (star). (a) Short-axis and (b) long-axis cine with endocardial and epicardial contours drawn for tissue tracking; (c) circumferential and (d) longitudinal strain maps (%).<span class="figure-credit">Zhang J, et al. Sci Rep 2021;11:7183, Figure 1 · PMID <a href="https://pubmed.ncbi.nlm.nih.gov/33785853/">33785853</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Cropped from the original</span></figcaption>
 </figure>
 
 <!-- IMAGE SLOT (Austin): CMR example, long-axis SSFP cine at end-diastole with NC and C calipers. -->
@@ -99,10 +102,13 @@ No criterion is a gold standard, and there is no universally accepted definition
 - **LVEF is not part of the morphologic criteria.** Jenni and Petersen define the trabecular pattern only. Ventricular size and function are assessed separately and drive prognosis.
 - **Consensus recommendations for imaging** reflect the weak specificity of the ratios:
 
-| Recommendation | COR | LOE | Source |
-|---|---|---|---|
-| Suspected LVNC: echo or CMR diagnostic criteria, measured as the maximal NC/C ratio, may be reasonable for establishing a diagnosis | IIb | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
-| Suspected LVNC with ventricular arrhythmias: CMR or other advanced cardiac imaging may be reasonable for diagnosis and risk stratification | IIb | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+| Recommendation | COR | LOE |
+|---|---|---|
+| Suspected LVNC: echo or CMR diagnostic criteria, measured as the maximal NC/C ratio, may be reasonable for establishing a diagnosis | IIb | B-NR |
+| Suspected LVNC with ventricular arrhythmias: CMR or other advanced cardiac imaging may be reasonable for diagnosis and risk stratification | IIb | B-NR |
+
+Source: [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/)
+{ .table-source }
 
 ## Prognosis
 
@@ -147,18 +153,24 @@ The finding of hypertrabeculation prompts three questions. Each maps to the evid
   - Isolated trabeculation with normal LV size, LVEF, and no LGE: the CMR and population data above show low event rates ([27855806](https://pubmed.ncbi.nlm.nih.gov/27855806/); [28899950](https://pubmed.ncbi.nlm.nih.gov/28899950/); [25440091](https://pubmed.ncbi.nlm.nih.gov/25440091/)).
 - **ICD**: follows general primary and secondary prevention criteria; the consensus adds LVNC-specific statements ([2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/)):
 
-| Recommendation | COR | LOE | Source |
-|---|---|---|---|
-| LVNC with ventricular tachyarrhythmias associated with syncope or resuscitated sudden death, if meaningful survival >1 year is expected: ICD recommended | I | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
-| LVNC with nonsustained VT associated with a reduced ejection fraction: ICD is reasonable | IIa | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+| Recommendation | COR | LOE |
+|---|---|---|
+| LVNC with ventricular tachyarrhythmias associated with syncope or resuscitated sudden death, if meaningful survival >1 year is expected: ICD recommended | I | B-NR |
+| LVNC with nonsustained VT associated with a reduced ejection fraction: ICD is reasonable | IIa | B-NR |
+
+Source: [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/)
+{ .table-source }
 
   - Supporting cohort: of 44 patients with LVNC and an ICD (12 secondary, 32 primary prevention for HF with severe LV dysfunction), 8 received appropriate therapies over a median 6.1 months, 4 in each group; 9 had inappropriate therapies.
 - **Anticoagulation**: pooled thromboembolism risk is similar to DCM and varies with LVEF ([31959004](https://pubmed.ncbi.nlm.nih.gov/31959004/)).
 
-| Recommendation | COR | LOE | Source |
-|---|---|---|---|
-| LVNC with AF, or with a previous embolic event: anticoagulation recommended | I | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
-| LVNC with ventricular dysfunction: anticoagulation may be reasonable | IIb | B-NR | [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/) |
+| Recommendation | COR | LOE |
+|---|---|---|
+| LVNC with AF, or with a previous embolic event: anticoagulation recommended | I | B-NR |
+| LVNC with ventricular dysfunction: anticoagulation may be reasonable | IIb | B-NR |
+
+Source: [2019 HRS ACM Consensus](https://pubmed.ncbi.nlm.nih.gov/31078652/)
+{ .table-source }
 
   - Anticoagulation here means vitamin K antagonists or DOACs; children often receive aspirin. In the cohort behind these statements, 22 of 144 patients with LVNC had stroke or peripheral embolism, 14 cardioembolic, related to AF or systolic dysfunction.
   - The 2019 VA ablation consensus states in its narrative (not as a graded recommendation) that long-term oral anticoagulation is usually warranted because of the thromboembolic risk in LVNC ([31085023](https://pubmed.ncbi.nlm.nih.gov/31085023/)).
