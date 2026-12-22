@@ -240,7 +240,7 @@
 
 .md-typeset {
     font-size: .8rem !important;
-    line-height: 1.4 !important;
+    line-height: 1.55 !important;
 }
 
 .md-typeset ol li ol,.md-typeset ol li ul,.md-typeset ul li ol,.md-typeset ul li ul {
@@ -251,6 +251,15 @@
 
 .md-typeset ol li,.md-typeset ul li {
     margin-bottom: 0 !important;
+}
+
+/* Space between bullets, including before a nested list */
+.md-typeset :is(ul, ol):not([class]) > li + li,
+.md-typeset :is(ul, ol):not([class]) > li > :is(ul, ol):not([class]) {
+    margin-top: .3rem !important;
+}
+.md-typeset .grid.cards > ul > li {
+    margin-top: 0 !important;
 }
 
 .md-tabs__link {
@@ -332,4 +341,126 @@
 }
 .about-page .about {
   margin-top: 10px !important;
+}
+
+/* ---- Clinical page readability ---- */
+
+/* Dark mode: stronger headings, text and links */
+[data-md-color-scheme="slate"] {
+  --md-typeset-color: #d2d6dc;
+  --docsref-heading-color: #f0f1f3;
+  --docsref-muted-color: #a1a8b3;
+  --docsref-table-head-bg: rgba(255, 255, 255, .05);
+}
+[data-md-color-scheme="slate"][data-md-color-primary] {
+  --md-typeset-a-color: #8baef0;
+}
+[data-md-color-scheme="default"] {
+  --docsref-heading-color: var(--md-default-fg-color);
+  --docsref-muted-color: #5c6370;
+  --docsref-table-head-bg: rgba(0, 0, 0, .04);
+}
+
+/* Headings */
+.md-typeset :is(h1, h2, h3) {
+  font-weight: 600;
+  color: var(--docsref-heading-color);
+}
+
+/* Content column: 688px -> 760px on desktop */
+@media screen and (min-width: 76.25em) {
+  .md-grid {
+    max-width: 64.6rem;
+  }
+}
+
+/* Tables */
+.md-typeset table:not([class]) {
+  font-size: .75rem;
+  line-height: 1.45;
+}
+.md-typeset table:not([class]) th {
+  font-weight: 600;
+  background-color: var(--docsref-table-head-bg);
+}
+.md-typeset__table:has(> [data-table="recommendations"]) {
+  display: block;
+}
+.md-typeset table[data-table="recommendations"]:not([class]) [data-col="grade"]:not([align]) {
+  width: 15%;
+  min-width: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+.md-typeset .table-source {
+  margin-top: -1rem;
+  font-size: .65rem;
+  color: var(--docsref-muted-color);
+}
+
+/* Images: centered everywhere */
+.md-content .md-typeset :is(p, li, figure, p > a, li > a) > img {
+  display: block;
+  margin-inline: auto;
+}
+
+/* Figure captions: left-aligned to the image, credit on its own line */
+.md-typeset figure {
+  width: fit-content;
+  max-width: 100%;
+}
+.md-typeset figure > br {
+  display: none;
+}
+.md-typeset figcaption {
+  width: 0;
+  min-width: 100%;
+  max-width: none;
+  margin: .5rem 0 1.5rem;
+  font-size: .7rem;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+}
+.md-typeset .figure-credit {
+  display: block;
+  margin-top: .3rem;
+  font-size: .6rem;
+  color: var(--docsref-muted-color);
+}
+
+/* Back to top: bottom right, clear of the text */
+.md-top {
+  top: auto !important;
+  bottom: 1rem;
+  left: auto !important;
+  right: 1rem;
+  margin: 0 !important;
+  float: none;
+}
+
+/* Sidebars: shallower nesting, thin scrollbar, clearer contents list */
+.md-sidebar__scrollwrap {
+  scrollbar-width: thin;
+  scrollbar-color: var(--md-default-fg-color--lighter) transparent;
+}
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav .md-nav .md-nav__list {
+    padding-inline-start: .35rem !important;
+  }
+}
+.md-nav--secondary .md-nav__link--passed:not(.md-nav__link--active) {
+  color: var(--docsref-muted-color);
+}
+.md-nav--secondary .md-nav__link--active {
+  padding-inline-start: .5rem;
+  margin-inline-start: -.6rem;
+  border-inline-start: .1rem solid var(--md-typeset-a-color);
+  color: var(--docsref-heading-color);
+}
+@media screen and (max-width: 59.984375em) {
+  .md-top {
+    padding: .4rem;
+    font-size: 0;
+  }
 }
